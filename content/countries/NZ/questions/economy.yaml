@@ -1,0 +1,24 @@
+- slug: nz-sheep-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: New Zealand has more sheep than people.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: There are between four and five sheep for every New Zealander.
+- slug: nz-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of New Zealand?
+  options:
+    - New Zealand dollar
+    - Pound
+    - Euro
+    - Rand
+  correctIndex: 0
+  explanation: The New Zealand dollar is nicknamed the "Kiwi."

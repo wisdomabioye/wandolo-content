@@ -1,0 +1,35 @@
+- slug: ke-safari-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Kenya is famous for wildlife safaris.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The word "safari" is Swahili for "journey," and Kenya helped invent the safari.
+- slug: ke-mara
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which Kenyan reserve hosts the Great Migration of wildebeest?
+  options:
+    - Serengeti
+    - Maasai Mara
+    - Kruger
+    - Okavango
+  correctIndex: 1
+  explanation: The Maasai Mara is the Kenyan stage of the migration that loops up from Tanzania's Serengeti.
+- slug: ke-big-five
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which of these is one of the “Big Five” safari animals?
+  options:
+    - Buffalo
+    - Giraffe
+    - Cheetah
+    - Hippopotamus
+  correctIndex: 0
+  explanation: The others are lion, leopard, elephant and rhinoceros.
+  source: https://en.wikipedia.org/wiki/Big_five_game

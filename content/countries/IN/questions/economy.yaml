@@ -1,0 +1,27 @@
+- slug: in-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of India?
+  options:
+    - Rupee
+    - Taka
+    - Rupiah
+    - Ringgit
+  correctIndex: 0
+  explanation: The Indian rupee (₹) is the national currency.
+- slug: in-rupee-paise
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is the currency of India divided into?
+  options:
+    - 100 paise
+    - 10 annas
+    - 1,000 fils
+    - 100 cents
+  correctIndex: 0
+  explanation: One rupee is 100 paise.
+  source: https://en.wikipedia.org/wiki/Indian_rupee

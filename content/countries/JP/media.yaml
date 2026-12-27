@@ -1,0 +1,31 @@
+flagUrl: flags/jp.svg
+heroImageUrl: countries/jp/hero.webp
+landmarks:
+  - name: Mount Fuji
+    description: Japan's perfectly conical sacred volcano, climbed by thousands each summer and visible from Tokyo on a clear day.
+    imageUrl: countries/jp/landmark-fuji.webp
+  - name: Fushimi Inari Shrine
+    description: A Kyoto hillside threaded with thousands of vermilion torii gates, dedicated to the rice god Inari.
+    imageUrl: countries/jp/landmark-fushimi-inari.webp
+  - name: Itsukushima Shrine
+    description: The "floating" torii gate at Miyajima that appears to stand on the sea at high tide.
+    imageUrl: countries/jp/landmark-itsukushima.webp
+gallery:
+  - url: countries/jp/gallery-1.webp
+    caption: Mount Fuji glowing pink at dawn above a still lake.
+  - url: countries/jp/gallery-2.webp
+    caption: The neon canyon of Tokyo's Shibuya crossing at night.
+  - url: countries/jp/gallery-3.webp
+    caption: Endless vermilion torii gates at Fushimi Inari, Kyoto.
+  - url: countries/jp/gallery-4.webp
+    caption: Cherry blossoms framing a quiet temple path in spring.
+  - url: countries/jp/gallery-5.webp
+    caption: A bowl of rich tonkotsu ramen topped with chashu pork.
+  - url: countries/jp/gallery-6.webp
+    caption: A Shinkansen bullet train streaking past with Fuji behind.
+  - url: countries/jp/gallery-7.webp
+    caption: Snow monkeys soaking in a steaming mountain hot spring.
+  - url: countries/jp/gallery-8.webp
+    caption: The floating torii gate of Itsukushima at high tide.
+  - url: countries/jp/gallery-9.webp
+    caption: A chef plating delicate sushi at a wooden counter.

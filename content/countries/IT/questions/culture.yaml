@@ -1,0 +1,72 @@
+- slug: it-venice-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Venice is a city built on water, with canals instead of roads.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Venice rises from a lagoon across more than 100 small islands.
+- slug: it-pisa
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous Italian tower leans to one side?
+  options:
+    - Tower of London
+    - Leaning Tower of Pisa
+    - Eiffel Tower
+    - Big Ben
+  correctIndex: 1
+  explanation: The Pisa bell tower began tilting during construction in the 1170s.
+- slug: it-unesco
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Italy has more of what than any other country?
+  options:
+    - Islands
+    - UNESCO World Heritage Sites
+    - Lakes
+    - Deserts
+  correctIndex: 1
+  explanation: Its dense layers of art and history give it the most World Heritage Sites on Earth.
+- slug: it-piano
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which musical instrument was invented in Italy?
+  options:
+    - The piano
+    - The saxophone
+    - The drum kit
+    - The harmonica
+  correctIndex: 0
+  explanation: Bartolomeo Cristofori built the first piano around 1700.
+- slug: it-sistine
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who painted the ceiling of the Sistine Chapel?
+  options:
+    - Michelangelo
+    - Botticelli
+    - Leonardo da Vinci
+    - Raphael
+  correctIndex: 0
+  explanation: He finished it in 1512.
+  source: https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling
+- slug: it-divine-comedy
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Who wrote the “Divine Comedy”?
+  options:
+    - Petrarch
+    - Boccaccio
+    - Machiavelli
+    - Dante Alighieri
+  correctIndex: 3
+  explanation: It helped shape the Italian language.
+  source: https://en.wikipedia.org/wiki/Divine_Comedy

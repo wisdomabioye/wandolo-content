@@ -1,0 +1,39 @@
+- slug: ng-official-language
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Nigeria?
+  options:
+    - Arabic
+    - French
+    - English
+    - Swahili
+  correctIndex: 2
+  explanation: English is the official language; hundreds of indigenous languages such as Hausa, Yoruba and Igbo are also widely spoken.
+- slug: ng-language-count
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Approximately how many distinct languages are spoken in Nigeria?
+  options:
+    - Around 50
+    - Around 100
+    - Around 250
+    - More than 500
+  correctIndex: 3
+  explanation: Nigeria is one of the most linguistically diverse countries on Earth, with more than 500 languages.
+- slug: ng-talking-drum
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: How does the Yoruba dùndún “talking drum” imitate speech?
+  options:
+    - By copying the tones of the language
+    - By spelling words in coded beats
+    - By copying its vowel sounds
+    - By being played inside a clay pot
+  correctIndex: 0
+  explanation: Yoruba is tonal, and the drummer bends the pitch to follow its tones.
+  source: https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2021.650382/full

@@ -1,0 +1,57 @@
+- slug: ar-tango-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: The tango dance originated in Argentina.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Tango was born in the neighbourhoods of Buenos Aires in the late 1800s.
+- slug: ar-tango
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which dramatic dance was born in Buenos Aires?
+  options:
+    - Salsa
+    - Tango
+    - Flamenco
+    - Samba
+  correctIndex: 1
+  explanation: Tango is danced in milongas across the city to this day.
+- slug: ar-world-cup-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Argentina has won the FIFA World Cup.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Argentina has lifted the trophy three times, most recently in 2022.
+- slug: ar-messi
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which football legend is from Argentina?
+  options:
+    - Pelé
+    - Lionel Messi
+    - Cristiano Ronaldo
+    - Neymar
+  correctIndex: 1
+  explanation: Messi — like Maradona before him — is an Argentine icon.
+- slug: ar-borges
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which Argentine wrote the story collection “Ficciones”?
+  options:
+    - Ernesto Sabato
+    - Adolfo Bioy Casares
+    - Julio Cortázar
+    - Jorge Luis Borges
+  correctIndex: 3
+  explanation: Ficciones is among Borges’s best-known books.
+  source: https://en.wikipedia.org/wiki/Ficciones

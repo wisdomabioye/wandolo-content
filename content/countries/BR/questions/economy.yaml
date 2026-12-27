@@ -1,0 +1,39 @@
+- slug: br-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Brazil?
+  options:
+    - Peso
+    - Real
+    - Dollar
+    - Escudo
+  correctIndex: 1
+  explanation: The Brazilian real (R$) has been the national currency since 1994.
+- slug: br-coffee
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Brazil is the world's largest producer of which crop?
+  options:
+    - Cocoa
+    - Coffee
+    - Tea
+    - Rice
+  correctIndex: 1
+  explanation: Brazil has led the world in coffee for over 150 years, growing roughly a third of global supply.
+- slug: br-real
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was Brazil’s current currency, the real, introduced?
+  options:
+    - "1986"
+    - "1994"
+    - "2002"
+    - "1967"
+  correctIndex: 1
+  explanation: The Real Plan brought hyperinflation under control.
+  source: https://en.wikipedia.org/wiki/Brazilian_real

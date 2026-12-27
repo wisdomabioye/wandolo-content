@@ -1,0 +1,27 @@
+- slug: au-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Australia?
+  options:
+    - Pound
+    - Australian dollar
+    - Euro
+    - Rand
+  correctIndex: 1
+  explanation: The Australian dollar ($) replaced the Australian pound in 1966.
+- slug: au-decimal
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did Australia switch from pounds to dollars?
+  options:
+    - "1984"
+    - "1975"
+    - "1966"
+    - "1901"
+  correctIndex: 2
+  explanation: Decimal currency arrived on 14 February 1966.
+  source: https://en.wikipedia.org/wiki/Australian_dollar

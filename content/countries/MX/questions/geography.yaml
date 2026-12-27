@@ -1,0 +1,68 @@
+- slug: mx-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Mexico?
+  options:
+    - Cancún
+    - Mexico City
+    - Guadalajara
+    - Tijuana
+  correctIndex: 1
+  explanation: Mexico City is one of the largest cities in the world.
+- slug: mx-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Mexico located?
+  options:
+    - North America
+    - South America
+    - Europe
+    - Africa
+  correctIndex: 0
+  explanation: Mexico lies in the south of North America, between the United States and Central America.
+- slug: mx-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Mexico?
+  options:
+    - flags/it.svg
+    - flags/mx.svg
+    - flags/ie.svg
+    - flags/hu.svg
+  correctIndex: 1
+  explanation: Mexico's green-white-red flag shows an eagle devouring a snake — an ancient Aztec symbol.
+- slug: mx-highest
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is Mexico’s highest mountain?
+  options:
+    - Pico de Orizaba
+    - Nevado de Toluca
+    - Iztaccíhuatl
+    - Popocatépetl
+  correctIndex: 0
+  explanation: It is a volcano, also called Citlaltépetl.
+  source: https://en.wikipedia.org/wiki/Pico_de_Orizaba
+- slug: mx-yucatan
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The Yucatán Peninsula separates the Gulf of Mexico from which sea?
+  options:
+    - Caribbean Sea
+    - Sargasso Sea
+    - Coral Sea
+    - Arabian Sea
+  correctIndex: 0
+  explanation: Cancún sits on the Caribbean side.
+  source: https://en.wikipedia.org/wiki/Yucat%C3%A1n_Peninsula

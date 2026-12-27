@@ -1,0 +1,22 @@
+- slug: pe-potato-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The potato was first cultivated in Peru.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Peru still grows several thousand native potato varieties.
+- slug: pe-ceviche
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which dish of citrus-cured raw fish is Peru's national dish?
+  options:
+    - Sushi
+    - Ceviche
+    - Paella
+    - Poke
+  correctIndex: 1
+  explanation: Ceviche cures fresh fish in lime juice with chilli and onion.

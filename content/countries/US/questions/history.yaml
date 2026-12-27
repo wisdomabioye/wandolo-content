@@ -1,0 +1,122 @@
+- slug: us-liberty-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: The Statue of Liberty is located in the United States.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: It stands in New York Harbor — a gift from France in 1886.
+- slug: us-1776-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The United States declared its independence in 1776.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Independence from Britain was declared on 4 July 1776.
+- slug: us-france-gift
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which monument did France give to the United States in 1886?
+  options:
+    - The Eiffel Tower
+    - The Statue of Liberty
+    - Mount Rushmore
+    - The Liberty Bell
+  correctIndex: 1
+  explanation: The Statue of Liberty was a gift marking a century of American independence.
+- slug: us-constitution
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was the United States Constitution written?
+  options:
+    - "1776"
+    - "1865"
+    - "1801"
+    - "1787"
+  correctIndex: 3
+  explanation: It was signed in Philadelphia.
+  source: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+- slug: us-washington
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was the first president of the United States?
+  options:
+    - George Washington
+    - John Adams
+    - Thomas Jefferson
+    - Benjamin Franklin
+  correctIndex: 0
+  explanation: Washington took office in 1789.
+  source: https://en.wikipedia.org/wiki/George_Washington
+- slug: us-louisiana
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: From which country did the United States make the Louisiana Purchase in 1803?
+  options:
+    - Britain
+    - Mexico
+    - Spain
+    - France
+  correctIndex: 3
+  explanation: The deal roughly doubled the size of the country.
+  source: https://en.wikipedia.org/wiki/Louisiana_Purchase
+- slug: us-thirteenth
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which amendment to the Constitution abolished slavery?
+  options:
+    - Nineteenth
+    - First
+    - Fifth
+    - Thirteenth
+  correctIndex: 3
+  explanation: It was ratified in 1865.
+  source: https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution
+- slug: us-alaska
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The United States bought Alaska from which country?
+  options:
+    - Denmark
+    - Russia
+    - Britain
+    - Canada
+  correctIndex: 1
+  explanation: The purchase was made in 1867.
+  source: https://en.wikipedia.org/wiki/Alaska_Purchase
+- slug: us-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in US history in order, earliest first.
+  items:
+    - The Declaration of Independence
+    - The Louisiana Purchase
+    - The abolition of slavery
+    - The first Moon landing
+  explanation: 1776 · 1803 · 1865 · 1969
+  source: https://en.wikipedia.org/wiki/History_of_the_United_States
+- slug: us-moon
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was the first person to walk on the Moon?
+  options:
+    - Buzz Aldrin
+    - Neil Armstrong
+    - John Glenn
+    - Yuri Gagarin
+  correctIndex: 1
+  explanation: Armstrong stepped out in July 1969.
+  source: https://en.wikipedia.org/wiki/Neil_Armstrong

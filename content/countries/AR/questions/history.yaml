@@ -1,0 +1,89 @@
+- slug: ar-pope
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which pope, elected in 2013, was born in Argentina?
+  options:
+    - Pope Benedict XVI
+    - Pope Francis
+    - Pope John Paul II
+    - Pope Pius XII
+  correctIndex: 1
+  explanation: Pope Francis was the first pope from the Americas.
+- slug: ar-independence-year
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did Argentina formally declare independence from Spain?
+  options:
+    - "1810"
+    - "1825"
+    - "1853"
+    - "1816"
+  correctIndex: 3
+  explanation: The declaration was signed at Tucumán on 9 July 1816.
+  source: https://en.wikipedia.org/wiki/Argentine_Declaration_of_Independence
+- slug: ar-may-revolution
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The May Revolution of 1810 took place in which city?
+  options:
+    - Córdoba
+    - Tucumán
+    - Mendoza
+    - Buenos Aires
+  correctIndex: 3
+  explanation: It removed the Spanish viceroy in Buenos Aires.
+  source: https://en.wikipedia.org/wiki/May_Revolution
+- slug: ar-san-martin
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which general led the Army of the Andes across the mountains to help free Chile?
+  options:
+    - José de San Martín
+    - Justo José de Urquiza
+    - Juan Manuel de Rosas
+    - Manuel Belgrano
+  correctIndex: 0
+  explanation: San Martín crossed the Andes in 1817.
+  source: https://en.wikipedia.org/wiki/Army_of_the_Andes
+- slug: ar-democracy-return
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which year did Argentina return to democracy after its last military dictatorship?
+  options:
+    - "1976"
+    - "1973"
+    - "1983"
+    - "1989"
+  correctIndex: 2
+  explanation: Raúl Alfonsín took office in December 1983.
+  source: https://en.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn
+- slug: ar-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Argentina’s history in order, earliest first.
+  items:
+    - The May Revolution
+    - Independence is declared
+    - The national constitution is adopted
+    - Democracy returns
+  explanation: 1810 · 1816 · 1853 · 1983
+  source: https://en.wikipedia.org/wiki/History_of_Argentina
+- slug: ar-leloir
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Luis Federico Leloir, an Argentine, won the 1970 Nobel Prize in which field?
+  options:
+    - Peace
+    - Physics
+    - Literature
+    - Chemistry
+  correctIndex: 3
+  explanation: He was honoured for work on how the body builds sugars.
+  source: https://www.nobelprize.org/prizes/chemistry/1970/leloir/facts/

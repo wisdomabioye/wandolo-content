@@ -1,0 +1,14 @@
+- slug: th-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Thailand?
+  options:
+    - Thai
+    - Khmer
+    - Lao
+    - Vietnamese
+  correctIndex: 0
+  explanation: Thai is written in its own distinctive script.

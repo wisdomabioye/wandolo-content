@@ -1,0 +1,51 @@
+- slug: ke-fossils
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Near Lake Turkana, Kenya is famous for discoveries of what?
+  options:
+    - Gold
+    - Ancient human fossils
+    - Oil
+    - Diamonds
+  correctIndex: 1
+  explanation: Some of the oldest human-ancestor fossils were found there, earning Kenya the nickname "cradle of humankind."
+- slug: ke-independence
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did Kenya gain independence?
+  options:
+    - "1975"
+    - "1963"
+    - "1960"
+    - "1957"
+  correctIndex: 1
+  explanation: Independence came on 12 December 1963.
+  source: https://en.wikipedia.org/wiki/Kenya
+- slug: ke-kenyatta
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was Kenya’s first president?
+  options:
+    - Jomo Kenyatta
+    - Mwai Kibaki
+    - Daniel arap Moi
+    - Tom Mboya
+  correctIndex: 0
+  explanation: Kenyatta led the country until 1978.
+  source: https://en.wikipedia.org/wiki/Jomo_Kenyatta
+- slug: ke-mau-mau
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The Mau Mau uprising of the 1950s was fought against whose rule?
+  options:
+    - German
+    - Italian
+    - British
+    - Portuguese
+  correctIndex: 2
+  explanation: It was a major step on the road to independence.
+  source: https://en.wikipedia.org/wiki/Mau_Mau_rebellion

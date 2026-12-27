@@ -1,0 +1,28 @@
+- slug: ng-currency
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  source: https://www.cbn.gov.ng/currency/
+  tags:
+    - money
+  question: What is Nigeria's currency?
+  options:
+    - Cedi
+    - Naira
+    - Rand
+    - Birr
+  correctIndex: 1
+  explanation: The Nigerian naira (₦) is the national currency, introduced in 1973.
+- slug: ng-naira-year
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which year did the naira replace the Nigerian pound?
+  options:
+    - "1960"
+    - "1967"
+    - "1973"
+    - "1984"
+  correctIndex: 2
+  explanation: The decimal naira arrived in 1973.
+  source: https://en.wikipedia.org/wiki/Nigerian_naira

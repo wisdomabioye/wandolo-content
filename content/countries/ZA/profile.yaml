@@ -1,0 +1,54 @@
+code: ZA
+code3: ZAF
+name: South Africa
+officialName: Republic of South Africa
+tagline: A "rainbow nation" of twelve languages and three capitals — where two oceans meet, lions roam, and the past was rewritten without a war.
+continent: Africa
+region: Southern Africa
+capital: Pretoria
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ZA
+population: 64747319
+areaKm2: 1221037
+difficultyLevel: 2
+languages:
+  - English
+  - Zulu
+  - Xhosa
+  - Afrikaans
+currencies:
+  - code: ZAR
+    name: South African rand
+    symbol: R
+timezones:
+  - UTC+02:00
+whyVisit:
+  - Track the Big Five through Kruger, then ride the cableway up Table Mountain.
+  - Meet penguins on a Cape beach and stand where the Atlantic and Indian oceans collide.
+  - Taste the Winelands, feel the history of Robben Island, and dance to amapiano where it began.
+etiquetteTip: With twelve languages and many cultures, a friendly greeting in any of them is appreciated — and an invitation to a braai is a genuine gesture of friendship, so accept warmly.
+coordinates:
+  lat: -30.6
+  lng: 22.9
+neighbours:
+  - BW
+  - LS
+  - MZ
+  - NA
+  - SZ
+  - ZW
+culture:
+  cuisine:
+    - The braai — South Africa's beloved barbecue
+    - Biltong, air-dried spiced meat
+    - Bobotie, a spiced minced-meat bake with custard topping
+    - Bunny chow, a hollowed loaf filled with curry
+  traditions:
+    - Braai culture, a national pastime with its own public holiday
+    - Zulu and Xhosa ceremonies, dress, and beadwork
+    - The "rainbow nation" ideal of unity in diversity
+    - Ubuntu — the philosophy of shared humanity
+  music:
+    - Amapiano
+    - Kwaito
+    - Isicathamiya choral singing
+    - Jazz

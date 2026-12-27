@@ -1,0 +1,51 @@
+- slug: de-euro-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  source: https://www.ecb.europa.eu/euro/html/index.en.html
+  question: Germany uses the euro as its currency.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Germany replaced the Deutsche Mark with the euro in 2002.
+- slug: de-cars
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which pair of car brands is German?
+  options:
+    - Toyota and Honda
+    - Mercedes-Benz and BMW
+    - Ford and Chevrolet
+    - Fiat and Ferrari
+  correctIndex: 1
+  explanation: Germany is the birthplace of the modern car and home to Mercedes, BMW, Porsche, and VW.
+- slug: de-currency
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  source: https://www.ecb.europa.eu/euro/html/index.en.html
+  tags:
+    - money
+  question: What currency does Germany use today?
+  options:
+    - Mark
+    - Euro
+    - Franc
+    - Krone
+  correctIndex: 1
+  explanation: Germany swapped the Deutsche Mark for the euro in 2002.
+- slug: de-ecb
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which German city is home to the European Central Bank?
+  options:
+    - Berlin
+    - Munich
+    - Hamburg
+    - Frankfurt
+  correctIndex: 3
+  explanation: The ECB has its seat in Frankfurt am Main.
+  source: https://en.wikipedia.org/wiki/European_Central_Bank

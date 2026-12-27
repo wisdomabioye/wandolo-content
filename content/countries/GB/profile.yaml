@@ -1,0 +1,46 @@
+code: GB
+code3: GBR
+name: United Kingdom
+officialName: United Kingdom of Great Britain and Northern Ireland
+tagline: Four nations on a rainy island that gave the world Shakespeare, the steam engine, and afternoon tea — and somehow still drives on the left.
+continent: Europe
+region: Northern Europe
+capital: London
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=GB
+population: 69502000
+areaKm2: 242900
+difficultyLevel: 1
+languages:
+  - English
+currencies:
+  - code: GBP
+    name: Pound sterling
+    symbol: £
+timezones:
+  - UTC+00:00
+whyVisit:
+  - Tour London from Big Ben to the Tower, then ride the world's oldest underground railway.
+  - Stand among the stones of Stonehenge and climb to Edinburgh Castle in the Scottish capital.
+  - Roam the green hills of the Lake District and find a warm welcome in a centuries-old pub.
+etiquetteTip: Mind the queue — jumping it is a genuine offence — and a polite "please," "thank you," and "sorry" smooth almost everything. Understatement and dry humour are practically a national language.
+coordinates:
+  lat: 55.4
+  lng: -3.4
+neighbours:
+  - IE
+culture:
+  cuisine:
+    - Fish and chips, wrapped and eaten by the sea
+    - The Sunday roast with all the trimmings
+    - A full English breakfast
+    - Afternoon tea with scones, jam, and cream
+  traditions:
+    - Afternoon tea and the institution of the pub
+    - The pomp and ceremony of the monarchy
+    - A famous national talent for queuing
+    - Bonfire Night each 5th of November
+  music:
+    - The Beatles and the British Invasion
+    - Rock and Britpop
+    - Classical and choral
+    - Grime and electronic

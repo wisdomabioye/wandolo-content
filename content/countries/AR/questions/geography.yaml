@@ -1,0 +1,104 @@
+- slug: ar-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Argentina?
+  options:
+    - Córdoba
+    - Buenos Aires
+    - Rosario
+    - Mendoza
+  correctIndex: 1
+  explanation: Buenos Aires, on the River Plate, is Argentina's capital and largest city.
+- slug: ar-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Argentina located?
+  options:
+    - South America
+    - North America
+    - Europe
+    - Africa
+  correctIndex: 0
+  explanation: Argentina occupies much of the southern part of South America.
+- slug: ar-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Argentina?
+  options:
+    - flags/uy.svg
+    - flags/ar.svg
+    - flags/gt.svg
+    - flags/ni.svg
+  correctIndex: 1
+  explanation: Argentina's light-blue-and-white flag carries the golden "Sun of May" in the centre.
+- slug: ar-aconcagua
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The highest mountain in the Americas, found in Argentina, is called?
+  options:
+    - Aconcagua
+    - Denali
+    - Chimborazo
+    - Mont Blanc
+  correctIndex: 0
+  explanation: Aconcagua (6,961 m) is the tallest peak outside Asia.
+- slug: ar-patagonia
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which Argentine region is famous for glaciers and the Andes near the continent's tip?
+  options:
+    - Pampas
+    - Patagonia
+    - Amazonia
+    - Atacama
+  correctIndex: 1
+  explanation: Patagonia is home to the advancing Perito Moreno Glacier and Mount Fitz Roy.
+- slug: ar-ushuaia
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Ushuaia in Argentina is often called the world's southernmost what?
+  options:
+    - Capital
+    - City
+    - Island
+    - Desert
+  correctIndex: 1
+  explanation: Ushuaia, on Tierra del Fuego, is the last city before Antarctica.
+- slug: ar-perito-moreno
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Perito Moreno, near El Calafate, is what kind of landmark?
+  options:
+    - A glacier
+    - A volcano
+    - A waterfall
+    - A salt flat
+  correctIndex: 0
+  explanation: It is a glacier in Los Glaciares National Park.
+  source: https://en.wikipedia.org/wiki/Perito_Moreno_Glacier
+- slug: ar-river-plate
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The Río de la Plata estuary separates Argentina from which country?
+  options:
+    - Uruguay
+    - Chile
+    - Brazil
+    - Paraguay
+  correctIndex: 0
+  explanation: Buenos Aires and Montevideo both lie on it.
+  source: https://en.wikipedia.org/wiki/R%C3%ADo_de_la_Plata

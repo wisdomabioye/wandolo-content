@@ -1,0 +1,12 @@
+- slug: th-pad-thai
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous noodle dish is a Thai national favourite?
+  options:
+    - Pho
+    - Pad thai
+    - Ramen
+    - Laksa
+  correctIndex: 1
+  explanation: Pad thai — stir-fried rice noodles — was even promoted as a national dish.

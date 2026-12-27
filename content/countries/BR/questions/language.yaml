@@ -1,0 +1,10 @@
+- slug: br-language-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Portuguese is the official language of Brazil.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Brazil is the only Portuguese-speaking country in the Americas — and the largest in the world.

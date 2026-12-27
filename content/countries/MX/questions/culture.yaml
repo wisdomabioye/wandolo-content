@@ -1,0 +1,48 @@
+- slug: mx-dead-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The Day of the Dead is a famous Mexican celebration.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Día de los Muertos honours departed loved ones with altars and marigolds.
+- slug: mx-mariachi
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which strolling-band musical tradition is Mexican?
+  options:
+    - Mariachi
+    - Samba
+    - Flamenco
+    - Reggae
+  correctIndex: 0
+  explanation: Mariachi bands play trumpets, violins, and guitars in silver-studded suits.
+- slug: mx-kahlo
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which Mexican painter is famous for her many self-portraits?
+  options:
+    - María Izquierdo
+    - Remedios Varo
+    - Frida Kahlo
+    - Leonora Carrington
+  correctIndex: 2
+  explanation: Her home in Coyoacán is now a museum.
+  source: https://en.wikipedia.org/wiki/Frida_Kahlo
+- slug: mx-paz
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which Mexican won the 1990 Nobel Prize in Literature?
+  options:
+    - Carlos Fuentes
+    - Laura Esquivel
+    - Octavio Paz
+    - Juan Rulfo
+  correctIndex: 2
+  explanation: Paz wrote “The Labyrinth of Solitude”.
+  source: https://www.nobelprize.org/prizes/literature/1990/summary/

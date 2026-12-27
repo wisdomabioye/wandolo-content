@@ -1,0 +1,8 @@
+slug: island-nations
+title: Island Nations
+description: Countries surrounded by the sea.
+countryCodes:
+  - GB
+  - JP
+  - NZ
+sortOrder: 2

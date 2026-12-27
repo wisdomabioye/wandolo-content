@@ -1,0 +1,47 @@
+code: AU
+code3: AUS
+name: Australia
+officialName: Commonwealth of Australia
+tagline: A whole continent to itself — sun-bleached Outback, living coral cities, and creatures found nowhere else on Earth.
+continent: Oceania
+region: Australia and New Zealand
+capital: Canberra
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AU
+population: 27611026
+areaKm2: 7692024
+difficultyLevel: 1
+languages:
+  - English
+currencies:
+  - code: AUD
+    name: Australian dollar
+    symbol: $
+timezones:
+  - UTC+08:00
+  - UTC+09:30
+  - UTC+10:00
+whyVisit:
+  - Dive the Great Barrier Reef, then watch Uluru burn red as the desert sun sets.
+  - Meet koalas and kangaroos, surf at Bondi, and drive the cliff-hugging Great Ocean Road.
+  - Catch a show beneath the sails of the Opera House on one of the world's great harbours.
+etiquetteTip: Australians are famously laid-back and informal — first names and friendly banter are the norm, and a bit of self-deprecating humour goes further than formality.
+coordinates:
+  lat: -25.3
+  lng: 133.8
+neighbours: []
+culture:
+  cuisine:
+    - Meat pies, the classic handheld staple
+    - Vegemite spread thinly on buttered toast
+    - The backyard "barbie" (barbecue)
+    - Pavlova and lamingtons for dessert
+  traditions:
+    - Surfing and an easygoing beach culture
+    - ANZAC Day, honouring the armed forces
+    - Footy — Aussie Rules and rugby league
+    - Summer cricket, from the backyard to the test match
+  music:
+    - The didgeridoo, an ancient Aboriginal wind instrument
+    - Pub rock
+    - Indie and pop
+    - Country and folk

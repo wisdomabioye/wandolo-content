@@ -1,0 +1,49 @@
+code: EG
+code3: EGY
+name: Egypt
+officialName: Arab Republic of Egypt
+tagline: The gift of the Nile — where 4,500-year-old pyramids still cast shadows over a desert nation that practically invented history.
+continent: Africa
+region: Northern Africa
+capital: Cairo
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EG
+population: 118365995
+areaKm2: 1002450
+difficultyLevel: 2
+languages:
+  - Arabic
+currencies:
+  - code: EGP
+    name: Egyptian pound
+    symbol: E£
+timezones:
+  - UTC+02:00
+whyVisit:
+  - Stand before the Great Pyramid and Sphinx — the only ancient wonder left on Earth.
+  - Sail the Nile past temples at Luxor and Karnak, then descend into the Valley of the Kings.
+  - Float over the desert, dive the Red Sea reefs, and lose yourself in Cairo's lantern-lit bazaars.
+etiquetteTip: Dress modestly, especially at mosques and temples, and use your right hand for eating and greeting. Bargaining in the bazaars is expected — and best done with a smile over a glass of tea.
+coordinates:
+  lat: 26.8
+  lng: 30.8
+neighbours:
+  - IL
+  - LY
+  - PS
+  - SD
+culture:
+  cuisine:
+    - Koshari — rice, lentils, pasta, and fried onions
+    - Ful medames, slow-cooked fava beans
+    - Ta'meya, Egypt's fava-bean falafel
+    - Molokhia, a green jute-leaf stew
+  traditions:
+    - The fasting and feasting of Ramadan
+    - Sham El-Nessim, an ancient spring festival
+    - Strong tea and coffee at every gathering
+    - Lively wedding processions, the zaffa
+  music:
+    - Classical Arabic tarab
+    - Shaabi street music
+    - Mahraganat electro-pop
+    - Folk and Nubian rhythms

@@ -1,0 +1,52 @@
+- id: ar-cul-1
+  topic: culture
+  status: draft
+  title: The birthplace of tango
+  content: The passionate, dramatic dance of tango was born in the working-class neighbourhoods of Buenos Aires in the late 1800s.
+  imageUrl: countries/ar/fact-tango.webp
+- id: ar-geo-1
+  topic: geography
+  status: draft
+  title: The roof of the Americas
+  content: Mount Aconcagua, at 6,961 metres, is the highest peak in the Americas — and the tallest mountain anywhere outside Asia.
+- id: ar-cul-2
+  topic: culture
+  status: draft
+  title: Football as a way of life
+  content: Argentina is football-mad — home to legends Maradona and Messi, and winners of the World Cup, most recently in 2022.
+- id: ar-cul-3
+  topic: culture
+  status: draft
+  title: A nation of beef-lovers
+  content: Argentines are among the world's biggest beef-eaters, and the asado — a slow, sociable barbecue — is a cherished weekend ritual.
+- id: ar-geo-2
+  topic: geography
+  status: draft
+  title: The widest avenue in the world
+  content: Buenos Aires's Avenida 9 de Julio is one of the widest streets on the planet — up to 16 lanes across, taking minutes to cross on foot.
+- id: ar-nat-1
+  topic: nature
+  status: draft
+  title: A glacier that calves into a lake
+  content: The Perito Moreno Glacier in Patagonia is one of the few advancing glaciers on Earth, regularly cracking and crashing huge blocks of ice into the water.
+  imageUrl: countries/ar/fact-perito-moreno.webp
+- id: ar-nat-2
+  topic: nature
+  status: draft
+  title: Where the biggest dinosaurs roamed
+  content: Some of the largest dinosaurs ever found — long-necked titans like Patagotitan — were dug from the rocks of Argentine Patagonia.
+- id: ar-cul-4
+  topic: culture
+  status: draft
+  title: The green drink shared all day
+  content: Yerba mate, a caffeine-rich herbal tea sipped through a metal straw and passed around a circle, is Argentina's national drink.
+- id: ar-his-1
+  topic: history
+  status: draft
+  title: The world's southernmost city
+  content: Ushuaia, on the island of Tierra del Fuego, is often called the southernmost city in the world — the last stop before Antarctica.
+- id: ar-tri-1
+  topic: culture
+  status: draft
+  title: The first Latin American pope
+  content: Pope Francis, elected in 2013, was born in Buenos Aires — the first pope from the Americas and from the Southern Hemisphere.

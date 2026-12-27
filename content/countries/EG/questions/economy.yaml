@@ -1,0 +1,14 @@
+- slug: eg-currency
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Egypt?
+  options:
+    - Dinar
+    - Egyptian pound
+    - Lira
+    - Riyal
+  correctIndex: 1
+  explanation: The Egyptian pound (E£) is divided into 100 piastres.

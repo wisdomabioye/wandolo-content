@@ -1,0 +1,15 @@
+- slug: gb-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  source: https://www.bankofengland.co.uk/banknotes
+  tags:
+    - money
+  question: What is the currency of the United Kingdom?
+  options:
+    - Euro
+    - Pound sterling
+    - Dollar
+    - Krona
+  correctIndex: 1
+  explanation: The UK kept the pound sterling (£) rather than adopting the euro.

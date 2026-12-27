@@ -1,0 +1,3 @@
+# Nothing has had a human fact review yet, so drafts are published for testing.
+# Set to false before release: only `status: reviewed` entries are then published.
+publishDrafts: true

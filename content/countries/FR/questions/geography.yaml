@@ -1,0 +1,104 @@
+- slug: fr-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of France?
+  options:
+    - Lyon
+    - Paris
+    - Marseille
+    - Nice
+  correctIndex: 1
+  explanation: Paris, on the River Seine, has been France's capital for centuries.
+- slug: fr-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is France located?
+  options:
+    - Europe
+    - Africa
+    - Asia
+    - South America
+  correctIndex: 0
+  explanation: France is in Western Europe (though its overseas territories reach far beyond).
+- slug: fr-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to France?
+  options:
+    - flags/it.svg
+    - flags/nl.svg
+    - flags/fr.svg
+    - flags/ru.svg
+  correctIndex: 2
+  explanation: The French tricolore — blue, white, and red vertical bands — dates from the Revolution.
+- slug: fr-timezones
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Counting its overseas territories, France spans how many time zones?
+  options:
+    - One
+    - Four
+    - Twelve
+    - Twenty
+  correctIndex: 2
+  explanation: France's twelve time zones are the most of any country, thanks to its global territories.
+- slug: fr-mont-blanc
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which mountain, the highest in the Alps, rises on France's border?
+  options:
+    - Matterhorn
+    - Mont Blanc
+    - Eiger
+    - Jungfrau
+  correctIndex: 1
+  explanation: Mont Blanc (4,808 m) straddles the French–Italian border.
+- slug: fr-mont-saint-michel
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: When the tide rushes in, the abbey of Mont-Saint-Michel is surrounded by what?
+  options:
+    - Sand
+    - The sea
+    - A forest
+    - A lava moat
+  correctIndex: 1
+  explanation: Some of Europe's biggest tides briefly turn the rocky abbey into an island.
+- slug: fr-seine
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which river flows through Paris?
+  options:
+    - Garonne
+    - Rhône
+    - Loire
+    - Seine
+  correctIndex: 3
+  explanation: The Seine reaches the sea at the English Channel.
+  source: https://en.wikipedia.org/wiki/Seine
+- slug: fr-longest-river
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is the longest river in France?
+  options:
+    - Garonne
+    - Rhône
+    - Loire
+    - Seine
+  correctIndex: 2
+  explanation: The Loire runs for about 1,000 km.
+  source: https://en.wikipedia.org/wiki/Loire

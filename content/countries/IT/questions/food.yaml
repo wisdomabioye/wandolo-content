@@ -1,0 +1,12 @@
+- slug: it-food
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  question: Which famous food originated in Italy?
+  options:
+    - Sushi
+    - Pizza
+    - Tacos
+    - Curry
+  correctIndex: 1
+  explanation: Modern pizza was perfected in Naples.

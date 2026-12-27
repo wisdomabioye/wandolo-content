@@ -1,0 +1,52 @@
+- id: mx-cul-1
+  topic: culture
+  status: draft
+  title: The world's largest Spanish-speaking country
+  content: Mexico has more native Spanish speakers than any other country — over 120 million, far more than Spain itself.
+- id: mx-his-1
+  topic: history
+  status: draft
+  title: Home of chocolate and chillies
+  content: Chocolate, chillies, corn, tomatoes, and vanilla were all first cultivated in ancient Mexico and Mesoamerica — then carried to the rest of the world.
+- id: mx-his-2
+  topic: history
+  status: draft
+  title: A capital built on a lake
+  content: Mexico City stands on the drained bed of a lake, where the Aztecs built their island capital Tenochtitlan — and it slowly sinks to this day.
+- id: mx-cul-2
+  topic: culture
+  status: draft
+  title: A festival for the dead
+  content: On the Day of the Dead, families build colourful altars and gather in cemeteries to celebrate departed loved ones — a joyful tradition honoured by UNESCO.
+  imageUrl: countries/mx/fact-day-of-the-dead.webp
+- id: mx-his-3
+  topic: history
+  status: draft
+  title: A wonder of the Maya
+  content: Chichen Itza, with its great stepped pyramid of Kukulcán, is one of the New Seven Wonders of the World — and a marvel of Maya astronomy.
+  imageUrl: countries/mx/fact-chichen-itza.webp
+- id: mx-geo-1
+  topic: geography
+  status: draft
+  title: The biggest pyramid you've never seen
+  content: The Great Pyramid of Cholula is the largest pyramid by volume on Earth — but it's buried under a grassy hill with a church on top.
+- id: mx-nat-1
+  topic: nature
+  status: draft
+  title: A river of butterflies
+  content: Each winter, millions of monarch butterflies migrate thousands of kilometres to roost in the forests of central Mexico, painting whole trees orange.
+- id: mx-cul-3
+  topic: culture
+  status: draft
+  title: Cuisine worthy of world heritage
+  content: Traditional Mexican cooking — from mole to tamales — is recognised by UNESCO as part of humanity's intangible cultural heritage.
+- id: mx-geo-2
+  topic: geography
+  status: draft
+  title: Windows into the underworld
+  content: The Yucatán is riddled with cenotes — natural sinkholes of crystal-clear water that the Maya considered sacred gateways.
+- id: mx-cul-4
+  topic: culture
+  status: draft
+  title: The sound of the mariachi
+  content: Mariachi — strolling bands of trumpets, violins, and guitars in silver-studded suits — is Mexico's beloved musical tradition.

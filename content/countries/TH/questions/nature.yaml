@@ -1,0 +1,25 @@
+- slug: th-elephant
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which animal is Thailand's revered national symbol?
+  options:
+    - Tiger
+    - Elephant
+    - Peacock
+    - Buffalo
+  correctIndex: 1
+  explanation: The elephant — especially the white elephant — has long been linked to Thai royalty.
+- slug: th-cat
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which cat breed originally came from Thailand?
+  options:
+    - Siamese
+    - Abyssinian
+    - Maine Coon
+    - Persian
+  correctIndex: 0
+  explanation: It is named after the old name of the country.
+  source: https://en.wikipedia.org/wiki/Siamese_cat

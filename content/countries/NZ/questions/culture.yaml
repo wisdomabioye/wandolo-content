@@ -1,0 +1,36 @@
+- slug: nz-lotr
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which epic film trilogy was famously filmed in New Zealand?
+  options:
+    - Star Wars
+    - The Lord of the Rings
+    - Harry Potter
+    - Pirates of the Caribbean
+  correctIndex: 1
+  explanation: Its landscapes became Middle-earth — and you can visit the Hobbiton set.
+- slug: nz-haka
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: New Zealand's rugby team famously performs which ceremonial dance?
+  options:
+    - The haka
+    - The tango
+    - The hula
+    - Flamenco
+  correctIndex: 0
+  explanation: The All Blacks perform the Māori haka before each match.
+- slug: nz-bungee
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which adventure sport was launched commercially in Queenstown, New Zealand?
+  options:
+    - Skydiving
+    - Bungee jumping
+    - Surfing
+    - Skateboarding
+  correctIndex: 1
+  explanation: Commercial bungee jumping began near Queenstown in the late 1980s.

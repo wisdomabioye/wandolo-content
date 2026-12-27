@@ -1,0 +1,14 @@
+- slug: fr-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of France?
+  options:
+    - Spanish
+    - French
+    - German
+    - Italian
+  correctIndex: 1
+  explanation: French is also an official language in around thirty other countries.

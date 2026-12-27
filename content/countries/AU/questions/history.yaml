@@ -1,0 +1,89 @@
+- slug: au-canberra-why
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Why was Canberra chosen as Australia's capital?
+  options:
+    - It was the oldest city
+    - A compromise between Sydney and Melbourne
+    - It had the best harbour
+    - It was the largest city
+  correctIndex: 1
+  explanation: Sydney and Melbourne each wanted the honour, so a new capital was built between them.
+- slug: au-aboriginal-age
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Roughly how old is Aboriginal Australian culture, the world's oldest continuous culture?
+  options:
+    - About 5,000 years
+    - About 20,000 years
+    - About 65,000 years
+    - About 200,000 years
+  correctIndex: 2
+  explanation: Aboriginal Australians have maintained a continuous culture for around 65,000 years.
+- slug: au-federation
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did the Australian colonies federate into one nation?
+  options:
+    - "1788"
+    - "1927"
+    - "1942"
+    - "1901"
+  correctIndex: 3
+  explanation: The Commonwealth of Australia began on 1 January 1901.
+  source: https://en.wikipedia.org/wiki/Federation_of_Australia
+- slug: au-first-fleet
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The First Fleet arrived in Australia in which year?
+  options:
+    - "1788"
+    - "1851"
+    - "1801"
+    - "1770"
+  correctIndex: 0
+  explanation: The British fleet founded a settlement at Sydney Cove.
+  source: https://en.wikipedia.org/wiki/First_Fleet
+- slug: au-gold-rush
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which decade saw the start of Australia’s great gold rushes?
+  options:
+    - 1890s
+    - 1810s
+    - 1920s
+    - 1850s
+  correctIndex: 3
+  explanation: Finds in New South Wales and Victoria in 1851 drew huge numbers of people.
+  source: https://en.wikipedia.org/wiki/Australian_gold_rushes
+- slug: au-suffrage
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In 1902 Australia became one of the first nations to let most women do what at national level?
+  options:
+    - Own a passport
+    - Sit on a jury
+    - Serve in the army
+    - Vote and stand for parliament
+  correctIndex: 3
+  explanation: The Commonwealth Franchise Act 1902 excluded most Indigenous people, who waited far longer.
+  source: https://en.wikipedia.org/wiki/Commonwealth_Franchise_Act_1902
+- slug: au-mabo
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The 1992 Mabo decision of the High Court concerned what?
+  options:
+    - Indigenous land rights
+    - The national flag
+    - Uranium exports
+    - The voting age
+  correctIndex: 0
+  explanation: It recognised native title and rejected the idea that the land belonged to no one.
+  source: https://en.wikipedia.org/wiki/Mabo_v_Queensland_(No_2)

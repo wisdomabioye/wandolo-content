@@ -1,0 +1,76 @@
+- slug: br-brasilia-year
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: In what year was Brasília inaugurated as Brazil's capital?
+  options:
+    - "1922"
+    - "1960"
+    - "1988"
+    - "2000"
+  correctIndex: 1
+  explanation: Built in under four years, Brasília was inaugurated in 1960.
+- slug: br-independence-year
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did Brazil declare independence from Portugal?
+  options:
+    - "1822"
+    - "1808"
+    - "1889"
+    - "1815"
+  correctIndex: 0
+  explanation: Dom Pedro proclaimed it on 7 September 1822.
+  source: https://en.wikipedia.org/wiki/Independence_of_Brazil
+- slug: br-abolition
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The “Golden Law” of 1888 did what in Brazil?
+  options:
+    - Declared a republic
+    - Opened the gold mines
+    - Abolished slavery
+    - Gave women the vote
+  correctIndex: 2
+  explanation: Brazil was the last country in the Americas to abolish slavery.
+  source: https://en.wikipedia.org/wiki/Lei_%C3%81urea
+- slug: br-republic
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Brazil’s monarchy was replaced by a republic in which year?
+  options:
+    - "1889"
+    - "1822"
+    - "1964"
+    - "1930"
+  correctIndex: 0
+  explanation: The republic was proclaimed on 15 November 1889.
+  source: https://en.wikipedia.org/wiki/Proclamation_of_the_Republic_(Brazil)
+- slug: br-old-capital
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which city was Brazil’s capital immediately before Brasília?
+  options:
+    - São Paulo
+    - Recife
+    - Rio de Janeiro
+    - Salvador
+  correctIndex: 2
+  explanation: Rio held the role until 1960.
+  source: https://en.wikipedia.org/wiki/Rio_de_Janeiro
+- slug: br-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Brazil’s history in order, earliest first.
+  items:
+    - Cabral’s fleet reaches Brazil
+    - Independence is declared
+    - Slavery is abolished
+    - Brasília is inaugurated
+  explanation: 1500 · 1822 · 1888 · 1960
+  source: https://en.wikipedia.org/wiki/History_of_Brazil

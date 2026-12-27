@@ -1,0 +1,31 @@
+flagUrl: flags/nz.svg
+heroImageUrl: countries/nz/hero.webp
+landmarks:
+  - name: Milford Sound
+    description: A breathtaking fiord of sheer cliffs and waterfalls in the south-west, often called the eighth wonder of the world.
+    imageUrl: countries/nz/landmark-milford-sound.webp
+  - name: Hobbiton
+    description: The lush, hobbit-holed movie set near Matamata, preserved from the Middle-earth films.
+    imageUrl: countries/nz/landmark-hobbiton.webp
+  - name: Aoraki / Mount Cook
+    description: New Zealand's highest peak, a glacier-clad giant at the heart of the Southern Alps.
+    imageUrl: countries/nz/landmark-mount-cook.webp
+gallery:
+  - url: countries/nz/gallery-1.webp
+    caption: Mitre Peak rising sheer from the water at Milford Sound.
+  - url: countries/nz/gallery-2.webp
+    caption: The green, round-doored hobbit holes of Hobbiton.
+  - url: countries/nz/gallery-3.webp
+    caption: Rugby players performing the haka before a match.
+  - url: countries/nz/gallery-4.webp
+    caption: Snow-capped Aoraki / Mount Cook above a glacial lake.
+  - url: countries/nz/gallery-5.webp
+    caption: A geyser erupting amid the geothermal pools of Rotorua.
+  - url: countries/nz/gallery-6.webp
+    caption: A flightless kiwi bird foraging on the forest floor.
+  - url: countries/nz/gallery-7.webp
+    caption: A bungee jumper leaping from a gorge bridge near Queenstown.
+  - url: countries/nz/gallery-8.webp
+    caption: A flock of sheep grazing rolling emerald-green hills.
+  - url: countries/nz/gallery-9.webp
+    caption: An intricately carved Māori meeting house (wharenui).

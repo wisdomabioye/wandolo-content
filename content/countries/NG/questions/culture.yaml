@@ -1,0 +1,63 @@
+- slug: ng-nollywood
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Nigeria's prolific film industry is popularly known as what?
+  options:
+    - Bollywood
+    - Nollywood
+    - Hollywood
+    - Lollywood
+  correctIndex: 1
+  explanation: Nollywood is one of the world's largest film industries by volume, releasing well over a thousand films a year.
+- slug: ng-afrobeats
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which globally popular music genre originated in Nigeria?
+  options:
+    - Reggae
+    - Afrobeats
+    - Salsa
+    - Grime
+  correctIndex: 1
+  explanation: Afrobeats grew out of Nigeria's music scene and is now a worldwide phenomenon led by artists like Burna Boy and Wizkid.
+- slug: ng-soyinka
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which Nigerian won the 1986 Nobel Prize in Literature?
+  options:
+    - Chinua Achebe
+    - Wole Soyinka
+    - Ben Okri
+    - Chimamanda Ngozi Adichie
+  correctIndex: 1
+  explanation: Wole Soyinka was the first African to win the literature prize.
+  source: https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/
+- slug: ng-sukur
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which Nigerian site was the first African cultural landscape on the UNESCO World Heritage List?
+  options:
+    - Osun-Osogbo Sacred Grove
+    - Zuma Rock
+    - Sukur
+    - Benin City walls
+  correctIndex: 2
+  explanation: Sukur, in Adamawa State, was listed in 1999 for its terraced landscape and living culture.
+  source: https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Nigeria
+- slug: ng-osun-grove
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The Osun-Osogbo Sacred Grove is tied to the traditions of which people?
+  options:
+    - Hausa
+    - Igbo
+    - Yoruba
+    - Kanuri
+  correctIndex: 2
+  explanation: It is one of the last sacred forests that once bordered most Yoruba cities.
+  source: https://whc.unesco.org/en/list/1118

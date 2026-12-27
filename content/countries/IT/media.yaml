@@ -1,0 +1,31 @@
+flagUrl: flags/it.svg
+heroImageUrl: countries/it/hero.webp
+landmarks:
+  - name: Colosseum
+    description: The vast ancient amphitheatre at the centre of Rome, once home to gladiatorial games.
+    imageUrl: countries/it/landmark-colosseum.webp
+  - name: Leaning Tower of Pisa
+    description: The famously tilted marble bell tower that has leaned for over 800 years.
+    imageUrl: countries/it/landmark-pisa.webp
+  - name: Venice Canals
+    description: The waterways of Venice, where gondolas glide past palaces built on the lagoon.
+    imageUrl: countries/it/landmark-venice.webp
+gallery:
+  - url: countries/it/gallery-1.webp
+    caption: The Colosseum glowing golden at sunset in Rome.
+  - url: countries/it/gallery-2.webp
+    caption: A gondola gliding along a quiet Venetian canal.
+  - url: countries/it/gallery-3.webp
+    caption: The Leaning Tower of Pisa against a blue sky.
+  - url: countries/it/gallery-4.webp
+    caption: The red-tiled dome of Florence's cathedral over the city.
+  - url: countries/it/gallery-5.webp
+    caption: A wood-fired Neapolitan pizza fresh from the oven.
+  - url: countries/it/gallery-6.webp
+    caption: The pastel villages of the Cinque Terre clinging to the cliffs.
+  - url: countries/it/gallery-7.webp
+    caption: St Peter's Basilica rising above Vatican City.
+  - url: countries/it/gallery-8.webp
+    caption: Lava glowing on the slopes of Mount Etna at night.
+  - url: countries/it/gallery-9.webp
+    caption: The preserved Roman streets of ancient Pompeii beneath Vesuvius.

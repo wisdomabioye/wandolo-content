@@ -1,0 +1,37 @@
+- slug: jp-sumo
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which traditional wrestling sport is the national sport of Japan?
+  options:
+    - Judo
+    - Sumo
+    - Karate
+    - Kendo
+  correctIndex: 1
+  explanation: Sumo has roots in Shinto ritual and dates back well over a thousand years.
+- slug: jp-genji
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Who wrote "The Tale of Genji," often called the world's first novel?
+  options:
+    - Murasaki Shikibu
+    - Sei Shōnagon
+    - Matsuo Bashō
+    - Natsume Sōseki
+  correctIndex: 0
+  explanation: Murasaki Shikibu, a Heian-court lady-in-waiting, completed it around 1010 AD.
+- slug: jp-yukawa
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Japan’s first Nobel laureate, Hideki Yukawa, won in which field?
+  options:
+    - Physics
+    - Literature
+    - Chemistry
+    - Peace
+  correctIndex: 0
+  explanation: He won in 1949 for predicting the meson.
+  source: https://www.nobelprize.org/prizes/physics/1949/yukawa/facts/

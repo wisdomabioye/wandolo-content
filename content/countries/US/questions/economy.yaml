@@ -1,0 +1,15 @@
+- slug: us-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  source: https://www.federalreserve.gov/paymentsystems/coin_about.htm
+  tags:
+    - money
+  question: What is the currency of the United States?
+  options:
+    - Dollar
+    - Peso
+    - Pound
+    - Euro
+  correctIndex: 0
+  explanation: The US dollar ($) is the world's most widely used reserve currency.

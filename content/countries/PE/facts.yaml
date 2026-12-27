@@ -1,0 +1,52 @@
+- id: pe-his-1
+  topic: history
+  status: draft
+  title: The lost city in the clouds
+  content: Machu Picchu, an Inca citadel perched high in the Andes, was hidden by jungle for centuries before drawing the wider world's attention in 1911 — now a New Seven Wonder.
+  imageUrl: countries/pe/fact-machu-picchu.webp
+- id: pe-his-2
+  topic: history
+  status: draft
+  title: The largest empire of the Americas
+  content: Peru was the heart of the Inca Empire — the largest in the pre-Columbian Americas — ruled from the mountain capital of Cusco.
+- id: pe-tri-1
+  topic: history
+  status: draft
+  title: Giant drawings in the desert
+  content: The mysterious Nazca Lines — enormous figures of animals and shapes etched into the desert over 1,500 years ago — are best seen from the air.
+  imageUrl: countries/pe/fact-nazca-lines.webp
+- id: pe-cul-1
+  topic: culture
+  status: draft
+  title: The home of the potato
+  content: The potato was first cultivated in the Peruvian Andes thousands of years ago — and Peru still grows several thousand native varieties.
+- id: pe-geo-1
+  topic: geography
+  status: draft
+  title: A lake at the top of the world
+  content: Lake Titicaca, shared with Bolivia, is the highest navigable lake on Earth — its Uros people live on floating islands of woven reeds.
+- id: pe-nat-1
+  topic: nature
+  status: draft
+  title: Where the Amazon is born
+  content: Much of Peru is Amazon rainforest, and the great river's most distant source rises high in the Peruvian Andes.
+- id: pe-cul-2
+  topic: culture
+  status: draft
+  title: A cuisine the world adores
+  content: Peruvian food — led by fresh ceviche and hearty lomo saltado — is celebrated worldwide, and Lima is home to some of the planet's top restaurants.
+- id: pe-cul-3
+  topic: culture
+  status: draft
+  title: The living language of the Inca
+  content: Quechua, the language of the Inca, is still spoken by millions and remains one of Peru's official languages.
+- id: pe-nat-2
+  topic: nature
+  status: draft
+  title: Llamas and their soft-wooled cousins
+  content: The Andes are home to llamas and alpacas — pack animals and prized wool-givers domesticated in Peru thousands of years ago.
+- id: pe-geo-2
+  topic: geography
+  status: draft
+  title: A mountain striped like a rainbow
+  content: Vinicunca, or "Rainbow Mountain," reveals bands of red, gold, and turquoise rock — mineral layers exposed high in the Andes.

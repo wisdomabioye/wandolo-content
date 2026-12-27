@@ -1,0 +1,51 @@
+- id: th-his-1
+  topic: history
+  status: draft
+  title: The land that stayed free
+  content: Thailand is the only country in Southeast Asia never colonised by a European power — its name means "land of the free."
+- id: th-tri-1
+  topic: language
+  status: draft
+  title: The world's longest place name
+  content: Bangkok's full ceremonial name runs to around 170 letters — officially the longest place name in the world, so locals just say "Krung Thep."
+- id: th-cul-1
+  topic: culture
+  status: draft
+  title: A temple on every corner
+  content: With a deeply Buddhist culture, Thailand is dotted with tens of thousands of glittering temples, or "wats" — many roofed in gold.
+  imageUrl: countries/th/fact-temple.webp
+- id: th-cul-2
+  topic: culture
+  status: draft
+  title: Street food capital of the world
+  content: From pad thai to fiery tom yum, Thailand's street stalls are so celebrated that Bangkok is regularly ranked among the world's best places to eat.
+- id: th-cul-3
+  topic: culture
+  status: draft
+  title: A new year fought with water
+  content: Songkran, the Thai New Year in April, turns the whole country into a joyous nationwide water fight to wash away the old year.
+- id: th-cul-4
+  topic: culture
+  status: draft
+  title: The art of eight limbs
+  content: Muay Thai, the national sport, is a striking martial art that uses fists, elbows, knees, and shins — "the art of eight limbs."
+- id: th-tri-2
+  topic: culture
+  status: draft
+  title: A Buddha of solid gold
+  content: Bangkok's Wat Traimit holds the world's largest solid-gold Buddha — over five tonnes of gold, its true nature hidden for centuries under plaster.
+- id: th-geo-1
+  topic: geography
+  status: draft
+  title: Islands like postcards
+  content: Thailand's southern coasts are scattered with turquoise bays and limestone islands — Phuket and the Phi Phi Islands among the most famous.
+- id: th-cul-5
+  topic: culture
+  status: draft
+  title: A greeting with the hands
+  content: Thais greet one another with the "wai" — palms pressed together and a slight bow — the height of the hands signalling respect.
+- id: th-nat-1
+  topic: nature
+  status: draft
+  title: The royal elephant
+  content: The elephant is Thailand's revered national animal, long a symbol of royalty — white elephants were once reserved for the king.

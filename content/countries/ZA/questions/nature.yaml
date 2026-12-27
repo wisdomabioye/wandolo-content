@@ -1,0 +1,37 @@
+- slug: za-kruger
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous national park offers "Big Five" safaris in South Africa?
+  options:
+    - Serengeti
+    - Kruger National Park
+    - Maasai Mara
+    - Etosha
+  correctIndex: 1
+  explanation: Kruger is home to lions, leopards, rhinos, elephants, and buffalo.
+- slug: za-penguins
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which animal colony surprisingly lives on Boulders Beach near Cape Town?
+  options:
+    - Penguins
+    - Polar bears
+    - Walruses
+    - Flamingos
+  correctIndex: 0
+  explanation: A colony of African penguins lives on this warm Cape beach.
+- slug: za-protea
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is South Africa’s national flower?
+  options:
+    - Bird of paradise
+    - King protea
+    - Arum lily
+    - Barberton daisy
+  correctIndex: 1
+  explanation: The national cricket team is nicknamed after it.
+  source: https://en.wikipedia.org/wiki/Protea_cynaroides

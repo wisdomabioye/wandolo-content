@@ -1,0 +1,52 @@
+code: US
+code3: USA
+name: United States
+officialName: United States of America
+tagline: Fifty states stitched into one restless superpower — birthplace of jazz, Hollywood, and the national park, from skyscrapers to slot canyons.
+continent: North America
+region: North America
+capital: Washington, D.C.
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=US
+population: 341784857
+areaKm2: 9372610
+difficultyLevel: 1
+languages:
+  - English
+currencies:
+  - code: USD
+    name: United States dollar
+    symbol: $
+timezones:
+  - UTC-05:00
+  - UTC-06:00
+  - UTC-07:00
+  - UTC-08:00
+  - UTC-09:00
+  - UTC-10:00
+whyVisit:
+  - Gaze up at the Statue of Liberty, then lose yourself in the lights of Times Square.
+  - Stand on the rim of the Grand Canyon and watch geysers blow at Yellowstone.
+  - Road-trip from coast to coast — deserts, mountains, and big-city skylines in one country.
+etiquetteTip: Tipping is expected — around 15–20% at restaurants — and Americans are famously friendly and informal, quick with first names and small talk. Personal space and punctuality are appreciated.
+coordinates:
+  lat: 37.1
+  lng: -95.7
+neighbours:
+  - CA
+  - MX
+culture:
+  cuisine:
+    - The hamburger and the hot dog
+    - Slow-smoked barbecue
+    - Apple pie and fried chicken
+    - Regional specialities from Tex-Mex to deep-dish pizza
+  traditions:
+    - Thanksgiving dinner each November
+    - Fourth of July fireworks
+    - Baseball, the "national pastime"
+    - The great American road trip
+  music:
+    - Jazz and blues
+    - Rock 'n' roll
+    - Hip-hop
+    - Country

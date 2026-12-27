@@ -1,0 +1,12 @@
+- slug: cn-writing
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which writing system, used in China, is the oldest still in use today?
+  options:
+    - The Latin alphabet
+    - Chinese characters
+    - Cuneiform
+    - Hieroglyphs
+  correctIndex: 1
+  explanation: Chinese characters have been used continuously for thousands of years.

@@ -1,0 +1,53 @@
+code: FR
+code3: FRA
+name: France
+officialName: French Republic
+tagline: The world's most-visited country — a land of art, alps, and three-hour lunches, where everyday life is treated as a fine art.
+continent: Europe
+region: Western Europe
+capital: Paris
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FR
+population: 68997455
+areaKm2: 551695
+difficultyLevel: 1
+languages:
+  - French
+currencies:
+  - code: EUR
+    name: Euro
+    symbol: €
+timezones:
+  - UTC+01:00
+whyVisit:
+  - Climb the Eiffel Tower, meet the Mona Lisa, and linger over coffee like a true Parisian.
+  - Wander lavender fields in Provence, ski the Alps, and feast your way through wine country.
+  - Watch the tide race in around Mont-Saint-Michel and stroll the gilded halls of Versailles.
+etiquetteTip: A simple "Bonjour" before you speak — and "au revoir" as you leave — opens almost every door. Greetings and politeness matter enormously, and lunch is meant to be savoured, not rushed.
+coordinates:
+  lat: 46.2
+  lng: 2.2
+neighbours:
+  - AD
+  - BE
+  - CH
+  - DE
+  - ES
+  - IT
+  - LU
+  - MC
+culture:
+  cuisine:
+    - The baguette, crusty and warm from the boulangerie
+    - Croissants and other buttery viennoiserie
+    - Coq au vin — chicken braised in red wine
+    - Hundreds of cheeses, from creamy Brie to pungent Roquefort
+  traditions:
+    - Bastille Day on 14 July, marking the Revolution
+    - La bise — greeting with kisses on the cheeks
+    - Long, leisurely café and dining culture
+    - A deep reverence for wine and its regions
+  music:
+    - Chanson française
+    - Musette accordion
+    - French electronic and house
+    - Classical and opera

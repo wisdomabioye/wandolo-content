@@ -1,0 +1,27 @@
+- slug: th-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Thailand?
+  options:
+    - Baht
+    - Dong
+    - Ringgit
+    - Kip
+  correctIndex: 0
+  explanation: The Thai baht (฿) is the national currency.
+- slug: th-baht
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: One Thai baht is divided into 100 of what?
+  options:
+    - Kip
+    - Satang
+    - Riel
+    - Sen
+  correctIndex: 1
+  explanation: Satang coins are now rarely used.
+  source: https://en.wikipedia.org/wiki/Thai_baht

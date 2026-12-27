@@ -1,0 +1,99 @@
+- slug: ng-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Nigeria?
+  options:
+    - Lagos
+    - Abuja
+    - Kano
+    - Port Harcourt
+  correctIndex: 1
+  explanation: Abuja became Nigeria's capital in 1991, replacing Lagos — which remains the country's largest city.
+- slug: ng-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Nigeria located?
+  options:
+    - Asia
+    - Africa
+    - Europe
+    - South America
+  correctIndex: 1
+  explanation: Nigeria sits in West Africa, on the Gulf of Guinea.
+- slug: ng-most-populous-africa
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Nigeria is the most populous country in Africa.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: With over 220 million people, Nigeria has the largest population of any African country.
+- slug: ng-flag-identify
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Nigeria?
+  options:
+    - flags/ie.svg
+    - flags/ng.svg
+    - flags/it.svg
+    - flags/bd.svg
+  correctIndex: 1
+  explanation: Nigeria's flag is two green bands around a white centre — green for its forests and farmland, white for peace.
+- slug: ng-lagos-not-capital
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Lagos is the capital city of Nigeria.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 1
+  explanation: False — Lagos is the largest city, but Abuja has been the capital since 1991.
+- slug: ng-niger-river
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Nigeria takes its name from which river?
+  options:
+    - Nile
+    - Niger
+    - Congo
+    - Volta
+  correctIndex: 1
+  explanation: '"Nigeria" means "Niger area" — named after the River Niger, which flows through the country.'
+- slug: ng-highest-point
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: What is the highest mountain in Nigeria?
+  options:
+    - Aso Rock
+    - Chappal Waddi
+    - Zuma Rock
+    - Mount Patti
+  correctIndex: 1
+  explanation: Chappal Waddi (about 2,419 m), near the Cameroon border, is Nigeria's highest point.
+- slug: ng-confluence
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which town do the Niger and Benue rivers meet?
+  options:
+    - Onitsha
+    - Lokoja
+    - Makurdi
+    - Jebba
+  correctIndex: 1
+  explanation: Lokoja, the capital of Kogi State, sits at the confluence.
+  source: https://en.wikipedia.org/wiki/Lokoja

@@ -1,0 +1,104 @@
+- slug: eg-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Egypt?
+  options:
+    - Alexandria
+    - Cairo
+    - Luxor
+    - Giza
+  correctIndex: 1
+  explanation: Cairo, on the Nile, is the largest city in the Arab world.
+- slug: eg-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is most of Egypt located?
+  options:
+    - Africa
+    - Asia
+    - Europe
+    - South America
+  correctIndex: 0
+  explanation: Egypt is in north-east Africa (its Sinai Peninsula reaches into Asia).
+- slug: eg-nile
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  question: Which great river flows through Egypt?
+  options:
+    - Amazon
+    - Nile
+    - Congo
+    - Tigris
+  correctIndex: 1
+  explanation: The Nile is Egypt's lifeline — nearly everyone lives along it.
+- slug: eg-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Egypt?
+  options:
+    - flags/ye.svg
+    - flags/eg.svg
+    - flags/iq.svg
+    - flags/sy.svg
+  correctIndex: 1
+  explanation: Egypt's red-white-black flag carries the golden Eagle of Saladin in the centre.
+- slug: eg-suez
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which Egyptian canal links the Mediterranean and Red Seas?
+  options:
+    - Panama Canal
+    - Suez Canal
+    - Kiel Canal
+    - Grand Canal
+  correctIndex: 1
+  explanation: The Suez Canal lets ships skip the long voyage around Africa — about 12% of world trade passes through it.
+- slug: eg-nile-population
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Roughly what share of Egyptians live along the Nile and its delta?
+  options:
+    - About 25%
+    - About 50%
+    - About 75%
+    - About 95%
+  correctIndex: 3
+  explanation: The desert covers most of Egypt, so nearly everyone clusters on the thin green Nile corridor.
+- slug: eg-aswan
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which lake was created by the Aswan High Dam?
+  options:
+    - Lake Victoria
+    - Lake Tana
+    - Lake Moeris
+    - Lake Nasser
+  correctIndex: 3
+  explanation: Lake Nasser stretches into Sudan.
+  source: https://en.wikipedia.org/wiki/Lake_Nasser
+- slug: eg-sinai
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which peninsula gives Egypt territory in Asia?
+  options:
+    - Anatolian
+    - Musandam
+    - Sinai
+    - Arabian
+  correctIndex: 2
+  explanation: Sinai lies between the Mediterranean and the Red Sea.
+  source: https://en.wikipedia.org/wiki/Sinai_Peninsula

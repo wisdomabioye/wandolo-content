@@ -1,0 +1,24 @@
+- slug: mx-monarchs
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which insect migrates by the millions to Mexico's forests each winter?
+  options:
+    - Locusts
+    - Monarch butterflies
+    - Honeybees
+    - Dragonflies
+  correctIndex: 1
+  explanation: Monarch butterflies travel thousands of kilometres to roost in central Mexico.
+- slug: mx-cenotes
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Yucatán's natural water-filled sinkholes, sacred to the Maya, are called what?
+  options:
+    - Cenotes
+    - Fjords
+    - Oases
+    - Lagoons
+  correctIndex: 0
+  explanation: Cenotes are crystal-clear sinkholes the Maya saw as gateways to the underworld.

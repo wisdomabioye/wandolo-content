@@ -1,0 +1,13 @@
+- slug: br-pantanal
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is the name of the vast tropical wetland in western Brazil?
+  options:
+    - Caatinga
+    - Cerrado
+    - Pantanal
+    - Llanos
+  correctIndex: 2
+  explanation: The Pantanal is one of the largest wetlands on Earth.
+  source: https://en.wikipedia.org/wiki/Pantanal

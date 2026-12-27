@@ -1,0 +1,74 @@
+- slug: de-oktoberfest
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which German city hosts the world's largest Oktoberfest?
+  options:
+    - Berlin
+    - Munich
+    - Hamburg
+    - Cologne
+  correctIndex: 1
+  explanation: Munich's Oktoberfest draws around six million visitors each year.
+- slug: de-neuschwanstein
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which Bavarian fairy-tale castle is said to have inspired Disney?
+  options:
+    - Neuschwanstein
+    - Versailles
+    - Edinburgh Castle
+    - Bran Castle
+  correctIndex: 0
+  explanation: King Ludwig II's hilltop Neuschwanstein inspired Disney's castle imagery.
+- slug: de-christmas
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which holiday traditions spread to the world largely from Germany?
+  options:
+    - Halloween costumes
+    - The Christmas tree and Christmas markets
+    - Easter egg hunts
+    - Thanksgiving dinner
+  correctIndex: 1
+  explanation: The decorated tree, Advent calendar, and Christmas market are all German traditions.
+- slug: de-grimm
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Brothers Grimm are famous for collecting what?
+  options:
+    - Fairy tales
+    - Coins
+    - Maps
+    - Recipes
+  correctIndex: 0
+  explanation: Their collected tales include Cinderella, Hansel and Gretel, and Snow White.
+- slug: de-beethoven
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which German city was Beethoven born?
+  options:
+    - Hamburg
+    - Leipzig
+    - Bonn
+    - Salzburg
+  correctIndex: 2
+  explanation: He later made his career in Vienna.
+  source: https://en.wikipedia.org/wiki/Ludwig_van_Beethoven
+- slug: de-einstein
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Albert Einstein, born in Ulm, won the Nobel Prize in Physics for work on what?
+  options:
+    - The photoelectric effect
+    - X-rays
+    - Radioactivity
+    - General relativity
+  correctIndex: 0
+  explanation: The 1921 prize did not name relativity.
+  source: https://www.nobelprize.org/prizes/physics/1921/einstein/facts/

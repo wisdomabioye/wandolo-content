@@ -1,0 +1,36 @@
+- slug: jp-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Japan?
+  options:
+    - Korean
+    - Mandarin
+    - Japanese
+    - Thai
+  correctIndex: 2
+  explanation: Japanese is written with a mix of kanji, hiragana, and katakana.
+- slug: jp-shinkansen
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Japan's high-speed "bullet train" is called the Shinkansen.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Shinkansen opened in 1964 and is famous for its near-perfect punctuality.
+- slug: jp-writing-systems
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which combination of writing systems does the Japanese language use together?
+  options:
+    - Only kanji
+    - Kanji and hiragana only
+    - Kanji, hiragana, and katakana
+    - The Latin alphabet only
+  correctIndex: 2
+  explanation: Kanji came from Chinese characters; hiragana and katakana are home-grown syllabaries.

@@ -1,0 +1,64 @@
+- slug: nz-women-vote
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: In 1893, New Zealand became the first country in the world to do what?
+  options:
+    - Abolish slavery
+    - Give women the right to vote
+    - Land on the Moon
+    - Ban cars
+  correctIndex: 1
+  explanation: It was the first self-governing nation to grant women's suffrage.
+- slug: nz-waitangi
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The Treaty of Waitangi was first signed in which year?
+  options:
+    - "1893"
+    - "1907"
+    - "1769"
+    - "1840"
+  correctIndex: 3
+  explanation: It was signed by the British Crown and many Māori chiefs.
+  source: https://en.wikipedia.org/wiki/Treaty_of_Waitangi
+- slug: nz-tasman
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Who was the first European known to reach New Zealand, in 1642?
+  options:
+    - James Cook
+    - Abel Tasman
+    - Jean de Surville
+    - Ferdinand Magellan
+  correctIndex: 1
+  explanation: Cook arrived more than a century later.
+  source: https://en.wikipedia.org/wiki/Abel_Tasman
+- slug: nz-hillary
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which New Zealander, with Tenzing Norgay, first reached the summit of Everest?
+  options:
+    - Peter Blake
+    - Reinhold Messner
+    - Ernest Rutherford
+    - Edmund Hillary
+  correctIndex: 3
+  explanation: They reached the top in 1953.
+  source: https://en.wikipedia.org/wiki/Edmund_Hillary
+- slug: nz-rutherford
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The New Zealand-born Ernest Rutherford is known as the father of what?
+  options:
+    - Modern genetics
+    - Radio astronomy
+    - Nuclear physics
+    - Organic chemistry
+  correctIndex: 2
+  explanation: He showed that atoms have a nucleus.
+  source: https://en.wikipedia.org/wiki/Ernest_Rutherford

@@ -1,0 +1,105 @@
+- slug: nz-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of New Zealand?
+  options:
+    - Auckland
+    - Wellington
+    - Christchurch
+    - Hamilton
+  correctIndex: 1
+  explanation: Wellington is the capital; Auckland is the largest city.
+- slug: nz-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: New Zealand is part of which region of the world?
+  options:
+    - Oceania
+    - Asia
+    - Antarctica
+    - Europe
+  correctIndex: 0
+  explanation: New Zealand sits in the south-west Pacific, part of Oceania.
+- slug: nz-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to New Zealand?
+  options:
+    - flags/au.svg
+    - flags/nz.svg
+    - flags/gb.svg
+    - flags/fj.svg
+  correctIndex: 1
+  explanation: New Zealand's flag has the Union Jack and four red Southern Cross stars (Australia's stars are white, and it has six).
+- slug: nz-islands
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: New Zealand's two main landmasses are the North Island and the?
+  options:
+    - East Island
+    - South Island
+    - West Island
+    - Great Island
+  correctIndex: 1
+  explanation: The South Island holds the Southern Alps and the fiords.
+- slug: nz-sunrise
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: New Zealand is one of the first countries on Earth to do what each day?
+  options:
+    - See the sunrise
+    - See the sunset
+    - Reach midnight
+    - Reach noon
+  correctIndex: 0
+  explanation: Sitting just west of the International Date Line, it greets the new day early.
+- slug: nz-highest
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is New Zealand’s highest mountain?
+  options:
+    - Mount Taranaki
+    - Aoraki / Mount Cook
+    - Mount Ruapehu
+    - Mount Aspiring
+  correctIndex: 1
+  explanation: It is in the Southern Alps.
+  source: https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook
+- slug: nz-taupo
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is the largest lake in New Zealand?
+  options:
+    - Lake Te Anau
+    - Lake Wakatipu
+    - Lake Wānaka
+    - Lake Taupō
+  correctIndex: 3
+  explanation: It fills the caldera of a huge volcano.
+  source: https://en.wikipedia.org/wiki/Lake_Taup%C5%8D
+- slug: nz-cook-strait
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which strait separates the North and South Islands?
+  options:
+    - Bass Strait
+    - Foveaux Strait
+    - Torres Strait
+    - Cook Strait
+  correctIndex: 3
+  explanation: Ferries cross it between Wellington and Picton.
+  source: https://en.wikipedia.org/wiki/Cook_Strait

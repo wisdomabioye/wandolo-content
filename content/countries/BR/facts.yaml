@@ -1,0 +1,52 @@
+- id: br-nat-1
+  topic: nature
+  status: draft
+  title: Guardian of the Amazon
+  content: Around 60% of the Amazon rainforest — the largest on Earth — lies within Brazil, helping the country host more known species than anywhere else.
+  imageUrl: countries/br/fact-amazon.webp
+- id: br-geo-1
+  topic: geography
+  status: draft
+  title: A river that holds an ocean
+  content: The Amazon carries more water than the next seven largest rivers combined — about a fifth of all the river water that reaches the world's oceans.
+- id: br-cul-1
+  topic: culture
+  status: draft
+  title: The world's biggest party
+  content: Rio's Carnival draws millions into the streets each year for samba parades and block parties — the largest carnival on the planet.
+  imageUrl: countries/br/fact-carnival.webp
+- id: br-cul-2
+  topic: culture
+  status: draft
+  title: Five-time world champions
+  content: Brazil has won the FIFA World Cup five times — more than any other nation — and is the only country to play in every tournament since 1930.
+- id: br-his-1
+  topic: history
+  status: draft
+  title: A capital built from nothing
+  content: Brasília was carved out of empty highland and built in under four years, inaugurated in 1960 — a modernist city now protected by UNESCO.
+- id: br-cul-3
+  topic: culture
+  status: draft
+  title: The largest Portuguese-speaking nation
+  content: Brazil is the only Portuguese-speaking country in the Americas — and with over 200 million speakers, by far the largest in the world.
+- id: br-eco-1
+  topic: economy
+  status: draft
+  title: The world's coffee powerhouse
+  content: Brazil has been the world's largest coffee producer for more than 150 years, growing roughly a third of the global supply.
+- id: br-geo-2
+  topic: geography
+  status: draft
+  title: A giant among nations
+  content: Brazil is the fifth-largest country on Earth by area and borders all but two of South America's countries — every one except Chile and Ecuador.
+- id: br-nat-2
+  topic: nature
+  status: draft
+  title: Thunder of the falls
+  content: At the Iguazú Falls on the Argentine border, some 275 cascades roar across nearly three kilometres — taller and wider than Niagara.
+- id: br-tri-1
+  topic: culture
+  status: draft
+  title: The redeemer on the mountain
+  content: The 30-metre Christ the Redeemer statue (38 metres counting its pedestal), arms outstretched above Rio, was named one of the New Seven Wonders of the World in 2007.

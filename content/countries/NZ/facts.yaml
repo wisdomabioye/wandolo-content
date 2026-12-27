@@ -1,0 +1,52 @@
+- id: nz-geo-1
+  topic: geography
+  status: draft
+  title: Where the day begins
+  content: Sitting just west of the International Date Line, New Zealand is among the first places on Earth to greet each new day's sunrise.
+- id: nz-nat-1
+  topic: nature
+  status: draft
+  title: More sheep than people
+  content: New Zealand has long had far more sheep than people — between four and five sheep for every person — a legacy of its vast green pastures.
+- id: nz-cul-1
+  topic: culture
+  status: draft
+  title: The home of the haka
+  content: The Māori, New Zealand's indigenous Polynesian people, gave the world the haka — the thunderous ceremonial dance famously performed by the All Blacks.
+  imageUrl: countries/nz/fact-haka.webp
+- id: nz-his-1
+  topic: history
+  status: draft
+  title: First to let women vote
+  content: In 1893, New Zealand became the first self-governing country in the world to grant women the right to vote.
+- id: nz-cul-2
+  topic: culture
+  status: draft
+  title: Middle-earth on film
+  content: The "Lord of the Rings" and "Hobbit" films were shot across New Zealand's dramatic landscapes — and you can still visit the Hobbiton movie set.
+  imageUrl: countries/nz/fact-hobbiton.webp
+- id: nz-nat-2
+  topic: nature
+  status: draft
+  title: A land without snakes
+  content: New Zealand has no native snakes and almost no dangerous wildlife — its isolation let unique flightless birds, like the kiwi, evolve instead.
+- id: nz-cul-3
+  topic: culture
+  status: draft
+  title: A nation named for a bird
+  content: 'The kiwi — a shy, flightless national bird — gives New Zealanders their own affectionate nickname: "Kiwis."'
+- id: nz-tri-1
+  topic: culture
+  status: draft
+  title: The birthplace of the bungee
+  content: Commercial bungee jumping was launched in Queenstown in the late 1980s — helping crown New Zealand the adventure-sports capital of the world.
+- id: nz-geo-2
+  topic: geography
+  status: draft
+  title: Two islands, endless drama
+  content: New Zealand's two main islands pack in fiords, glaciers, volcanoes, and geysers — from steaming Rotorua to the cliffs of Milford Sound.
+- id: nz-cul-4
+  topic: culture
+  status: draft
+  title: Two names, one country
+  content: In the Māori language, New Zealand is "Aotearoa" — often translated as the "land of the long white cloud."

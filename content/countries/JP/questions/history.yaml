@@ -1,0 +1,76 @@
+- slug: jp-fuji-eruption
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: In what year did Mount Fuji last erupt?
+  options:
+    - "1707"
+    - "1850"
+    - "1923"
+    - "2011"
+  correctIndex: 0
+  explanation: The 1707 Hōei eruption dusted Tokyo (then Edo) with ash; Fuji has been quiet since.
+- slug: jp-meiji-year
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The Meiji Restoration returned power to the emperor in which year?
+  options:
+    - "1603"
+    - "1868"
+    - "1912"
+    - "1945"
+  correctIndex: 1
+  explanation: It ended the Tokugawa shogunate in 1868.
+  source: https://en.wikipedia.org/wiki/Meiji_Restoration
+- slug: jp-heian-capital
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Emperor Kanmu moved the court in 794 to a city now known as what?
+  options:
+    - Nara
+    - Kamakura
+    - Kyoto
+    - Osaka
+  correctIndex: 2
+  explanation: Heian-kyō later became Kyoto.
+  source: https://en.wikipedia.org/wiki/Heian-ky%C5%8D
+- slug: jp-dejima
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: During Japan’s long isolation, Dutch traders were confined to which artificial island?
+  options:
+    - Dejima
+    - Hashima
+    - Odaiba
+    - Sado
+  correctIndex: 0
+  explanation: Dejima, off Nagasaki, was Japan’s official window to the Dutch.
+  source: https://en.wikipedia.org/wiki/Dejima
+- slug: jp-article-9
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Article 9 of Japan’s postwar constitution is famous for what?
+  options:
+    - Separating religion and state
+    - Renouncing war
+    - Giving women the vote
+    - Defining the emperor as head of government
+  correctIndex: 1
+  explanation: The constitution took effect in 1947 and has not been formally amended.
+  source: https://en.wikipedia.org/wiki/Article_9_of_the_Japanese_Constitution
+- slug: jp-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Japan’s history in order, earliest first.
+  items:
+    - The court moves to Heian-kyō
+    - Dutch traders move to Dejima
+    - The Meiji Restoration
+    - The postwar constitution takes effect
+  explanation: 794 · 1641 · 1868 · 1947
+  source: https://en.wikipedia.org/wiki/History_of_Japan

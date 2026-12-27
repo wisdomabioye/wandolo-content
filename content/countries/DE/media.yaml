@@ -1,0 +1,31 @@
+flagUrl: flags/de.svg
+heroImageUrl: countries/de/hero.webp
+landmarks:
+  - name: Brandenburg Gate
+    description: The neoclassical triumphal gate in Berlin, a symbol of German division and, later, reunification.
+    imageUrl: countries/de/landmark-brandenburg-gate.webp
+  - name: Neuschwanstein Castle
+    description: The fairy-tale hilltop castle built for King Ludwig II in Bavaria, said to have inspired Disney.
+    imageUrl: countries/de/landmark-neuschwanstein.webp
+  - name: Cologne Cathedral
+    description: A vast Gothic cathedral that took over 600 years to complete, towering above the Rhine.
+    imageUrl: countries/de/landmark-cologne-cathedral.webp
+gallery:
+  - url: countries/de/gallery-1.webp
+    caption: The Brandenburg Gate lit up at night in central Berlin.
+  - url: countries/de/gallery-2.webp
+    caption: Neuschwanstein Castle rising above autumn forest in Bavaria.
+  - url: countries/de/gallery-3.webp
+    caption: A glowing Christmas market with stalls and a towering tree.
+  - url: countries/de/gallery-4.webp
+    caption: Steins of beer and pretzels at Munich's Oktoberfest.
+  - url: countries/de/gallery-5.webp
+    caption: The twin Gothic spires of Cologne Cathedral above the Rhine.
+  - url: countries/de/gallery-6.webp
+    caption: A misty trail winding through the dense Black Forest.
+  - url: countries/de/gallery-7.webp
+    caption: A preserved, graffiti-covered section of the Berlin Wall.
+  - url: countries/de/gallery-8.webp
+    caption: Half-timbered houses lining a cobbled medieval town square.
+  - url: countries/de/gallery-9.webp
+    caption: A sports car streaking along an open stretch of Autobahn.

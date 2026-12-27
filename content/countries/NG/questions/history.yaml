@@ -1,0 +1,87 @@
+- slug: ng-benin-bronzes
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The renowned Benin Bronzes were created by which historical kingdom?
+  options:
+    - Kingdom of Benin
+    - Mali Empire
+    - Ashanti Kingdom
+    - Kingdom of Kush
+  correctIndex: 0
+  explanation: The Benin Bronzes were cast in the Kingdom of Benin, in present-day southern Nigeria; many were looted by British forces in 1897.
+- slug: ng-capital-year
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: In which year did Abuja officially become Nigeria's capital?
+  options:
+    - "1960"
+    - "1976"
+    - "1991"
+    - "2004"
+  correctIndex: 2
+  explanation: Planned from 1976, Abuja formally replaced Lagos as the capital in 1991.
+- slug: ng-nok-culture
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which ancient culture of what is now Nigeria is famous for its early terracotta sculptures?
+  options:
+    - Nok
+    - Igbo-Ukwu
+    - Ife
+    - Benin
+  correctIndex: 0
+  explanation: The Nok culture (roughly 1500 BC–500 BC) produced some of the oldest known sculptures in sub-Saharan Africa.
+- slug: ng-sokoto-founder
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who led the jihad that created the Sokoto Caliphate in the early 1800s?
+  options:
+    - Usman dan Fodio
+    - Ahmadu Bello
+    - Queen Amina
+    - Oba Ewuare
+  correctIndex: 0
+  explanation: Usman dan Fodio’s movement began in 1804 and he headed the new caliphate.
+  source: https://en.wikipedia.org/wiki/Sokoto_Caliphate
+- slug: ng-amalgamation-year
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year were Northern and Southern Nigeria joined into one colony?
+  options:
+    - "1897"
+    - "1914"
+    - "1946"
+    - "1960"
+  correctIndex: 1
+  explanation: Lord Lugard signed the amalgamation on 1 January 1914.
+  source: https://www.cfr.org/articles/lord-lugard-created-nigeria-104-years-ago
+- slug: ng-independence-day
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: On which date did Nigeria become independent from Britain?
+  options:
+    - 1 October 1960
+    - 6 March 1957
+    - 12 December 1963
+    - 29 May 1999
+  correctIndex: 0
+  explanation: Independence came on 1 October 1960; Nigeria became a republic three years later.
+  source: https://en.wikipedia.org/wiki/History_of_Nigeria
+- slug: ng-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Nigeria’s history in order, earliest first.
+  items:
+    - The Sokoto jihad begins
+    - North and South are amalgamated
+    - Independence from Britain
+    - Abuja becomes the capital
+  explanation: 1804 · 1914 · 1960 · 1991
+  source: https://en.wikipedia.org/wiki/History_of_Nigeria

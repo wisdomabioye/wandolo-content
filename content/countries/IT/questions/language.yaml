@@ -1,0 +1,14 @@
+- slug: it-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Italy?
+  options:
+    - Spanish
+    - Italian
+    - Latin
+    - French
+  correctIndex: 1
+  explanation: Italian evolved from Latin, the language of ancient Rome.

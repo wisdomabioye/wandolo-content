@@ -1,0 +1,58 @@
+code: BR
+code3: BRA
+name: Brazil
+officialName: Federative Republic of Brazil
+tagline: A continent-sized carnival of rainforest, football, and rhythm — where the Amazon breathes and the beat never really stops.
+continent: South America
+region: South America
+capital: Brasília
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BR
+population: 212812405
+areaKm2: 8515767
+difficultyLevel: 1
+languages:
+  - Portuguese
+currencies:
+  - code: BRL
+    name: Brazilian real
+    symbol: R$
+timezones:
+  - UTC-05:00
+  - UTC-04:00
+  - UTC-03:00
+  - UTC-02:00
+whyVisit:
+  - Lose yourself in Carnival, then learn to samba where the rhythm was born.
+  - Cruise the Amazon, stand in the spray of Iguazú, and ride the cable car up Sugarloaf.
+  - Watch the sun set over Rio from beneath Christ the Redeemer's outstretched arms.
+etiquetteTip: Brazilians are warm and tactile — expect cheek kisses and hugs, and don't rush straight to business. The "OK" hand sign is rude here, so give a thumbs-up instead.
+coordinates:
+  lat: -14.2
+  lng: -51.9
+neighbours:
+  - AR
+  - BO
+  - CO
+  - GF
+  - GY
+  - PE
+  - PY
+  - SR
+  - UY
+  - VE
+culture:
+  cuisine:
+    - Feijoada — a hearty black-bean and pork stew
+    - Pão de queijo, chewy cheese bread
+    - Churrasco, Brazilian-style barbecue
+    - Brigadeiros, chocolate-fudge party sweets
+  traditions:
+    - Carnival, the country's riotous pre-Lenten festival
+    - Capoeira, the dance-like martial art born among enslaved Africans
+    - Festa Junina, the colourful winter harvest celebrations
+    - Football — a national passion bordering on religion
+  music:
+    - Samba
+    - Bossa nova
+    - Forró
+    - MPB (Música Popular Brasileira)

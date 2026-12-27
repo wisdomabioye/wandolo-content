@@ -1,0 +1,23 @@
+- slug: ca-churchill
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which Canadian town is called the "polar bear capital of the world"?
+  options:
+    - Churchill
+    - Banff
+    - Whistler
+    - Yellowknife
+  correctIndex: 0
+  explanation: Polar bears gather near Churchill, on Hudson Bay, each autumn.
+- slug: ca-coastline
+  type: true_false
+  difficulty: 4
+  status: draft
+  question: Canada has the longest coastline of any country.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Its coastline runs along the Atlantic, Pacific and Arctic oceans.
+  source: https://en.wikipedia.org/wiki/Geography_of_Canada

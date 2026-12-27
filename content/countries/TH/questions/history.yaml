@@ -1,0 +1,86 @@
+- slug: th-colonised-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Thailand was never colonised by a European power.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: It's the only Southeast Asian country to have stayed independent — its name means "land of the free."
+- slug: th-never-colonised
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Thailand is the only country in Southeast Asia never to have been what?
+  options:
+    - Independent
+    - Colonised by a European power
+    - A monarchy
+    - A democracy
+  correctIndex: 1
+  explanation: It skilfully kept its independence as neighbours fell to colonial empires.
+- slug: th-siam
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What was Thailand officially called before 1939?
+  options:
+    - Indochina
+    - Ceylon
+    - Siam
+    - Burma
+  correctIndex: 2
+  explanation: The country was officially renamed Thailand in June 1939.
+  source: https://en.wikipedia.org/wiki/Names_of_Thailand
+- slug: th-1932
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What changed in Siam after the revolution of 1932?
+  options:
+    - It became a colony
+    - Absolute monarchy became constitutional monarchy
+    - The capital moved to Bangkok
+    - It became a republic
+  correctIndex: 1
+  explanation: The king remained head of state under a constitution.
+  source: https://en.wikipedia.org/wiki/Siamese_revolution_of_1932
+- slug: th-chakri
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is the name of Thailand’s ruling royal house?
+  options:
+    - Konbaung
+    - Sukhothai
+    - Chakri
+    - Mangrai
+  correctIndex: 2
+  explanation: The dynasty was founded in 1782.
+  source: https://en.wikipedia.org/wiki/Chakri_dynasty
+- slug: th-ayutthaya
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which city, sacked in 1767, was the capital of a great Siamese kingdom for centuries?
+  options:
+    - Pattaya
+    - Chiang Mai
+    - Ayutthaya
+    - Phuket
+  correctIndex: 2
+  explanation: Its ruins are a World Heritage Site.
+  source: https://en.wikipedia.org/wiki/Ayutthaya_Kingdom
+- slug: th-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Thai history in order, earliest first.
+  items:
+    - The Ayutthaya Kingdom is founded
+    - Ayutthaya falls
+    - The revolution ends absolute monarchy
+    - The country is first renamed Thailand
+  explanation: 1351 · 1767 · 1932 · 1939
+  source: https://en.wikipedia.org/wiki/History_of_Thailand

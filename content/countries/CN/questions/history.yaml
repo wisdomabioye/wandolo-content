@@ -1,0 +1,122 @@
+- slug: cn-wall-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: The Great Wall is located in China.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Great Wall winds for over 21,000 km across northern China.
+- slug: cn-great-wall
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which ancient wall stretches across northern China?
+  options:
+    - Hadrian's Wall
+    - The Great Wall
+    - The Berlin Wall
+    - The Western Wall
+  correctIndex: 1
+  explanation: The Great Wall was built and rebuilt over many centuries.
+- slug: cn-inventions
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which is one of ancient China's "Four Great Inventions"?
+  options:
+    - The telephone
+    - Gunpowder
+    - The light bulb
+    - The steam engine
+  correctIndex: 1
+  explanation: The four were papermaking, printing, gunpowder, and the compass.
+- slug: cn-terracotta
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is the army of clay soldiers buried with China's first emperor called?
+  options:
+    - The Terracotta Army
+    - The Immortals
+    - The Red Army
+    - The Praetorian Guard
+  correctIndex: 0
+  explanation: Around 8,000 life-sized warriors guard the tomb near Xi'an.
+- slug: cn-forbidden-city
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The former imperial palace complex in Beijing is known as the?
+  options:
+    - Forbidden City
+    - Summer Palace
+    - Potala Palace
+    - Red Fort
+  correctIndex: 0
+  explanation: The Forbidden City has around 9,000 rooms and housed emperors for nearly 500 years.
+- slug: cn-prc-founded
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was the People’s Republic of China proclaimed?
+  options:
+    - "1912"
+    - "1949"
+    - "1937"
+    - "1966"
+  correctIndex: 1
+  explanation: Mao Zedong proclaimed it on 1 October 1949.
+  source: https://en.wikipedia.org/wiki/Proclamation_of_the_People's_Republic_of_China
+- slug: cn-first-emperor
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was the first emperor of a unified China?
+  options:
+    - Kublai Khan
+    - Qin Shi Huang
+    - Emperor Taizong
+    - Liu Bang
+  correctIndex: 1
+  explanation: He unified the warring states in 221 BC.
+  source: https://en.wikipedia.org/wiki/Qin_Shi_Huang
+- slug: cn-last-dynasty
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which was China’s last imperial dynasty?
+  options:
+    - Qing
+    - Song
+    - Tang
+    - Ming
+  correctIndex: 0
+  explanation: The Qing fell after the 1911 Revolution.
+  source: https://en.wikipedia.org/wiki/Qing_dynasty
+- slug: cn-grand-canal
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: China’s Grand Canal links Beijing with which city?
+  options:
+    - Hangzhou
+    - Guangzhou
+    - Chengdu
+    - Xi’an
+  correctIndex: 0
+  explanation: It is the longest artificial waterway in the world.
+  source: https://en.wikipedia.org/wiki/Grand_Canal_(China)
+- slug: cn-dynasty-order
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these Chinese dynasties in order, earliest first.
+  items:
+    - Han
+    - Tang
+    - Ming
+    - Qing
+  explanation: Han, then Tang, Ming and Qing.
+  source: https://en.wikipedia.org/wiki/Dynasties_of_China

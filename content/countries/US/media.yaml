@@ -1,0 +1,31 @@
+flagUrl: flags/us.svg
+heroImageUrl: countries/us/hero.webp
+landmarks:
+  - name: Statue of Liberty
+    description: The copper statue in New York Harbor, a global symbol of freedom and welcome.
+    imageUrl: countries/us/landmark-statue-of-liberty.webp
+  - name: Grand Canyon
+    description: The immense, layered gorge carved by the Colorado River in Arizona.
+    imageUrl: countries/us/landmark-grand-canyon.webp
+  - name: Golden Gate Bridge
+    description: The soaring red suspension bridge spanning the entrance to San Francisco Bay.
+    imageUrl: countries/us/landmark-golden-gate.webp
+gallery:
+  - url: countries/us/gallery-1.webp
+    caption: The Statue of Liberty against the Manhattan skyline.
+  - url: countries/us/gallery-2.webp
+    caption: The layered cliffs of the Grand Canyon at sunset.
+  - url: countries/us/gallery-3.webp
+    caption: The Golden Gate Bridge emerging from San Francisco fog.
+  - url: countries/us/gallery-4.webp
+    caption: The neon dazzle of Times Square at night.
+  - url: countries/us/gallery-5.webp
+    caption: A geyser erupting amid the steaming basins of Yellowstone.
+  - url: countries/us/gallery-6.webp
+    caption: The faces of Mount Rushmore carved into the Black Hills.
+  - url: countries/us/gallery-7.webp
+    caption: A classic diner burger and fries on a checkered table.
+  - url: countries/us/gallery-8.webp
+    caption: An empty desert highway stretching toward distant mesas.
+  - url: countries/us/gallery-9.webp
+    caption: Autumn colour blazing across the forests of New England.

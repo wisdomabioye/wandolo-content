@@ -1,0 +1,31 @@
+flagUrl: flags/ke.svg
+heroImageUrl: countries/ke/hero.webp
+landmarks:
+  - name: Maasai Mara
+    description: Kenya's flagship reserve, famed for big cats and the Great Migration of wildebeest.
+    imageUrl: countries/ke/landmark-maasai-mara.webp
+  - name: Mount Kenya
+    description: Africa's second-highest mountain, a glacier-capped volcano that lends the country its name.
+    imageUrl: countries/ke/landmark-mount-kenya.webp
+  - name: Amboseli National Park
+    description: Elephant country at the foot of Kilimanjaro, with classic views of the snow-capped peak across the border.
+    imageUrl: countries/ke/landmark-amboseli.webp
+gallery:
+  - url: countries/ke/gallery-1.webp
+    caption: Wildebeest crossing a river during the Great Migration.
+  - url: countries/ke/gallery-2.webp
+    caption: A lioness resting in the golden grass of the Maasai Mara.
+  - url: countries/ke/gallery-3.webp
+    caption: Elephants beneath the snows of Kilimanjaro in Amboseli.
+  - url: countries/ke/gallery-4.webp
+    caption: Thousands of flamingos turning a Rift Valley lake pink.
+  - url: countries/ke/gallery-5.webp
+    caption: Maasai warriors in red shukas leaping in the adumu dance.
+  - url: countries/ke/gallery-6.webp
+    caption: A plate of nyama choma with ugali and kachumbari.
+  - url: countries/ke/gallery-7.webp
+    caption: The glaciers and jagged peaks of Mount Kenya at dawn.
+  - url: countries/ke/gallery-8.webp
+    caption: A dhow sailing off the white sands of the Swahili coast.
+  - url: countries/ke/gallery-9.webp
+    caption: Tea pickers working the bright green highland plantations.

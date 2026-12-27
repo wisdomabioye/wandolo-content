@@ -1,0 +1,59 @@
+code: CN
+code3: CHN
+name: China
+officialName: People's Republic of China
+tagline: A civilization 5,000 years deep and a country racing into the future — home of the Great Wall, giant pandas, and the world's fastest trains.
+continent: Asia
+region: Eastern Asia
+capital: Beijing
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CN
+population: 1406585000
+areaKm2: 9706961
+difficultyLevel: 2
+languages:
+  - Chinese
+currencies:
+  - code: CNY
+    name: Chinese yuan
+    symbol: ¥
+timezones:
+  - UTC+08:00
+whyVisit:
+  - Walk the Great Wall, wander the Forbidden City, and meet the Terracotta Army.
+  - Cuddle up to panda country in Chengdu and drift past the dreamlike peaks of Guilin.
+  - Feast on dumplings and hot pot, then ride a 350 km/h bullet train into a neon megacity.
+etiquetteTip: Offer and receive things — business cards, gifts, tea — with both hands as a sign of respect. Tipping isn't customary, and a little effort with "nǐ hǎo" (hello) and "xièxie" (thank you) goes a long way.
+coordinates:
+  lat: 35.9
+  lng: 104.2
+neighbours:
+  - AF
+  - BT
+  - IN
+  - KG
+  - KP
+  - KZ
+  - LA
+  - MM
+  - MN
+  - NP
+  - PK
+  - RU
+  - TJ
+  - VN
+culture:
+  cuisine:
+    - Dumplings (jiaozi), folded and steamed or fried
+    - Peking duck, lacquered and crisp-skinned
+    - Dim sum, a parade of small bites
+    - Fiery Sichuan hot pot
+  traditions:
+    - Lunar New Year, the biggest festival of the year
+    - The Mid-Autumn Festival and its mooncakes
+    - Calligraphy and brush painting
+    - Tai chi practised in parks at dawn
+  music:
+    - Traditional guzheng and erhu
+    - Peking opera
+    - C-pop
+    - Folk and regional styles

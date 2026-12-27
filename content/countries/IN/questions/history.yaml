@@ -1,0 +1,121 @@
+- slug: in-taj-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: The Taj Mahal is located in India.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Taj Mahal stands in Agra, in northern India.
+- slug: in-taj-mahal
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which white-marble monument was built by an emperor for his beloved wife?
+  options:
+    - Taj Mahal
+    - Red Fort
+    - Lotus Temple
+    - Qutub Minar
+  correctIndex: 0
+  explanation: Shah Jahan built the Taj Mahal in the 1600s for Mumtaz Mahal.
+- slug: in-democracy-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: India is the world's largest democracy.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: With over 900 million eligible voters, India holds the world's largest elections.
+- slug: in-zero
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which mathematical concept was developed by ancient Indian mathematicians?
+  options:
+    - The concept of zero
+    - Calculus
+    - The Pythagorean theorem
+    - Logarithms
+  correctIndex: 0
+  explanation: India developed zero as a number and the decimal place-value system the world uses today.
+- slug: in-independence
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did India become independent from Britain?
+  options:
+    - "1935"
+    - "1919"
+    - "1947"
+    - "1950"
+  correctIndex: 2
+  explanation: Independence came on 15 August 1947.
+  source: https://en.wikipedia.org/wiki/Indian_Independence_Act_1947
+- slug: in-republic-day
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: India’s Republic Day on 26 January marks what?
+  options:
+    - Independence from Britain
+    - Gandhi’s birth
+    - The constitution coming into force
+    - The end of the Salt March
+  correctIndex: 2
+  explanation: The constitution took effect in 1950.
+  source: https://en.wikipedia.org/wiki/Republic_Day_(India)
+- slug: in-nehru
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was India’s first prime minister?
+  options:
+    - Mahatma Gandhi
+    - Rajendra Prasad
+    - Vallabhbhai Patel
+    - Jawaharlal Nehru
+  correctIndex: 3
+  explanation: Nehru served from 1947 until 1964.
+  source: https://en.wikipedia.org/wiki/Jawaharlal_Nehru
+- slug: in-salt-march
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Gandhi’s 1930 march to the sea protested a British tax on what?
+  options:
+    - Cotton
+    - Rice
+    - Tea
+    - Salt
+  correctIndex: 3
+  explanation: The Salt March ended at Dandi.
+  source: https://en.wikipedia.org/wiki/Salt_March
+- slug: in-ashoka
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which emperor turned towards Buddhism after the bloody conquest of Kalinga?
+  options:
+    - Chandragupta Maurya
+    - Akbar
+    - Ashoka
+    - Harsha
+  correctIndex: 2
+  explanation: The lion capital from one of his pillars is India’s national emblem.
+  source: https://en.wikipedia.org/wiki/Ashoka
+- slug: in-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in India’s history in order, earliest first.
+  items:
+    - Ashoka’s reign
+    - The Mughal Empire is founded
+    - The Salt March
+    - Independence
+  explanation: 3rd century BC · 1526 · 1930 · 1947
+  source: https://en.wikipedia.org/wiki/History_of_India

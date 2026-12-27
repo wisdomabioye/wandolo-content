@@ -1,0 +1,25 @@
+- slug: au-opera-house
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which sail-shaped building stands on Sydney Harbour?
+  options:
+    - Sydney Opera House
+    - Marina Bay Sands
+    - Burj Khalifa
+    - The Shard
+  correctIndex: 0
+  explanation: The Sydney Opera House, opened in 1973, is a UNESCO World Heritage Site.
+- slug: au-white
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Who was the first Australian to win the Nobel Prize in Literature?
+  options:
+    - Peter Carey
+    - Patrick White
+    - Les Murray
+    - Thomas Keneally
+  correctIndex: 1
+  explanation: Patrick White won in 1973.
+  source: https://www.nobelprize.org/prizes/literature/1973/white/facts/

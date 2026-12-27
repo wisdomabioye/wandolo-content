@@ -1,0 +1,49 @@
+- slug: br-world-cups
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: How many times has Brazil won the FIFA World Cup?
+  options:
+    - Three
+    - Four
+    - Five
+    - Seven
+  correctIndex: 2
+  explanation: Brazil's five titles are the most of any nation.
+- slug: br-redeemer
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous statue stands above Rio de Janeiro?
+  options:
+    - Statue of Liberty
+    - Christ the Redeemer
+    - The Motherland Calls
+    - David
+  correctIndex: 1
+  explanation: Christ the Redeemer was named one of the New Seven Wonders of the World in 2007.
+- slug: br-carnival
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is the name of Brazil's huge pre-Lenten festival?
+  options:
+    - Diwali
+    - Carnival
+    - Oktoberfest
+    - Holi
+  correctIndex: 1
+  explanation: Rio's Carnival is the largest in the world, drawing millions into the streets.
+- slug: br-bossa-nova
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which musical style did João Gilberto and Tom Jobim help create in the late 1950s?
+  options:
+    - Forró
+    - Choro
+    - Axé
+    - Bossa nova
+  correctIndex: 3
+  explanation: Bossa nova grew out of samba in Rio.
+  source: https://en.wikipedia.org/wiki/Bossa_nova

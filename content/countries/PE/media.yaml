@@ -1,0 +1,31 @@
+flagUrl: flags/pe.svg
+heroImageUrl: countries/pe/hero.webp
+landmarks:
+  - name: Machu Picchu
+    description: The breathtaking Inca citadel set on a ridge high above the Urubamba River.
+    imageUrl: countries/pe/landmark-machu-picchu.webp
+  - name: Nazca Lines
+    description: Vast ancient geoglyphs etched across the southern desert, best seen from the air.
+    imageUrl: countries/pe/landmark-nazca-lines.webp
+  - name: Lake Titicaca
+    description: The highest navigable lake in the world, dotted with reed islands and ringed by mountains.
+    imageUrl: countries/pe/landmark-titicaca.webp
+gallery:
+  - url: countries/pe/gallery-1.webp
+    caption: Machu Picchu wreathed in morning mist above the valley.
+  - url: countries/pe/gallery-2.webp
+    caption: The hummingbird figure of the Nazca Lines seen from above.
+  - url: countries/pe/gallery-3.webp
+    caption: Reed islands of the Uros people floating on Lake Titicaca.
+  - url: countries/pe/gallery-4.webp
+    caption: A plate of fresh ceviche with sweet potato and corn.
+  - url: countries/pe/gallery-5.webp
+    caption: The striped slopes of Rainbow Mountain in the high Andes.
+  - url: countries/pe/gallery-6.webp
+    caption: A woman in bright Andean dress with a llama in Cusco.
+  - url: countries/pe/gallery-7.webp
+    caption: The colonial plaza and cathedral of Cusco at dusk.
+  - url: countries/pe/gallery-8.webp
+    caption: Terraced Inca fields cascading through the Sacred Valley.
+  - url: countries/pe/gallery-9.webp
+    caption: Stalls of colourful woven textiles at an Andean market.

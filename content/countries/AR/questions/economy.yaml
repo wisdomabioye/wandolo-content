@@ -1,0 +1,14 @@
+- slug: ar-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Argentina?
+  options:
+    - Peso
+    - Real
+    - Sol
+    - Boliviano
+  correctIndex: 0
+  explanation: The Argentine peso uses the "$" sign.

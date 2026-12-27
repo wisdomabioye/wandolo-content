@@ -1,0 +1,51 @@
+- id: in-cul-1
+  topic: culture
+  status: draft
+  title: The world's most populous nation
+  content: With over 1.4 billion people, India passed China in 2023 to become the most populous country on Earth — and the world's largest democracy.
+- id: in-his-1
+  topic: history
+  status: draft
+  title: The country that invented zero
+  content: The concept of zero as a number, and the decimal place-value system the world now uses, were developed by Indian mathematicians over a thousand years ago.
+- id: in-cul-2
+  topic: culture
+  status: draft
+  title: A nation of a thousand tongues
+  content: India recognises 22 scheduled languages and is home to more than a thousand others — its banknotes print value in many scripts at once.
+- id: in-his-2
+  topic: history
+  status: draft
+  title: A monument to love
+  content: The Taj Mahal, a white-marble mausoleum at Agra, was built by Emperor Shah Jahan in the 1600s for his beloved wife, Mumtaz Mahal.
+  imageUrl: countries/in/fact-taj-mahal.webp
+- id: in-cul-3
+  topic: culture
+  status: draft
+  title: Bigger than Hollywood
+  content: India's film industry, led by Bollywood, produces more movies each year than any other country — often bursting with song and dance.
+- id: in-his-3
+  topic: history
+  status: draft
+  title: Birthplace of great faiths
+  content: Four of the world's major religions — Hinduism, Buddhism, Jainism, and Sikhism — were all born in India.
+- id: in-geo-1
+  topic: geography
+  status: draft
+  title: A clock half an hour off
+  content: All of India keeps a single time zone set at UTC+5:30 — one of the few countries in the world running on a half-hour offset.
+- id: in-tri-1
+  topic: culture
+  status: draft
+  title: The largest gathering on Earth
+  content: The Kumbh Mela, a Hindu pilgrimage held every few years, draws tens of millions of people — the largest peaceful gathering of humans anywhere.
+- id: in-cul-4
+  topic: culture
+  status: draft
+  title: Where chess began
+  content: Chess traces back to the ancient Indian game of chaturanga — and yoga, too, has its roots in India thousands of years ago.
+- id: in-geo-2
+  topic: geography
+  status: draft
+  title: Roof of the world on its border
+  content: India's northern frontier runs along the Himalayas, the planet's highest mountain range, which feeds the sacred River Ganges.

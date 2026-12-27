@@ -1,0 +1,37 @@
+- slug: nz-maori
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What are the indigenous people of New Zealand called?
+  options:
+    - Aboriginals
+    - Māori
+    - Inuit
+    - Sami
+  correctIndex: 1
+  explanation: The Māori are New Zealand's indigenous Polynesian people.
+- slug: nz-aotearoa
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: What is New Zealand's Māori name?
+  options:
+    - Aotearoa
+    - Sápmi
+    - Nunavut
+    - Rapa Nui
+  correctIndex: 0
+  explanation: Aotearoa is often translated as "land of the long white cloud."
+- slug: nz-official
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which of these became an official language of New Zealand in 2006?
+  options:
+    - New Zealand Sign Language
+    - Mandarin
+    - Samoan
+    - Hindi
+  correctIndex: 0
+  explanation: Te reo Māori gained official status earlier, in 1987.
+  source: https://en.wikipedia.org/wiki/New_Zealand_Sign_Language

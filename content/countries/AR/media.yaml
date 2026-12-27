@@ -1,0 +1,29 @@
+flagUrl: flags/ar.svg
+heroImageUrl: countries/ar/hero.webp
+landmarks:
+  - name: Iguazú Falls
+    description: A vast wall of waterfalls in subtropical rainforest on the border with Brazil.
+    imageUrl: countries/ar/landmark-iguazu.webp
+  - name: Perito Moreno Glacier
+    description: A towering, advancing glacier in Patagonia that thunders as ice calves into the lake.
+    imageUrl: countries/ar/landmark-perito-moreno.webp
+  - name: Obelisco of Buenos Aires
+    description: The white monument at the heart of the capital, where the city gathers to celebrate.
+    imageUrl: countries/ar/landmark-obelisco.webp
+gallery:
+  - url: countries/ar/gallery-1.webp
+    caption: Tango dancers mid-step on a Buenos Aires street.
+  - url: countries/ar/gallery-2.webp
+    caption: The blue ice of the Perito Moreno Glacier in Patagonia.
+  - url: countries/ar/gallery-3.webp
+    caption: The thundering curtains of Iguazú Falls.
+  - url: countries/ar/gallery-4.webp
+    caption: A sizzling asado grill loaded with cuts of beef.
+  - url: countries/ar/gallery-5.webp
+    caption: The colourful corrugated houses of La Boca's Caminito.
+  - url: countries/ar/gallery-6.webp
+    caption: The jagged peaks of Mount Fitz Roy at dawn in Patagonia.
+  - url: countries/ar/gallery-7.webp
+    caption: A gourd of yerba mate with a silver straw.
+  - url: countries/ar/gallery-8.webp
+    caption: Vineyards spread beneath the Andes near Mendoza.

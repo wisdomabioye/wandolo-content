@@ -1,0 +1,13 @@
+- slug: za-languages
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  source: https://www.gov.za/news/speeches/president-cyril-ramaphosa-signing-ceremony-south-african-sign-language-bill-19-jul
+  question: How many official languages does South Africa recognise?
+  options:
+    - Two
+    - Six
+    - Twelve
+    - Twenty
+  correctIndex: 2
+  explanation: Twelve since 2023, when South African Sign Language was added — among the most of any country.

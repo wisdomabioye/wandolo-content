@@ -1,0 +1,45 @@
+code: JP
+code3: JPN
+name: Japan
+officialName: Japan
+tagline: Where bullet trains glide past thousand-year-old shrines — a country that perfected both the future and the art of slowing down.
+continent: Asia
+region: Eastern Asia
+capital: Tokyo
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JP
+population: 123366734
+areaKm2: 377930
+difficultyLevel: 1
+languages:
+  - Japanese
+currencies:
+  - code: JPY
+    name: Japanese yen
+    symbol: ¥
+timezones:
+  - UTC+09:00
+whyVisit:
+  - Ride a bullet train from neon Tokyo to the temples of Kyoto in an afternoon.
+  - Soak in an onsen, slurp ramen, and watch cherry blossoms drift over a castle moat.
+  - Climb — or simply gaze at — Mount Fuji, then lose yourself in a thousand-year-old shrine.
+etiquetteTip: A small bow goes a long way, shoes come off indoors, and tipping isn't expected — good service is simply the standard. Slurping your noodles, though, is a compliment.
+coordinates:
+  lat: 36.2
+  lng: 138.3
+neighbours: []
+culture:
+  cuisine:
+    - Sushi and sashimi, prepared with near-ritual precision
+    - Ramen, with regional broths from miso to tonkotsu
+    - Tempura — seafood and vegetables in a feather-light batter
+    - Okonomiyaki, the savoury Osaka-style "as-you-like-it" pancake
+  traditions:
+    - The tea ceremony (chadō), a meditation in hospitality
+    - Hanami — picnicking beneath the cherry blossoms
+    - Sumo, the centuries-old national sport of the wrestling ring
+    - Onsen bathing in natural volcanic hot springs
+  music:
+    - J-pop
+    - Taiko drumming
+    - Traditional gagaku court music
+    - Enka ballads

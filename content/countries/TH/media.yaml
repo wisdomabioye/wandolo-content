@@ -1,0 +1,31 @@
+flagUrl: flags/th.svg
+heroImageUrl: countries/th/hero.webp
+landmarks:
+  - name: Grand Palace
+    description: The dazzling former royal palace in Bangkok, home to the revered Emerald Buddha.
+    imageUrl: countries/th/landmark-grand-palace.webp
+  - name: Wat Arun
+    description: The "Temple of Dawn" on the Chao Phraya River, its spires encrusted with porcelain.
+    imageUrl: countries/th/landmark-wat-arun.webp
+  - name: Phi Phi Islands
+    description: Limestone islands rising from turquoise water in the Andaman Sea, famed for their beaches.
+    imageUrl: countries/th/landmark-phi-phi.webp
+gallery:
+  - url: countries/th/gallery-1.webp
+    caption: The golden spires of Bangkok's Grand Palace gleaming in the sun.
+  - url: countries/th/gallery-2.webp
+    caption: Wat Arun's porcelain-studded towers above the river at dusk.
+  - url: countries/th/gallery-3.webp
+    caption: Long-tail boats moored beneath limestone cliffs in the Andaman Sea.
+  - url: countries/th/gallery-4.webp
+    caption: A sizzling street-food stall plating up fresh pad thai.
+  - url: countries/th/gallery-5.webp
+    caption: Vendors paddling produce-laden boats at a floating market.
+  - url: countries/th/gallery-6.webp
+    caption: Sky lanterns rising into the night during Loy Krathong.
+  - url: countries/th/gallery-7.webp
+    caption: A Muay Thai fighter training in a ringside gym.
+  - url: countries/th/gallery-8.webp
+    caption: The brick spires of the ancient ruins at Ayutthaya.
+  - url: countries/th/gallery-9.webp
+    caption: An elephant bathing in a forest river in northern Thailand.

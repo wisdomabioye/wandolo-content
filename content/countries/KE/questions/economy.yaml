@@ -1,0 +1,39 @@
+- slug: ke-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Kenya?
+  options:
+    - Shilling
+    - Rand
+    - Naira
+    - Birr
+  correctIndex: 0
+  explanation: The Kenyan shilling (KSh) is the national currency.
+- slug: ke-mpesa
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: What is the name of the pioneering mobile-money service that began in Kenya in 2007?
+  options:
+    - M-Pesa
+    - PayPal
+    - Venmo
+    - Alipay
+  correctIndex: 0
+  explanation: M-Pesa let people send money by text and made Kenya a global leader in mobile finance.
+- slug: ke-tea
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Kenya is one of the world’s largest exporters of which drink crop?
+  options:
+    - Grapes
+    - Hops
+    - Cocoa
+    - Tea
+  correctIndex: 3
+  explanation: Tea is among Kenya’s biggest earners.
+  source: https://en.wikipedia.org/wiki/Tea_production_in_Kenya

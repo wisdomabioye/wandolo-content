@@ -1,0 +1,25 @@
+- slug: cn-migration
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which event triggers the world's largest annual human migration in China?
+  options:
+    - National Day
+    - Lunar New Year
+    - The Mid-Autumn Festival
+    - Singles' Day
+  correctIndex: 1
+  explanation: Hundreds of millions travel home for Lunar New Year each year.
+- slug: cn-mo-yan
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which writer from China won the 2012 Nobel Prize in Literature?
+  options:
+    - Lu Xun
+    - Lao She
+    - Yu Hua
+    - Mo Yan
+  correctIndex: 3
+  explanation: Mo Yan wrote “Red Sorghum”.
+  source: https://www.nobelprize.org/prizes/literature/2012/summary/

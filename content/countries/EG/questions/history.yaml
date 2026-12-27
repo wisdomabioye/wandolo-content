@@ -1,0 +1,145 @@
+- slug: eg-pyramids-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: The Great Pyramids are located in Egypt.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Pyramids of Giza sit on the edge of Cairo.
+- slug: eg-sphinx-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The Great Sphinx has the body of a lion.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Sphinx has a lion's body and a human (pharaoh's) head.
+- slug: eg-hieroglyphs
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What was the ancient Egyptian writing system of pictures and symbols called?
+  options:
+    - Cuneiform
+    - Hieroglyphs
+    - Runes
+    - Sanskrit
+  correctIndex: 1
+  explanation: Hieroglyphs combined sound-signs and picture-signs, carved across temples and tombs.
+- slug: eg-pyramid-age
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Roughly how old is the Great Pyramid of Giza?
+  options:
+    - About 1,000 years
+    - About 2,500 years
+    - About 4,500 years
+    - About 8,000 years
+  correctIndex: 2
+  explanation: Built around 2560 BC, it's the only Ancient Wonder still standing.
+- slug: eg-rosetta
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which stone helped scholars finally decode Egyptian hieroglyphs?
+  options:
+    - Rosetta Stone
+    - Stone of Scone
+    - Blarney Stone
+    - Philosopher's Stone
+  correctIndex: 0
+  explanation: The Rosetta Stone repeats one decree in three scripts, providing the key in the 1820s.
+- slug: eg-cleopatra
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Cleopatra lived closer in time to which event than to the building of the Great Pyramid?
+  options:
+    - The fall of Rome
+    - The Moon landing
+    - The Renaissance
+    - The Crusades
+  correctIndex: 1
+  explanation: The pyramids were already ~2,500 years old in Cleopatra's day — she's nearer to us than to them.
+- slug: eg-suez-opened
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did the Suez Canal open?
+  options:
+    - "1956"
+    - "1902"
+    - "1869"
+    - "1805"
+  correctIndex: 2
+  explanation: It opened to shipping in November 1869.
+  source: https://en.wikipedia.org/wiki/Suez_Canal
+- slug: eg-nasser
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which president nationalised the Suez Canal in 1956?
+  options:
+    - Anwar Sadat
+    - Mohamed Naguib
+    - Hosni Mubarak
+    - Gamal Abdel Nasser
+  correctIndex: 3
+  explanation: Nationalisation triggered the Suez Crisis.
+  source: https://en.wikipedia.org/wiki/Suez_Crisis
+- slug: eg-tutankhamun
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who led the dig that found Tutankhamun’s tomb in 1922?
+  options:
+    - Auguste Mariette
+    - Jean-François Champollion
+    - Howard Carter
+    - Flinders Petrie
+  correctIndex: 2
+  explanation: The tomb was in the Valley of the Kings.
+  source: https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun
+- slug: eg-champollion
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Who is credited with deciphering Egyptian hieroglyphs in 1822?
+  options:
+    - Karl Richard Lepsius
+    - Giovanni Belzoni
+    - Howard Carter
+    - Jean-François Champollion
+  correctIndex: 3
+  explanation: Champollion worked from the Rosetta Stone and other texts.
+  source: https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion
+- slug: eg-djoser
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Egypt’s earliest colossal stone pyramid, the step pyramid at Saqqara, was built for which king?
+  options:
+    - Khafre
+    - Ramesses II
+    - Khufu
+    - Djoser
+  correctIndex: 3
+  explanation: Imhotep is credited with its design.
+  source: https://en.wikipedia.org/wiki/Pyramid_of_Djoser
+- slug: eg-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Egypt’s history in order, earliest first.
+  items:
+    - The Great Pyramid is built
+    - Alexander the Great takes Egypt
+    - The Suez Canal opens
+    - The canal is nationalised
+  explanation: c. 2600 BC · 332 BC · 1869 · 1956
+  source: https://en.wikipedia.org/wiki/History_of_Egypt

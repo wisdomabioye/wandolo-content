@@ -1,0 +1,51 @@
+code: IT
+code3: ITA
+name: Italy
+officialName: Italian Republic
+tagline: An open-air museum shaped like a boot — birthplace of the Roman Empire, the Renaissance, pizza, and the art of doing everything beautifully.
+continent: Europe
+region: Southern Europe
+capital: Rome
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IT
+population: 58943146
+areaKm2: 301336
+difficultyLevel: 1
+languages:
+  - Italian
+currencies:
+  - code: EUR
+    name: Euro
+    symbol: €
+timezones:
+  - UTC+01:00
+whyVisit:
+  - Walk through 2,000 years of history from the Colosseum to the Vatican in a single day.
+  - Drift down Venice's canals, climb Pisa's leaning tower, and stand in Renaissance Florence.
+  - Eat your way through pizza, pasta, and gelato — then sip espresso like a local.
+etiquetteTip: Food is taken seriously — don't ask for a cappuccino after lunch, and never put cheese on seafood pasta. A relaxed pace and warm greetings (often with a kiss on each cheek) are the norm.
+coordinates:
+  lat: 41.9
+  lng: 12.6
+neighbours:
+  - AT
+  - CH
+  - FR
+  - SI
+  - SM
+  - VA
+culture:
+  cuisine:
+    - Pizza, perfected in Naples
+    - Fresh pasta in hundreds of shapes
+    - Gelato, Italy's silky ice cream
+    - Espresso, sipped standing at the bar
+  traditions:
+    - The evening passeggiata, a leisurely stroll
+    - The Carnival of Venice and its elaborate masks
+    - Opera, an Italian invention
+    - Long, sociable family meals
+  music:
+    - Opera (Verdi, Puccini)
+    - Classical
+    - Italian pop and canzone
+    - Folk traditions like the tarantella

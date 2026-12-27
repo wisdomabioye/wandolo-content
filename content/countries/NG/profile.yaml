@@ -1,0 +1,49 @@
+code: NG
+code3: NGA
+name: Nigeria
+officialName: Federal Republic of Nigeria
+tagline: Loud, creative, and impossible to ignore — the West African giant where Afrobeats and Nollywood were born.
+continent: Africa
+region: Western Africa
+capital: Abuja
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG
+population: 237527782
+areaKm2: 923768
+difficultyLevel: 1
+languages:
+  - English
+currencies:
+  - code: NGN
+    name: Nigerian naira
+    symbol: ₦
+timezones:
+  - UTC+01:00
+whyVisit:
+  - Dance to Afrobeats where the global sound was born — then eat your weight in jollof and suya.
+  - Stand beneath Zuma Rock, climb Olumo, and watch elephants drink at Yankari's warm springs.
+  - Feel Lagos — fast, loud, and endlessly creative — one of the world's great megacities in the making.
+etiquetteTip: Greetings carry real weight — take a moment to say hello and ask after someone's family or health before getting to business, and always greet elders first.
+coordinates:
+  lat: 9.1
+  lng: 8.7
+neighbours:
+  - BJ
+  - CM
+  - NE
+  - TD
+culture:
+  cuisine:
+    - Jollof rice — the smoky party centrepiece
+    - Egusi soup with pounded yam (iyán)
+    - Suya, spiced grilled-meat skewers
+    - Moi moi, steamed bean pudding
+  traditions:
+    - The Durbar — thundering horseback processions in the northern emirates
+    - The Eyo masquerade, when white-robed figures fill the streets of Lagos
+    - New Yam festivals across the south-east, marking the harvest
+    - The Argungu fishing festival in the north-west
+  music:
+    - Afrobeats
+    - Highlife
+    - Fuji
+    - Jùjú

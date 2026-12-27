@@ -1,0 +1,48 @@
+- slug: nz-kiwi-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The kiwi is a flightless bird native to New Zealand.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The kiwi gives New Zealanders their nickname, "Kiwis."
+- slug: nz-snakes
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: New Zealand famously has no native species of which animal?
+  options:
+    - Snakes
+    - Birds
+    - Fish
+    - Insects
+  correctIndex: 0
+  explanation: Its isolation left it without native snakes — and full of unique flightless birds.
+- slug: nz-tuatara
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which New Zealand reptile is the only survivor of an ancient order?
+  options:
+    - Iguana
+    - Tuatara
+    - Skink
+    - Gecko
+  correctIndex: 1
+  explanation: Its relatives thrived in the age of dinosaurs.
+  source: https://en.wikipedia.org/wiki/Tuatara
+- slug: nz-moa
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What was the moa?
+  options:
+    - A giant flightless bird
+    - A marine reptile
+    - A tree-dwelling bat
+    - A large river fish
+  correctIndex: 0
+  explanation: Moa died out a few centuries after people arrived.
+  source: https://en.wikipedia.org/wiki/Moa

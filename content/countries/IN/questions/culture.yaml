@@ -1,0 +1,74 @@
+- slug: in-bollywood
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: India's huge Hindi-language film industry is nicknamed what?
+  options:
+    - Nollywood
+    - Bollywood
+    - Hollywood
+    - Hallyu
+  correctIndex: 1
+  explanation: Bollywood produces more films a year than any other industry.
+- slug: in-holi
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which Indian festival is famous as the "festival of colours"?
+  options:
+    - Diwali
+    - Holi
+    - Hanami
+    - Carnival
+  correctIndex: 1
+  explanation: During Holi, people throw bright coloured powders to celebrate spring.
+- slug: in-religion
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which of these major world religions was born in India?
+  options:
+    - Christianity
+    - Islam
+    - Buddhism
+    - Judaism
+  correctIndex: 2
+  explanation: Hinduism, Buddhism, Jainism, and Sikhism all originated in India.
+- slug: in-kumbh-mela
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: India's Kumbh Mela is famous as the world's largest what?
+  options:
+    - Music festival
+    - Peaceful human gathering
+    - Sporting event
+    - Trade fair
+  correctIndex: 1
+  explanation: The Hindu pilgrimage draws tens of millions — the biggest human gathering on Earth.
+- slug: in-tagore
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was the first Indian to win a Nobel Prize, for literature in 1913?
+  options:
+    - Rabindranath Tagore
+    - C. V. Raman
+    - Sarojini Naidu
+    - R. K. Narayan
+  correctIndex: 0
+  explanation: Tagore also wrote India’s national anthem.
+  source: https://www.nobelprize.org/prizes/literature/1913/tagore/facts/
+- slug: in-chess
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Chess is thought to descend from an ancient Indian game called what?
+  options:
+    - Kabaddi
+    - Chaturanga
+    - Pachisi
+    - Carrom
+  correctIndex: 1
+  explanation: Chaturanga spread to Persia and onwards.
+  source: https://en.wikipedia.org/wiki/Chaturanga

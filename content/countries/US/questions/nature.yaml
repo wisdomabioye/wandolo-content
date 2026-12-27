@@ -1,0 +1,24 @@
+- slug: us-grand-canyon
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous canyon is found in Arizona, USA?
+  options:
+    - Fish River Canyon
+    - Grand Canyon
+    - Colca Canyon
+    - Verdon Gorge
+  correctIndex: 1
+  explanation: The Grand Canyon was carved by the Colorado River over millions of years.
+- slug: us-yellowstone
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which US site became the world's first national park in 1872?
+  options:
+    - Yosemite
+    - Yellowstone
+    - Grand Canyon
+    - Everglades
+  correctIndex: 1
+  explanation: Yellowstone, atop a giant volcano, was the world's first national park.

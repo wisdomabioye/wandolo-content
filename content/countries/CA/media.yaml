@@ -1,0 +1,31 @@
+flagUrl: flags/ca.svg
+heroImageUrl: countries/ca/hero.webp
+landmarks:
+  - name: Niagara Falls
+    description: The thundering waterfalls on the US–Canada border, a torrent of mist and rainbows.
+    imageUrl: countries/ca/landmark-niagara-falls.webp
+  - name: Banff National Park
+    description: Turquoise lakes and snow-capped peaks in the Canadian Rockies, the country's oldest national park.
+    imageUrl: countries/ca/landmark-banff.webp
+  - name: CN Tower
+    description: The slender tower soaring above Toronto, once the world's tallest free-standing structure.
+    imageUrl: countries/ca/landmark-cn-tower.webp
+gallery:
+  - url: countries/ca/gallery-1.webp
+    caption: Turquoise Lake Louise beneath the snowy peaks of Banff.
+  - url: countries/ca/gallery-2.webp
+    caption: Mist rising from the thundering Niagara Falls.
+  - url: countries/ca/gallery-3.webp
+    caption: The CN Tower lit up above the Toronto skyline at night.
+  - url: countries/ca/gallery-4.webp
+    caption: The green aurora borealis swirling over a snowy forest.
+  - url: countries/ca/gallery-5.webp
+    caption: A plate of steaming poutine with cheese curds and gravy.
+  - url: countries/ca/gallery-6.webp
+    caption: A polar bear padding across the snow near Churchill.
+  - url: countries/ca/gallery-7.webp
+    caption: Maple leaves blazing red and gold in an autumn forest.
+  - url: countries/ca/gallery-8.webp
+    caption: The cobbled, historic streets of Old Quebec City.
+  - url: countries/ca/gallery-9.webp
+    caption: Sap buckets hanging from maple trees in a sugar bush.

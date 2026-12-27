@@ -1,0 +1,36 @@
+- slug: us-hollywood
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which US city is the home of Hollywood?
+  options:
+    - New York
+    - Los Angeles
+    - Miami
+    - Las Vegas
+  correctIndex: 1
+  explanation: Hollywood is a district of Los Angeles and the heart of the film industry.
+- slug: us-baseball
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which sport is known as America's "national pastime"?
+  options:
+    - Basketball
+    - Baseball
+    - American football
+    - Ice hockey
+  correctIndex: 1
+  explanation: Baseball earned the nickname long before the rise of football and basketball.
+- slug: us-jazz
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which of these music genres was born in the United States?
+  options:
+    - Reggae
+    - Jazz
+    - Flamenco
+    - Fado
+  correctIndex: 1
+  explanation: Jazz emerged in New Orleans, one of several genres born in the US.

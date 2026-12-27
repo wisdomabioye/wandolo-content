@@ -1,0 +1,13 @@
+- slug: pe-vargas-llosa
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which Peruvian novelist won the 2010 Nobel Prize in Literature?
+  options:
+    - César Vallejo
+    - Mario Vargas Llosa
+    - Julio Ramón Ribeyro
+    - José María Arguedas
+  correctIndex: 1
+  explanation: Born in Arequipa, he died in Lima in 2025.
+  source: https://www.nobelprize.org/prizes/literature/2010/summary/

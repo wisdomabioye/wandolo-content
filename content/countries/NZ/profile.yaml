@@ -1,0 +1,47 @@
+code: NZ
+code3: NZL
+name: New Zealand
+officialName: New Zealand
+tagline: A wild green corner at the bottom of the world — Middle-earth made real, where Māori culture runs deep and the sheep outnumber the people.
+continent: Oceania
+region: Australia and New Zealand
+capital: Wellington
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NZ
+population: 5324700
+areaKm2: 270467
+difficultyLevel: 2
+languages:
+  - English
+  - Māori
+  - New Zealand Sign Language
+currencies:
+  - code: NZD
+    name: New Zealand dollar
+    symbol: $
+timezones:
+  - UTC+12:00
+whyVisit:
+  - Cruise the cliffs and waterfalls of Milford Sound and wander the green lanes of Hobbiton.
+  - Throw yourself off a bridge in Queenstown, then soak in the geothermal pools of Rotorua.
+  - Learn the haka, hike beneath Aoraki / Mount Cook, and meet the proud Māori heart of Aotearoa.
+etiquetteTip: New Zealanders ("Kiwis") are friendly, modest, and informal — boastfulness falls flat. Treat Māori customs with respect — a hongi (pressing noses) is a traditional greeting, and remove your shoes before entering a marae.
+coordinates:
+  lat: -40.9
+  lng: 174.9
+neighbours: []
+culture:
+  cuisine:
+    - Hangi — food slow-cooked in an earth oven
+    - Pavlova, a meringue dessert piled with fruit
+    - Fish and chips by the sea
+    - Lamb and fresh kiwifruit
+  traditions:
+    - The haka and Māori marae customs
+    - A national devotion to rugby
+    - The great outdoors and adventure sports
+    - Waitangi Day, marking the founding treaty
+  music:
+    - Māori waiata and kapa haka
+    - Indie and pop
+    - Folk and singer-songwriter
+    - Pasifika rhythms

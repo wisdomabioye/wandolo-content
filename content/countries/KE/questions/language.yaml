@@ -1,0 +1,35 @@
+- slug: ke-languages-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Both English and Swahili are official languages of Kenya.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Swahili and English are Kenya's two official languages.
+- slug: ke-safari-meaning
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What does the Swahili word "safari" mean?
+  options:
+    - Lion
+    - Journey
+    - Sunset
+    - Grassland
+  correctIndex: 1
+  explanation: It simply means "journey" — and entered English from Swahili.
+- slug: ke-swahili-family
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Swahili belongs to which family of African languages?
+  options:
+    - Cushitic
+    - Semitic
+    - Nilotic
+    - Bantu
+  correctIndex: 3
+  explanation: It has borrowed many words from Arabic.
+  source: https://en.wikipedia.org/wiki/Swahili_language

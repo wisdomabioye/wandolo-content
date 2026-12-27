@@ -1,0 +1,59 @@
+- slug: gb-shakespeare
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which celebrated playwright was born in England?
+  options:
+    - William Shakespeare
+    - Molière
+    - Miguel de Cervantes
+    - Johann Goethe
+  correctIndex: 0
+  explanation: Shakespeare, from Stratford-upon-Avon, is regarded as the greatest writer in English.
+- slug: gb-drive-left-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: People in the United Kingdom drive on the left side of the road.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The UK is one of the countries that drives on the left.
+- slug: gb-big-ben
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The name "Big Ben" actually refers to what?
+  options:
+    - The clock tower
+    - The great bell
+    - The Parliament building
+    - The clock face
+  correctIndex: 1
+  explanation: Big Ben is the great bell; the tower is officially the Elizabeth Tower.
+- slug: gb-wimbledon
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which tennis tournament, the world's oldest, is held in the UK?
+  options:
+    - US Open
+    - Wimbledon
+    - Roland Garros
+    - Australian Open
+  correctIndex: 1
+  explanation: Wimbledon, founded in 1877, is the oldest tennis tournament in the world.
+- slug: gb-edinburgh
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which city hosts the Fringe, often called the world’s largest arts festival?
+  options:
+    - Cardiff
+    - Manchester
+    - Glasgow
+    - Edinburgh
+  correctIndex: 3
+  explanation: The Fringe takes over the city each August.
+  source: https://en.wikipedia.org/wiki/Edinburgh_Festival_Fringe

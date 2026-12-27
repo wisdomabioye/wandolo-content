@@ -1,0 +1,50 @@
+code: AR
+code3: ARG
+name: Argentina
+officialName: Argentine Republic
+tagline: The land of tango and the world's best beef — stretching from subtropical falls to Patagonian glaciers, with football very nearly a religion.
+continent: South America
+region: South America
+capital: Buenos Aires
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AR
+population: 45851378
+areaKm2: 2780400
+difficultyLevel: 2
+languages:
+  - Spanish
+currencies:
+  - code: ARS
+    name: Argentine peso
+    symbol: $
+timezones:
+  - UTC-03:00
+whyVisit:
+  - Dance tango in Buenos Aires and cheer at a roaring football match.
+  - Stand before the cracking blue ice of Perito Moreno and the falls of Iguazú.
+  - Trek the peaks of Patagonia, sip Malbec in Mendoza, and feast at a true asado.
+etiquetteTip: Greet with a single kiss on the cheek, even between men who are friends, and never turn down a shared gourd of mate. Dinner runs late — 9 or 10 pm is normal — so pace yourself.
+coordinates:
+  lat: -38.4
+  lng: -63.6
+neighbours:
+  - BO
+  - BR
+  - CL
+  - PY
+  - UY
+culture:
+  cuisine:
+    - The asado — a long, sociable barbecue
+    - Empanadas, savoury stuffed pastries
+    - Milanesa, a breaded, fried cutlet
+    - Dulce de leche and alfajor cookies
+  traditions:
+    - Tango in the streets and milonga dance halls
+    - Sharing yerba mate from a gourd
+    - Football fervour and fierce club rivalries
+    - Gaucho cowboy culture on the pampas
+  music:
+    - Tango
+    - Folklore
+    - Rock nacional
+    - Cumbia

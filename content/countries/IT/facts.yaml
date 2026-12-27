@@ -1,0 +1,52 @@
+- id: it-his-1
+  topic: history
+  status: draft
+  title: An arena two thousand years old
+  content: Rome's Colosseum, finished around 80 AD, could seat some 50,000 spectators for gladiator games — and still stands at the city's heart.
+  imageUrl: countries/it/fact-colosseum.webp
+- id: it-tri-1
+  topic: geography
+  status: draft
+  title: A country within the city
+  content: Vatican City, the world's smallest country, sits entirely inside Rome — its own state, postal service, and the seat of the Pope.
+- id: it-cul-1
+  topic: culture
+  status: draft
+  title: More world heritage than anywhere
+  content: Italy has more UNESCO World Heritage Sites than any other country — a reflection of the staggering art and history packed into its borders.
+- id: it-his-2
+  topic: history
+  status: draft
+  title: Where the Renaissance was born
+  content: In 15th-century Florence, a burst of genius — Leonardo, Michelangelo, Botticelli — sparked the Renaissance that reshaped Western art and thought.
+- id: it-nat-1
+  topic: nature
+  status: draft
+  title: A city frozen in time
+  content: When Mount Vesuvius erupted in 79 AD, it buried the Roman town of Pompeii in ash — preserving its streets, homes, and people for nearly 2,000 years.
+- id: it-cul-2
+  topic: culture
+  status: draft
+  title: The home of pasta and pizza
+  content: Italy boasts hundreds of pasta shapes, and modern pizza was perfected in Naples — now protected as an art form by UNESCO.
+- id: it-geo-1
+  topic: geography
+  status: draft
+  title: A city built on water
+  content: Venice rises from a lagoon on more than 100 small islands, its streets replaced by canals and crossed by some 400 bridges.
+  imageUrl: countries/it/fact-venice.webp
+- id: it-geo-2
+  topic: geography
+  status: draft
+  title: Europe's fieriest mountain
+  content: Sicily's Mount Etna is Europe's most active volcano, frequently lighting up the night sky with lava and ash.
+- id: it-eco-1
+  topic: economy
+  status: draft
+  title: A nation of inventors
+  content: Italians gave the world the piano, the battery, the barometer, the radio, and eyeglasses — a long streak of world-changing invention.
+- id: it-tri-2
+  topic: history
+  status: draft
+  title: A tower that never stopped tilting
+  content: The Leaning Tower of Pisa began sinking on one side during construction in the 1170s — and has tilted, famously, ever since.

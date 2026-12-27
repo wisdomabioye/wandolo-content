@@ -1,0 +1,52 @@
+- id: de-eco-1
+  topic: economy
+  status: draft
+  title: Highways with no speed limit
+  content: On many stretches of Germany's Autobahn there is no legal speed limit at all — drivers can legally push their cars as fast as they dare.
+- id: de-his-1
+  topic: history
+  status: draft
+  title: The night a wall came down
+  content: The Berlin Wall, which split the city for 28 years, was suddenly opened in November 1989 — and Germany reunified less than a year later.
+  imageUrl: countries/de/fact-berlin-wall.webp
+- id: de-cul-1
+  topic: culture
+  status: draft
+  title: The world's biggest folk festival
+  content: Munich's Oktoberfest draws around six million visitors a year for beer, pretzels, and oompah bands — the largest folk festival on Earth.
+- id: de-his-2
+  topic: history
+  status: draft
+  title: Where printing was born
+  content: Around 1440, Johannes Gutenberg invented Europe's movable-type printing press in Mainz — and changed the spread of knowledge forever.
+- id: de-eco-2
+  topic: economy
+  status: draft
+  title: The birthplace of the car
+  content: Karl Benz built the first modern automobile here in 1886 — and Germany remains the home of Mercedes-Benz, BMW, Porsche, and Volkswagen.
+- id: de-cul-2
+  topic: culture
+  status: draft
+  title: A land of bread and sausage
+  content: Germany boasts well over a thousand kinds of sausage and roughly 3,000 types of bread — among the most varied bakeries in the world.
+- id: de-cul-3
+  topic: culture
+  status: draft
+  title: Fairy tales and a dream castle
+  content: The Brothers Grimm gathered their tales here, and the fairy-tale castle of Neuschwanstein went on to inspire Disney's famous logo.
+  imageUrl: countries/de/fact-neuschwanstein.webp
+- id: de-tri-1
+  topic: culture
+  status: draft
+  title: Castles beyond counting
+  content: Germany is dotted with more than 20,000 castles — many perched dramatically above its rivers and forests.
+- id: de-tri-2
+  topic: culture
+  status: draft
+  title: Christmas as we know it
+  content: The decorated Christmas tree, the Advent calendar, and the festive Christmas market all spread to the world from German tradition.
+- id: de-geo-1
+  topic: geography
+  status: draft
+  title: The dark, deep forest
+  content: The Black Forest in the south-west — a thick, hilly woodland — gave its name to the famous cherry-and-cream cake and inspired countless folk tales.

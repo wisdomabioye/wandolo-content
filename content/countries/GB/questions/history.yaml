@@ -1,0 +1,125 @@
+- slug: gb-stonehenge
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is the famous prehistoric stone circle in England called?
+  options:
+    - Stonehenge
+    - Avebury
+    - Carnac
+    - The Colosseum
+  correctIndex: 0
+  explanation: Stonehenge on Salisbury Plain is around 5,000 years old.
+- slug: gb-tube
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The world's first underground railway opened in 1863 in which city?
+  options:
+    - Paris
+    - London
+    - New York
+    - Berlin
+  correctIndex: 1
+  explanation: London's "Tube" was the world's first underground railway.
+- slug: gb-industrial
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Industrial Revolution began in which country?
+  options:
+    - Germany
+    - United States
+    - United Kingdom
+    - France
+  correctIndex: 2
+  explanation: Steam engines and factories first transformed Britain in the 1700s.
+- slug: gb-penny-black
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The world's first adhesive postage stamp, issued in 1840, was called the?
+  options:
+    - Penny Black
+    - Penny Red
+    - Blue Mauritius
+    - Greenback
+  correctIndex: 0
+  explanation: Because Britain issued the first stamp, UK stamps still omit the country's name.
+- slug: gb-magna-carta
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was Magna Carta first sealed?
+  options:
+    - "1689"
+    - "1415"
+    - "1066"
+    - "1215"
+  correctIndex: 3
+  explanation: King John agreed it at Runnymede.
+  source: https://en.wikipedia.org/wiki/Magna_Carta
+- slug: gb-hastings
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who won the Battle of Hastings in 1066?
+  options:
+    - Alfred the Great
+    - William of Normandy
+    - Harald Hardrada
+    - Harold Godwinson
+  correctIndex: 1
+  explanation: William the Conqueror became king of England.
+  source: https://en.wikipedia.org/wiki/Battle_of_Hastings
+- slug: gb-union-1707
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The Acts of Union of 1707 joined England with which country to form Great Britain?
+  options:
+    - Wales
+    - Scotland
+    - France
+    - Ireland
+  correctIndex: 1
+  explanation: Ireland joined in a later union.
+  source: https://en.wikipedia.org/wiki/Acts_of_Union_1707
+- slug: gb-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in English and British history in order, earliest first.
+  items:
+    - The Battle of Hastings
+    - Magna Carta is sealed
+    - England and Scotland unite
+    - The first Underground line opens
+  explanation: 1066 · 1215 · 1707 · 1863
+  source: https://en.wikipedia.org/wiki/History_of_England
+- slug: gb-nhs
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which year was the National Health Service launched?
+  options:
+    - "1948"
+    - "1918"
+    - "1965"
+    - "1939"
+  correctIndex: 0
+  explanation: It began on 5 July 1948.
+  source: https://en.wikipedia.org/wiki/History_of_the_National_Health_Service
+- slug: gb-darwin
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who set out the theory of evolution by natural selection in “On the Origin of Species”?
+  options:
+    - Isaac Newton
+    - Alfred Russel Wallace
+    - Charles Darwin
+    - Michael Faraday
+  correctIndex: 2
+  explanation: The book appeared in 1859.
+  source: https://en.wikipedia.org/wiki/On_the_Origin_of_Species

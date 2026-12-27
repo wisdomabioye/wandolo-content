@@ -1,0 +1,112 @@
+- slug: mx-maya
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which ancient civilization built great pyramids in Mexico?
+  options:
+    - The Inca
+    - The Maya
+    - The Egyptians
+    - The Romans
+  correctIndex: 1
+  explanation: The Maya (and later the Aztec) built Mexico's pyramids; the Inca were in South America.
+- slug: mx-chichen
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which Maya pyramid site in Mexico is one of the New Seven Wonders of the World?
+  options:
+    - Machu Picchu
+    - Chichen Itza
+    - Petra
+    - Angkor Wat
+  correctIndex: 1
+  explanation: Chichen Itza's pyramid of Kukulcán is a marvel of Maya astronomy.
+- slug: mx-tenochtitlan
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Mexico City was built on the site of which ancient Aztec capital?
+  options:
+    - Cusco
+    - Tenochtitlan
+    - Tikal
+    - Tula
+  correctIndex: 1
+  explanation: The Aztec island city of Tenochtitlan stood on a lake now drained beneath Mexico City.
+- slug: mx-cholula
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The largest pyramid by volume on Earth, hidden beneath a hill, is in which Mexican town?
+  options:
+    - Cholula
+    - Palenque
+    - Oaxaca
+    - Mérida
+  correctIndex: 0
+  explanation: The Great Pyramid of Cholula is buried under a grassy hill topped by a church.
+- slug: mx-independence-start
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Mexico’s War of Independence began in which year?
+  options:
+    - "1821"
+    - "1810"
+    - "1910"
+    - "1776"
+  correctIndex: 1
+  explanation: Hidalgo’s call to arms came on 16 September 1810.
+  source: https://en.wikipedia.org/wiki/Mexican_War_of_Independence
+- slug: mx-revolution
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did the Mexican Revolution begin?
+  options:
+    - "1929"
+    - "1910"
+    - "1810"
+    - "1876"
+  correctIndex: 1
+  explanation: It ended the long rule of Porfirio Díaz.
+  source: https://en.wikipedia.org/wiki/Mexican_Revolution
+- slug: mx-cinco
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Cinco de Mayo marks a Mexican victory over which country’s army at Puebla?
+  options:
+    - Spain
+    - France
+    - Britain
+    - The United States
+  correctIndex: 1
+  explanation: The battle was fought in 1862; it is not Independence Day.
+  source: https://en.wikipedia.org/wiki/Battle_of_Puebla
+- slug: mx-cortes
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: The Aztec capital fell to Cortés and his allies in which year?
+  options:
+    - "1492"
+    - "1607"
+    - "1521"
+    - "1533"
+  correctIndex: 2
+  explanation: Indigenous allies made up most of the attacking force.
+  source: https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan
+- slug: mx-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Mexico’s history in order, earliest first.
+  items:
+    - Tenochtitlan falls
+    - The War of Independence begins
+    - The Battle of Puebla
+    - The Mexican Revolution begins
+  explanation: 1521 · 1810 · 1862 · 1910
+  source: https://en.wikipedia.org/wiki/History_of_Mexico

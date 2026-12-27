@@ -1,0 +1,18 @@
+# Questions built from country data. A generator is skipped for a country that
+# already has a hand-written question with the same slug.
+- kind: map_tap
+  difficulty: 2
+  status: draft
+- kind: capital
+  difficulty: 1
+  status: draft
+- kind: more_people
+  status: draft
+- kind: larger_area
+  status: draft
+- kind: not_a_neighbour
+  difficulty: 4
+  status: draft
+- kind: order_by_population
+  difficulty: 4
+  status: draft

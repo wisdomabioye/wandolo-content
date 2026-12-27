@@ -1,0 +1,53 @@
+- id: au-his-1
+  topic: history
+  status: draft
+  title: A capital built to settle an argument
+  content: Canberra was purpose-built as the capital because Sydney and Melbourne couldn't agree which should have the honour — so a new city was created between them.
+- id: au-nat-1
+  topic: nature
+  status: draft
+  title: A living structure visible from space
+  content: The Great Barrier Reef stretches over 2,300 kilometres and is the largest living structure on the planet — so vast it can be seen from orbit.
+  imageUrl: countries/au/fact-great-barrier-reef.webp
+- id: au-nat-2
+  topic: nature
+  status: draft
+  title: More kangaroos than people
+  content: Australia is home to tens of millions of kangaroos — comfortably outnumbering the country's 27 million people.
+- id: au-cul-1
+  topic: culture
+  status: draft
+  title: The world's oldest living culture
+  content: Aboriginal Australians have maintained a continuous culture for around 65,000 years — the oldest known on Earth.
+- id: au-nat-3
+  topic: nature
+  status: draft
+  title: Animals found nowhere else
+  content: Most of Australia's mammals — including the kangaroo, koala, wombat, and egg-laying platypus — exist nowhere else in the wild.
+  imageUrl: countries/au/fact-koala.webp
+- id: au-geo-1
+  topic: geography
+  status: draft
+  title: A country that is also a continent
+  content: Australia is the only nation that occupies an entire continent — the smallest continent, yet the sixth-largest country by area.
+- id: au-tri-1
+  topic: geography
+  status: draft
+  title: The world's longest fence
+  content: The Dingo Fence runs roughly 5,600 kilometres across the south-east to keep wild dogs from the sheep country — one of the longest structures ever built.
+- id: au-geo-2
+  topic: geography
+  status: draft
+  title: The red heart of the Outback
+  content: Uluru, a 348-metre sandstone monolith in the desert centre, glows deep red at sunset and is sacred to the Anangu people.
+  imageUrl: countries/au/fact-uluru.webp
+- id: au-cul-2
+  topic: culture
+  status: draft
+  title: A nation on the coast
+  content: Australia is one of the most urbanised countries on Earth — most people cluster near the coast while the vast interior stays nearly empty.
+- id: au-eco-1
+  topic: economy
+  status: draft
+  title: An economy dug from ancient rock
+  content: Australia is one of the world's biggest exporters of iron ore, coal, and gold — minerals dug from the ancient rock of the Outback power much of its economy.

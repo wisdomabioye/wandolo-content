@@ -1,0 +1,113 @@
+- slug: fr-bastille
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: France's national day on 14 July is known as what?
+  options:
+    - Independence Day
+    - Bastille Day
+    - Republic Day
+    - Liberation Day
+  correctIndex: 1
+  explanation: Bastille Day marks the 1789 storming of the Bastille prison during the Revolution.
+- slug: fr-eiffel-fair
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Eiffel Tower was originally built for which 1889 event?
+  options:
+    - The Olympics
+    - The World's Fair
+    - A royal wedding
+    - The Tour de France
+  correctIndex: 1
+  explanation: It was the entrance arch for the 1889 World's Fair — and meant to be dismantled after 20 years.
+- slug: fr-metric
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: During which period did France create the metric system?
+  options:
+    - The Renaissance
+    - The Revolution
+    - World War I
+    - The 2000s
+  correctIndex: 1
+  explanation: The metre and kilogram were defined in France in the 1790s, during the Revolution.
+- slug: fr-revolution-year
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year did the French Revolution begin?
+  options:
+    - "1789"
+    - "1848"
+    - "1804"
+    - "1776"
+  correctIndex: 0
+  explanation: The Bastille was stormed that July.
+  source: https://en.wikipedia.org/wiki/French_Revolution
+- slug: fr-napoleon-crowned
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was Napoleon crowned Emperor of the French?
+  options:
+    - "1799"
+    - "1789"
+    - "1804"
+    - "1815"
+  correctIndex: 2
+  explanation: The coronation took place at Notre-Dame.
+  source: https://en.wikipedia.org/wiki/Coronation_of_Napoleon
+- slug: fr-joan
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Joan of Arc is famous for lifting the siege of which city in 1429?
+  options:
+    - Orléans
+    - Calais
+    - Rouen
+    - Reims
+  correctIndex: 0
+  explanation: The victory turned the Hundred Years’ War.
+  source: https://en.wikipedia.org/wiki/Joan_of_Arc
+- slug: fr-versailles
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which king moved the French court and government to Versailles?
+  options:
+    - Henry IV
+    - Louis XVI
+    - Francis I
+    - Louis XIV
+  correctIndex: 3
+  explanation: The move was made in 1682.
+  source: https://en.wikipedia.org/wiki/Palace_of_Versailles
+- slug: fr-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in French history in order, earliest first.
+  items:
+    - Joan of Arc relieves Orléans
+    - The court moves to Versailles
+    - The Revolution begins
+    - Napoleon is crowned
+  explanation: 1429 · 1682 · 1789 · 1804
+  source: https://en.wikipedia.org/wiki/History_of_France
+- slug: fr-curie
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Marie Curie, who worked in Paris, won Nobel Prizes in which two sciences?
+  options:
+    - Chemistry and Medicine
+    - Physics and Chemistry
+    - Physics and Mathematics
+    - Physics and Medicine
+  correctIndex: 1
+  explanation: She was the first person to win two.
+  source: https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/

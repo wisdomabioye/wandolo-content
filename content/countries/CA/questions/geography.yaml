@@ -1,0 +1,104 @@
+- slug: ca-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Canada?
+  options:
+    - Toronto
+    - Ottawa
+    - Vancouver
+    - Montreal
+  correctIndex: 1
+  explanation: Ottawa is the capital; Toronto is the largest city.
+- slug: ca-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Canada located?
+  options:
+    - North America
+    - Europe
+    - Asia
+    - South America
+  correctIndex: 0
+  explanation: Canada occupies the northern half of North America.
+- slug: ca-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Canada?
+  options:
+    - flags/pe.svg
+    - flags/ca.svg
+    - flags/at.svg
+    - flags/dk.svg
+  correctIndex: 1
+  explanation: Canada's flag is a single red maple leaf between two red bands.
+- slug: ca-size
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Canada is the world's ___ largest country by area.
+  options:
+    - Largest
+    - Second largest
+    - Fifth largest
+    - Tenth largest
+  correctIndex: 1
+  explanation: Only Russia is larger than Canada.
+- slug: ca-niagara
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous waterfall is shared by Canada and the United States?
+  options:
+    - Victoria Falls
+    - Niagara Falls
+    - Angel Falls
+    - Iguazú Falls
+  correctIndex: 1
+  explanation: Niagara Falls straddles the Canada–US border.
+- slug: ca-lakes
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Canada has more of what than the rest of the world combined?
+  options:
+    - Mountains
+    - Lakes
+    - Deserts
+    - Volcanoes
+  correctIndex: 1
+  explanation: Canada holds an estimated two million lakes — much of Earth's fresh water.
+- slug: ca-highest
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is Canada’s highest mountain?
+  options:
+    - Mount Columbia
+    - Mount Robson
+    - Mount Waddington
+    - Mount Logan
+  correctIndex: 3
+  explanation: Mount Logan is in Yukon.
+  source: https://en.wikipedia.org/wiki/Mount_Logan
+- slug: ca-longest-river
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is the longest river in Canada?
+  options:
+    - Mackenzie
+    - St. Lawrence
+    - Yukon
+    - Fraser
+  correctIndex: 0
+  explanation: The Mackenzie flows north to the Arctic Ocean.
+  source: https://en.wikipedia.org/wiki/Mackenzie_River

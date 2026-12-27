@@ -1,0 +1,31 @@
+flagUrl: flags/gb.svg
+heroImageUrl: countries/gb/hero.webp
+landmarks:
+  - name: Big Ben and the Houses of Parliament
+    description: The Gothic seat of UK government on the Thames, crowned by the famous clock tower.
+    imageUrl: countries/gb/landmark-big-ben.webp
+  - name: Tower of London
+    description: A historic fortress and former prison on the Thames, home to the Crown Jewels and its famous ravens.
+    imageUrl: countries/gb/landmark-tower-of-london.webp
+  - name: Stonehenge
+    description: A prehistoric ring of massive standing stones on Salisbury Plain, around 5,000 years old.
+    imageUrl: countries/gb/landmark-stonehenge.webp
+gallery:
+  - url: countries/gb/gallery-1.webp
+    caption: Big Ben and Parliament reflected in the Thames at dusk.
+  - url: countries/gb/gallery-2.webp
+    caption: The ancient standing stones of Stonehenge at sunrise.
+  - url: countries/gb/gallery-3.webp
+    caption: A red double-decker bus passing a row of red phone boxes.
+  - url: countries/gb/gallery-4.webp
+    caption: Edinburgh Castle rising on its crag above the Scottish capital.
+  - url: countries/gb/gallery-5.webp
+    caption: Newspaper-wrapped fish and chips on a seaside bench.
+  - url: countries/gb/gallery-6.webp
+    caption: Rolling green hills and dry-stone walls in the Lake District.
+  - url: countries/gb/gallery-7.webp
+    caption: Tower Bridge opening over the River Thames in London.
+  - url: countries/gb/gallery-8.webp
+    caption: A cosy traditional pub with hanging flower baskets.
+  - url: countries/gb/gallery-9.webp
+    caption: The Giant's Causeway's basalt columns on the Northern Irish coast.

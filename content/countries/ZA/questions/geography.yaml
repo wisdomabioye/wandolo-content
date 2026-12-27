@@ -1,0 +1,135 @@
+- slug: za-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  question: On which continent is South Africa located?
+  options:
+    - Africa
+    - Asia
+    - Europe
+    - South America
+  correctIndex: 0
+  explanation: Despite the name, South Africa sits at the southern tip of the African continent — not South America.
+- slug: za-table-mountain-city
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  question: Table Mountain overlooks which South African city?
+  options:
+    - Johannesburg
+    - Durban
+    - Cape Town
+    - Pretoria
+  correctIndex: 2
+  explanation: Cape Town nestles beneath the flat-topped Table Mountain.
+- slug: za-tip-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: South Africa lies at the southern tip of the African continent.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Cape Agulhas is the continent's southernmost point.
+- slug: za-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to South Africa?
+  options:
+    - flags/ke.svg
+    - flags/za.svg
+    - flags/gh.svg
+    - flags/ng.svg
+  correctIndex: 1
+  explanation: South Africa's six-colour flag, adopted in 1994, has a green Y-shape symbolising the nation's many paths joining as one.
+- slug: za-capitals-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: South Africa has more than one capital city.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: It has three — Pretoria, Cape Town, and Bloemfontein.
+- slug: za-three-capitals
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: How many capital cities does South Africa have?
+  options:
+    - One
+    - Two
+    - Three
+    - Four
+  correctIndex: 2
+  explanation: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial).
+- slug: za-two-oceans
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: At Cape Agulhas, which two oceans meet?
+  options:
+    - Atlantic and Pacific
+    - Indian and Atlantic
+    - Pacific and Indian
+    - Arctic and Atlantic
+  correctIndex: 1
+  explanation: The warm Indian Ocean meets the cold Atlantic at Africa's southern tip.
+- slug: za-lesotho
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which country is completely surrounded by South Africa?
+  options:
+    - Namibia
+    - Eswatini
+    - Lesotho
+    - Botswana
+  correctIndex: 2
+  explanation: Lesotho is a mountain kingdom.
+  source: https://en.wikipedia.org/wiki/Lesotho
+- slug: za-drakensberg
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is South Africa’s great eastern mountain range called?
+  options:
+    - Atlas
+    - Drakensberg
+    - Simien
+    - Ruwenzori
+  correctIndex: 1
+  explanation: The name is Afrikaans for “dragon mountains”.
+  source: https://en.wikipedia.org/wiki/Drakensberg
+- slug: za-longest-river
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is the longest river in South Africa?
+  options:
+    - Tugela
+    - Orange
+    - Limpopo
+    - Vaal
+  correctIndex: 1
+  explanation: The Orange flows west to the Atlantic.
+  source: https://en.wikipedia.org/wiki/Orange_River
+- slug: za-capital
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - capitals
+  question: South Africa has three capitals. Which one is the seat of its government (the executive)?
+  options:
+    - Cape Town
+    - Pretoria
+    - Johannesburg
+    - Bloemfontein
+  correctIndex: 1
+  explanation: Pretoria is the executive capital, Cape Town the legislative and Bloemfontein the judicial.

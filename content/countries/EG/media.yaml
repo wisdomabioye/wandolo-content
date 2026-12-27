@@ -1,0 +1,31 @@
+flagUrl: flags/eg.svg
+heroImageUrl: countries/eg/hero.webp
+landmarks:
+  - name: Pyramids of Giza
+    description: The trio of vast pyramids and the Great Sphinx on the edge of Cairo, built as tombs for pharaohs.
+    imageUrl: countries/eg/landmark-giza.webp
+  - name: Karnak Temple
+    description: An immense complex of temples, columns, and obelisks near Luxor, built over some 2,000 years.
+    imageUrl: countries/eg/landmark-karnak.webp
+  - name: Abu Simbel
+    description: Twin rock temples carved for Ramesses II — and famously relocated stone by stone to escape rising lake waters.
+    imageUrl: countries/eg/landmark-abu-simbel.webp
+gallery:
+  - url: countries/eg/gallery-1.webp
+    caption: The Pyramids of Giza glowing at sunset beyond the desert sand.
+  - url: countries/eg/gallery-2.webp
+    caption: The Great Sphinx keeping its ancient watch.
+  - url: countries/eg/gallery-3.webp
+    caption: A felucca sailboat drifting down the Nile at dusk.
+  - url: countries/eg/gallery-4.webp
+    caption: The towering columns of Karnak Temple near Luxor.
+  - url: countries/eg/gallery-5.webp
+    caption: A bowl of koshari topped with crispy fried onions.
+  - url: countries/eg/gallery-6.webp
+    caption: The colossal seated figures of Abu Simbel at dawn.
+  - url: countries/eg/gallery-7.webp
+    caption: A bustling lantern-lit alley in Cairo's Khan el-Khalili bazaar.
+  - url: countries/eg/gallery-8.webp
+    caption: A container ship passing through the Suez Canal.
+  - url: countries/eg/gallery-9.webp
+    caption: Golden treasures from the tomb of Tutankhamun.

@@ -1,0 +1,51 @@
+- id: gb-geo-1
+  topic: geography
+  status: draft
+  title: Four countries in one
+  content: The United Kingdom is made up of four nations — England, Scotland, Wales, and Northern Ireland — each with its own identity, flag, and football team.
+- id: gb-his-1
+  topic: history
+  status: draft
+  title: The world's first underground railway
+  content: London opened the world's first underground railway in 1863 — the start of "the Tube," now a 400-kilometre network beneath the city.
+- id: gb-eco-1
+  topic: economy
+  status: draft
+  title: The country that ran on steam
+  content: The Industrial Revolution began in Britain in the 1700s, with steam engines and factories that reshaped the entire world.
+- id: gb-cul-1
+  topic: culture
+  status: draft
+  title: The bard of all time
+  content: William Shakespeare, born in Stratford-upon-Avon, is widely regarded as the greatest writer in the English language — coining hundreds of words still in use.
+- id: gb-tri-1
+  topic: history
+  status: draft
+  title: Big Ben isn't the tower
+  content: The name "Big Ben" actually refers to the great bell inside the clock tower at Parliament — the tower itself is the Elizabeth Tower.
+- id: gb-cul-2
+  topic: culture
+  status: draft
+  title: A nation that runs on tea
+  content: Britons drink something like 100 million cups of tea a day — the afternoon cuppa is a national institution.
+- id: gb-his-2
+  topic: history
+  status: draft
+  title: The first postage stamp
+  content: The world's first adhesive postage stamp, the Penny Black, was issued in Britain in 1840 — which is why UK stamps still don't print the country's name.
+- id: gb-geo-2
+  topic: geography
+  status: draft
+  title: Never far from the sea
+  content: Nowhere in the UK is more than about 110 kilometres from the coast — a small island nation shaped by the sea.
+- id: gb-cul-3
+  topic: culture
+  status: draft
+  title: The home of modern sport
+  content: Football, rugby, cricket, golf, and tennis were all codified in Britain — Wimbledon, founded in 1877, is the oldest tennis tournament in the world.
+- id: gb-his-3
+  topic: history
+  status: draft
+  title: Stones that still puzzle
+  content: Stonehenge, the ring of giant standing stones on Salisbury Plain, was raised around 5,000 years ago — its exact purpose still debated.
+  imageUrl: countries/gb/fact-stonehenge.webp

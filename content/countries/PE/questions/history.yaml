@@ -1,0 +1,148 @@
+- slug: pe-machu-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Machu Picchu is located in Peru.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Inca citadel sits high in the Peruvian Andes above the Urubamba River.
+- slug: pe-inca
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which ancient empire was centred in Peru?
+  options:
+    - The Aztec
+    - The Inca
+    - The Maya
+    - The Olmec
+  correctIndex: 1
+  explanation: The Inca built the largest empire in the pre-Columbian Americas.
+- slug: pe-machu-picchu
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is the famous Inca citadel high in the Peruvian Andes called?
+  options:
+    - Machu Picchu
+    - Chichen Itza
+    - Petra
+    - Tikal
+  correctIndex: 0
+  explanation: Machu Picchu is one of the New Seven Wonders of the World.
+- slug: pe-nazca
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The giant ancient drawings etched into Peru's desert, visible from the air, are called?
+  options:
+    - The Nazca Lines
+    - Crop circles
+    - The White Horse
+    - The Atacama Giant
+  correctIndex: 0
+  explanation: The Nazca Lines depict animals and shapes hundreds of metres across.
+- slug: pe-cusco
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Inca Empire was ruled from which Peruvian city?
+  options:
+    - Lima
+    - Cusco
+    - Arequipa
+    - Iquitos
+  correctIndex: 1
+  explanation: Cusco was the sacred capital of the Inca world.
+- slug: pe-caral
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which site in the Supe Valley is often called the oldest city in the Americas?
+  options:
+    - Chan Chan
+    - Caral
+    - Cusco
+    - Kuelap
+  correctIndex: 1
+  explanation: Caral is roughly 5,000 years old.
+  source: https://en.wikipedia.org/wiki/Caral
+- slug: pe-quipu
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What did the Inca use to record information?
+  options:
+    - Clay tablets
+    - Painted bark
+    - Knotted cords
+    - Carved bones
+  correctIndex: 2
+  explanation: The quipu is a system of knotted, coloured strings.
+  source: https://en.wikipedia.org/wiki/Quipu
+- slug: pe-cajamarca
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which town did Pizarro’s men capture the Inca ruler Atahualpa in 1532?
+  options:
+    - Cajamarca
+    - Cusco
+    - Ayacucho
+    - Trujillo
+  correctIndex: 0
+  explanation: The ambush at Cajamarca took place in November 1532.
+  source: https://en.wikipedia.org/wiki/Battle_of_Cajamarca
+- slug: pe-lima-name
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Under what name did Pizarro found Lima in 1535?
+  options:
+    - City of the Sun
+    - City of the Kings
+    - New Toledo
+    - City of Peace
+  correctIndex: 1
+  explanation: It was the Ciudad de los Reyes, the City of the Kings.
+  source: https://en.wikipedia.org/wiki/History_of_Lima
+- slug: pe-independence
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who proclaimed Peru’s independence on 28 July 1821?
+  options:
+    - Simón Bolívar
+    - José de San Martín
+    - Antonio José de Sucre
+    - Túpac Amaru II
+  correctIndex: 1
+  explanation: San Martín proclaimed it; victory at Ayacucho secured it in 1824.
+  source: https://en.wikipedia.org/wiki/History_of_Peru
+- slug: pe-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Peru’s history in order, earliest first.
+  items:
+    - Atahualpa is captured
+    - Lima is founded
+    - Independence is proclaimed
+    - The Battle of Ayacucho
+  explanation: 1532 · 1535 · 1821 · 1824
+  source: https://en.wikipedia.org/wiki/Timeline_of_Peruvian_history
+- slug: pe-bingham
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who brought Machu Picchu to international attention in 1911?
+  options:
+    - Alexander von Humboldt
+    - Hiram Bingham
+    - Thor Heyerdahl
+    - Howard Carter
+  correctIndex: 1
+  explanation: Locals knew of it; Bingham made it famous abroad.
+  source: https://en.wikipedia.org/wiki/Machu_Picchu

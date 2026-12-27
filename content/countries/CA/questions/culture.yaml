@@ -1,0 +1,34 @@
+- slug: ca-hockey-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: Ice hockey is Canada's national winter sport.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Hockey is a national passion, played from frozen ponds to big arenas.
+- slug: ca-flag-symbol
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which symbol appears on the flag of Canada?
+  options:
+    - A beaver
+    - A maple leaf
+    - A bear
+    - A goose
+  correctIndex: 1
+  explanation: The red maple leaf has symbolised Canada since the 1965 flag.
+- slug: ca-basketball
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which sport was invented by a Canadian in 1891?
+  options:
+    - Basketball
+    - Baseball
+    - Tennis
+    - Golf
+  correctIndex: 0
+  explanation: James Naismith invented basketball — Canada also gave the world insulin.

@@ -1,0 +1,31 @@
+flagUrl: flags/br.svg
+heroImageUrl: countries/br/hero.webp
+landmarks:
+  - name: Christ the Redeemer
+    description: The colossal Art Deco statue of Christ atop Corcovado mountain, watching over Rio de Janeiro.
+    imageUrl: countries/br/landmark-christ-redeemer.webp
+  - name: Sugarloaf Mountain
+    description: A granite peak rising from Guanabara Bay, reached by a cable car with sweeping views of Rio.
+    imageUrl: countries/br/landmark-sugarloaf.webp
+  - name: Iguazú Falls
+    description: A vast chain of waterfalls in subtropical rainforest on the border with Argentina.
+    imageUrl: countries/br/landmark-iguazu.webp
+gallery:
+  - url: countries/br/gallery-1.webp
+    caption: Christ the Redeemer above the lights of Rio de Janeiro at dusk.
+  - url: countries/br/gallery-2.webp
+    caption: A samba dancer in feathered costume at Rio's Carnival.
+  - url: countries/br/gallery-3.webp
+    caption: The Amazon River winding through endless green rainforest.
+  - url: countries/br/gallery-4.webp
+    caption: The thundering curtains of the Iguazú Falls.
+  - url: countries/br/gallery-5.webp
+    caption: Copacabana beach curving beneath Sugarloaf Mountain.
+  - url: countries/br/gallery-6.webp
+    caption: A sizzling churrasco grill loaded with skewered meats.
+  - url: countries/br/gallery-7.webp
+    caption: The sweeping modernist curves of Brasília's cathedral.
+  - url: countries/br/gallery-8.webp
+    caption: A scarlet macaw in flight over the rainforest canopy.
+  - url: countries/br/gallery-9.webp
+    caption: Capoeira players mid-spin in a street roda circle.

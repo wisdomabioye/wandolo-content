@@ -1,0 +1,14 @@
+- slug: ar-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Argentina?
+  options:
+    - Portuguese
+    - Spanish
+    - Italian
+    - French
+  correctIndex: 1
+  explanation: Argentine Spanish has a distinctive accent shaped by Italian immigration.

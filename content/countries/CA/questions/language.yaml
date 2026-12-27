@@ -1,0 +1,24 @@
+- slug: ca-french
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Canada has two official languages — English and which other?
+  options:
+    - Spanish
+    - French
+    - German
+    - Dutch
+  correctIndex: 1
+  explanation: French is official nationwide and dominant in Quebec.
+- slug: ca-quebec
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: In which Canadian province is French the main everyday language?
+  options:
+    - Ontario
+    - Quebec
+    - Alberta
+    - British Columbia
+  correctIndex: 1
+  explanation: Quebec is the heart of French-speaking Canada.

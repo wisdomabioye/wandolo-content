@@ -1,0 +1,60 @@
+- slug: fr-eiffel-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: The Eiffel Tower is located in Paris.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Eiffel Tower has stood on the banks of the Seine since 1889.
+- slug: fr-louvre
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which Paris museum is the most visited in the world?
+  options:
+    - The Met
+    - The Louvre
+    - British Museum
+    - Uffizi
+  correctIndex: 1
+  explanation: The Louvre draws more visitors than any other museum on Earth.
+- slug: fr-mona-lisa
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which famous painting hangs in the Louvre?
+  options:
+    - The Scream
+    - Mona Lisa
+    - Starry Night
+    - Guernica
+  correctIndex: 1
+  explanation: Leonardo da Vinci's Mona Lisa sits behind bulletproof glass in the Louvre.
+- slug: fr-cannes
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which French city hosts the film festival that awards the Palme d’Or?
+  options:
+    - Deauville
+    - Lyon
+    - Nice
+    - Cannes
+  correctIndex: 3
+  explanation: The festival is held on the Côte d’Azur.
+  source: https://en.wikipedia.org/wiki/Cannes_Film_Festival
+- slug: fr-louvre-pyramid
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which architect designed the glass pyramid at the Louvre?
+  options:
+    - Jean Nouvel
+    - Le Corbusier
+    - Renzo Piano
+    - I. M. Pei
+  correctIndex: 3
+  explanation: It was completed in 1989.
+  source: https://en.wikipedia.org/wiki/Louvre_Pyramid

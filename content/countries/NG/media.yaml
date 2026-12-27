@@ -1,0 +1,31 @@
+flagUrl: flags/ng.svg
+heroImageUrl: countries/ng/hero.webp
+landmarks:
+  - name: Zuma Rock
+    description: A 725-metre monolith on the road into Abuja, nicknamed the "Gateway to Abuja" and once pictured on the 100-naira note.
+    imageUrl: countries/ng/landmark-zuma-rock.webp
+  - name: Olumo Rock
+    description: A granite outcrop in Abeokuta that sheltered the Egba people during 19th-century wars; today a popular climb with sweeping city views.
+    imageUrl: countries/ng/landmark-olumo-rock.webp
+  - name: Yankari National Park
+    description: Nigeria's best-known wildlife reserve in Bauchi State, home to elephants and baboons and the warm, swimmable Wikki Springs.
+    imageUrl: countries/ng/landmark-yankari.webp
+gallery:
+  - url: countries/ng/gallery-1.webp
+    caption: The Lagos skyline glowing across the lagoon at dusk.
+  - url: countries/ng/gallery-2.webp
+    caption: Zuma Rock looming over the road into Abuja.
+  - url: countries/ng/gallery-3.webp
+    caption: A market stall heaped with peppers, spices, and dried fish.
+  - url: countries/ng/gallery-4.webp
+    caption: Olumo Rock rising above the rooftops of Abeokuta.
+  - url: countries/ng/gallery-5.webp
+    caption: Elephants gathering at a waterhole in Yankari National Park.
+  - url: countries/ng/gallery-6.webp
+    caption: A plate of smoky, deep-orange party jollof rice.
+  - url: countries/ng/gallery-7.webp
+    caption: Horsemen in brilliant regalia at a northern Durbar festival.
+  - url: countries/ng/gallery-8.webp
+    caption: Hand-woven Aso Oke cloth in vivid indigo and gold.
+  - url: countries/ng/gallery-9.webp
+    caption: Fishing canoes threading the mangrove creeks of the Niger Delta.

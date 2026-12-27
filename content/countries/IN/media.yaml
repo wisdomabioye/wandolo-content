@@ -1,0 +1,31 @@
+flagUrl: flags/in.svg
+heroImageUrl: countries/in/hero.webp
+landmarks:
+  - name: Taj Mahal
+    description: The shimmering white-marble mausoleum at Agra, one of the New Seven Wonders of the World.
+    imageUrl: countries/in/landmark-taj-mahal.webp
+  - name: Golden Temple
+    description: The gold-clad holiest shrine of Sikhism, sitting amid a sacred pool in Amritsar.
+    imageUrl: countries/in/landmark-golden-temple.webp
+  - name: Hawa Mahal
+    description: The honeycomb "Palace of Winds" in the pink city of Jaipur, with its hundreds of latticed windows.
+    imageUrl: countries/in/landmark-hawa-mahal.webp
+gallery:
+  - url: countries/in/gallery-1.webp
+    caption: The Taj Mahal mirrored in its reflecting pool at sunrise.
+  - url: countries/in/gallery-2.webp
+    caption: Revellers covered in bright powder during Holi.
+  - url: countries/in/gallery-3.webp
+    caption: The Golden Temple glowing above its sacred pool in Amritsar.
+  - url: countries/in/gallery-4.webp
+    caption: Oil lamps and fireworks lighting up a Diwali night.
+  - url: countries/in/gallery-5.webp
+    caption: A colourful thali platter of curries, rice, and breads.
+  - url: countries/in/gallery-6.webp
+    caption: Pilgrims and ghats along the Ganges at Varanasi.
+  - url: countries/in/gallery-7.webp
+    caption: The pink latticed façade of Jaipur's Hawa Mahal.
+  - url: countries/in/gallery-8.webp
+    caption: A houseboat drifting through the palm-fringed Kerala backwaters.
+  - url: countries/in/gallery-9.webp
+    caption: A spice market piled high with vivid mounds of powder.

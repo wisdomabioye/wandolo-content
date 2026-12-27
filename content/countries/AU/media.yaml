@@ -1,0 +1,31 @@
+flagUrl: flags/au.svg
+heroImageUrl: countries/au/hero.webp
+landmarks:
+  - name: Sydney Opera House
+    description: The sail-shaped performing-arts centre on Sydney Harbour, one of the most recognised buildings in the world.
+    imageUrl: countries/au/landmark-opera-house.webp
+  - name: Uluru
+    description: The immense red sandstone monolith rising from the desert at the heart of the continent, sacred to the Anangu.
+    imageUrl: countries/au/landmark-uluru.webp
+  - name: Great Barrier Reef
+    description: The world's largest coral reef system, teeming with marine life off the Queensland coast.
+    imageUrl: countries/au/landmark-great-barrier-reef.webp
+gallery:
+  - url: countries/au/gallery-1.webp
+    caption: The white sails of the Sydney Opera House on the harbour.
+  - url: countries/au/gallery-2.webp
+    caption: Uluru glowing crimson against the desert at sunset.
+  - url: countries/au/gallery-3.webp
+    caption: Vivid coral and fish on the Great Barrier Reef.
+  - url: countries/au/gallery-4.webp
+    caption: A koala dozing in the fork of a eucalyptus tree.
+  - url: countries/au/gallery-5.webp
+    caption: Kangaroos grazing on a beach at golden hour.
+  - url: countries/au/gallery-6.webp
+    caption: The Twelve Apostles sea stacks along the Great Ocean Road.
+  - url: countries/au/gallery-7.webp
+    caption: A surfer paddling out at Bondi Beach.
+  - url: countries/au/gallery-8.webp
+    caption: The red dirt road stretching into the empty Outback.
+  - url: countries/au/gallery-9.webp
+    caption: The Sydney Harbour Bridge arching over the water at dusk.

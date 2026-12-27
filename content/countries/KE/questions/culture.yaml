@@ -1,0 +1,38 @@
+- slug: ke-running
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Kenyan athletes are world-famous in which sport?
+  options:
+    - Sprinting
+    - Distance running
+    - Swimming
+    - Cycling
+  correctIndex: 1
+  explanation: Kenya's highland runners dominate marathons and long-distance track events.
+- slug: ke-kipchoge
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  source: https://www.londonmarathonevents.co.uk/london-marathon/article/sawe-smashes-two-hour-barrier-make-sporting-history-2026-tcs-london
+  question: In 2019, which Kenyan became the first person to run the marathon distance in under two hours, in a specially staged event?
+  options:
+    - Eliud Kipchoge
+    - David Rudisha
+    - Mo Farah
+    - Haile Gebrselassie
+  correctIndex: 0
+  explanation: Eliud Kipchoge ran 1:59:40 in Vienna in 2019. Sabastian Sawe, also Kenyan, broke two hours in an official race in 2026.
+- slug: ke-maathai
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which Kenyan founded the Green Belt Movement and won the 2004 Nobel Peace Prize?
+  options:
+    - Grace Ogot
+    - Wangari Maathai
+    - Tegla Loroupe
+    - Lupita Nyong’o
+  correctIndex: 1
+  explanation: She was the first African woman to win the Peace Prize.
+  source: https://www.nobelprize.org/prizes/peace/2004/maathai/facts/

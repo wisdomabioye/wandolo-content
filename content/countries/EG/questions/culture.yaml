@@ -1,0 +1,38 @@
+- slug: eg-cats
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which animal did ancient Egyptians consider sacred and often mummify?
+  options:
+    - Dogs
+    - Cats
+    - Horses
+    - Elephants
+  correctIndex: 1
+  explanation: Cats were linked to the goddess Bastet and mummified by the thousands.
+- slug: eg-mahfouz
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which Egyptian won the 1988 Nobel Prize in Literature?
+  options:
+    - Naguib Mahfouz
+    - Youssef Idris
+    - Taha Hussein
+    - Ahmed Shawqi
+  correctIndex: 0
+  explanation: Mahfouz wrote the Cairo Trilogy.
+  source: https://www.nobelprize.org/prizes/literature/1988/summary/
+- slug: eg-library
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which Egyptian city was home to the great library of the ancient world?
+  options:
+    - Heliopolis
+    - Alexandria
+    - Thebes
+    - Memphis
+  correctIndex: 1
+  explanation: The Library of Alexandria drew scholars from around the Mediterranean.
+  source: https://en.wikipedia.org/wiki/Library_of_Alexandria

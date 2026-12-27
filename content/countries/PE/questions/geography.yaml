@@ -1,0 +1,67 @@
+- slug: pe-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Peru?
+  options:
+    - Cusco
+    - Lima
+    - Arequipa
+    - Trujillo
+  correctIndex: 1
+  explanation: Lima, on the Pacific coast, is Peru's capital and largest city.
+- slug: pe-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Peru located?
+  options:
+    - South America
+    - North America
+    - Asia
+    - Africa
+  correctIndex: 0
+  explanation: Peru lies on the western, Pacific side of South America.
+- slug: pe-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Peru?
+  options:
+    - flags/ca.svg
+    - flags/pe.svg
+    - flags/at.svg
+    - flags/id.svg
+  correctIndex: 1
+  explanation: Peru's flag has three vertical bands — red, white, red.
+- slug: pe-titicaca
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Lake Titicaca, shared with Bolivia, is the world's highest what?
+  options:
+    - Navigable lake
+    - Waterfall
+    - Salt flat
+    - Volcano
+  correctIndex: 0
+  explanation: Its Uros people live on floating islands made of reeds.
+- slug: pe-highest
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is Peru’s highest mountain?
+  options:
+    - Huascarán
+    - Alpamayo
+    - El Misti
+    - Salcantay
+  correctIndex: 0
+  explanation: Huascarán’s south summit is about 6,768 m.
+  source: https://en.wikipedia.org/wiki/Huascar%C3%A1n

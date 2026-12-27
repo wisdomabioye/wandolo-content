@@ -1,0 +1,24 @@
+- slug: ar-mate
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which caffeinated herbal drink is shared from a gourd in Argentina?
+  options:
+    - Yerba mate
+    - Matcha
+    - Chai
+    - Espresso
+  correctIndex: 0
+  explanation: Mate is sipped through a metal straw and passed around a circle of friends.
+- slug: ar-beef
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Argentina is one of the world's biggest consumers of which food?
+  options:
+    - Rice
+    - Beef
+    - Fish
+    - Tofu
+  correctIndex: 1
+  explanation: The asado barbecue is a national institution.

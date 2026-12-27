@@ -1,0 +1,91 @@
+- slug: in-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of India?
+  options:
+    - Mumbai
+    - New Delhi
+    - Kolkata
+    - Bangalore
+  correctIndex: 1
+  explanation: New Delhi is India's capital; Mumbai is its largest city.
+- slug: in-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is India located?
+  options:
+    - Asia
+    - Africa
+    - Europe
+    - Oceania
+  correctIndex: 0
+  explanation: India occupies most of the South Asian subcontinent.
+- slug: in-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to India?
+  options:
+    - flags/ne.svg
+    - flags/in.svg
+    - flags/ie.svg
+    - flags/it.svg
+  correctIndex: 1
+  explanation: India's saffron-white-green flag carries the navy-blue Ashoka Chakra wheel at its centre.
+- slug: in-himalayas
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which mountain range forms much of India's northern border?
+  options:
+    - Andes
+    - Alps
+    - Himalayas
+    - Rockies
+  correctIndex: 2
+  explanation: The Himalayas, the world's highest range, feed India's great rivers.
+- slug: in-population
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: As of 2023, India became the world's ___ country by population.
+  options:
+    - Second most populous
+    - Most populous
+    - Tenth most populous
+    - Least populous
+  correctIndex: 1
+  explanation: India passed China to become the most populous country in 2023.
+- slug: in-timezone
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: India keeps a single time zone at which unusual offset?
+  options:
+    - UTC+5:00
+    - UTC+5:30
+    - UTC+6:00
+    - UTC+4:30
+  correctIndex: 1
+  explanation: Indian Standard Time runs on a half-hour offset, UTC+5:30.
+- slug: in-longest-river
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which river, sacred to Hindus, flows past Varanasi?
+  options:
+    - Brahmaputra
+    - Ganges
+    - Godavari
+    - Indus
+  correctIndex: 1
+  explanation: Varanasi’s riverside steps line the Ganges.
+  source: https://en.wikipedia.org/wiki/Varanasi

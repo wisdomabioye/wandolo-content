@@ -1,0 +1,31 @@
+flagUrl: flags/fr.svg
+heroImageUrl: countries/fr/hero.webp
+landmarks:
+  - name: Eiffel Tower
+    description: The wrought-iron lattice tower built for the 1889 World's Fair, now the enduring symbol of Paris.
+    imageUrl: countries/fr/landmark-eiffel.webp
+  - name: Palace of Versailles
+    description: The opulent royal château of Louis XIV, with its Hall of Mirrors and vast formal gardens.
+    imageUrl: countries/fr/landmark-versailles.webp
+  - name: Mont-Saint-Michel
+    description: A soaring medieval abbey on a tidal island off the Normandy coast.
+    imageUrl: countries/fr/landmark-mont-saint-michel.webp
+gallery:
+  - url: countries/fr/gallery-1.webp
+    caption: The Eiffel Tower sparkling over Paris at twilight.
+  - url: countries/fr/gallery-2.webp
+    caption: The glass pyramid in the courtyard of the Louvre.
+  - url: countries/fr/gallery-3.webp
+    caption: Mont-Saint-Michel rising from its tidal flats at dawn.
+  - url: countries/fr/gallery-4.webp
+    caption: Lavender fields rolling toward a stone village in Provence.
+  - url: countries/fr/gallery-5.webp
+    caption: A boulangerie window stacked with golden baguettes.
+  - url: countries/fr/gallery-6.webp
+    caption: Snow-capped Mont Blanc above an Alpine valley.
+  - url: countries/fr/gallery-7.webp
+    caption: The Hall of Mirrors glittering inside the Palace of Versailles.
+  - url: countries/fr/gallery-8.webp
+    caption: A café terrace spilling onto a cobbled Parisian street.
+  - url: countries/fr/gallery-9.webp
+    caption: Vineyards striping the hills of the Burgundy wine country.

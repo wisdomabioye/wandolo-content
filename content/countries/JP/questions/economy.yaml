@@ -1,0 +1,27 @@
+- slug: jp-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  source: https://www.boj.or.jp/en/note_tfjgs/note/index.htm
+  tags:
+    - money
+  question: What is the currency of Japan?
+  options:
+    - Yuan
+    - Yen
+    - Won
+    - Baht
+  correctIndex: 1
+  explanation: The Japanese yen (¥) is one of the world's most-traded currencies.
+- slug: jp-oldest-company
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Kongō Gumi, founded in 578 AD and long the world's oldest company, worked in which trade?
+  options:
+    - Sake brewing
+    - Temple construction
+    - Sword making
+    - Silk weaving
+  correctIndex: 1
+  explanation: Kongō Gumi built and maintained Buddhist temples for over 1,400 years.

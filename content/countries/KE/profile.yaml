@@ -1,0 +1,51 @@
+code: KE
+code3: KEN
+name: Kenya
+officialName: Republic of Kenya
+tagline: The home of safari and the cradle of humankind — where the great migration thunders across the plains and the world's fastest runners are born.
+continent: Africa
+region: Eastern Africa
+capital: Nairobi
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KE
+population: 57532493
+areaKm2: 580367
+difficultyLevel: 2
+languages:
+  - English
+  - Swahili
+currencies:
+  - code: KES
+    name: Kenyan shilling
+    symbol: KSh
+timezones:
+  - UTC+03:00
+whyVisit:
+  - Witness the Great Migration and track big cats across the Maasai Mara.
+  - Watch elephants roam beneath Kilimanjaro, then climb toward the glaciers of Mount Kenya.
+  - Unwind on the white-sand Swahili coast, where African and Arab worlds have mingled for centuries.
+etiquetteTip: A warm "Jambo" (hello) and a relaxed pace go a long way — Kenyans value courtesy and patience. Always ask before photographing people, especially the Maasai.
+coordinates:
+  lat: 0
+  lng: 37.9
+neighbours:
+  - ET
+  - SO
+  - SS
+  - TZ
+  - UG
+culture:
+  cuisine:
+    - Ugali, a maize-meal staple eaten with the hands
+    - Nyama choma, smoky grilled meat
+    - Sukuma wiki, sautéed collard greens
+    - Chapati and samosas from the coastal Swahili kitchen
+  traditions:
+    - The safari — born here as a way of exploring the wild
+    - Maasai beadwork, dress, and the adumu jumping dance
+    - Harambee, the spirit of pulling together for the community
+    - Swahili coastal culture, blending African and Arab influences
+  music:
+    - Benga
+    - Gengetone
+    - Taarab from the coast
+    - Afro-pop and gospel

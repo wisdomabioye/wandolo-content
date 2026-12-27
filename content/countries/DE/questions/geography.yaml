@@ -1,0 +1,80 @@
+- slug: de-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Germany?
+  options:
+    - Munich
+    - Berlin
+    - Hamburg
+    - Frankfurt
+  correctIndex: 1
+  explanation: Berlin became the reunified capital after the Wall fell in 1989.
+- slug: de-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Germany located?
+  options:
+    - Europe
+    - Asia
+    - Africa
+    - North America
+  correctIndex: 0
+  explanation: Germany sits in the heart of central Europe.
+- slug: de-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Germany?
+  options:
+    - flags/be.svg
+    - flags/de.svg
+    - flags/at.svg
+    - flags/nl.svg
+  correctIndex: 1
+  explanation: Germany's flag has three horizontal bands — black, red, and gold.
+- slug: de-autobahn
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is Germany's famous motorway network, parts of which have no speed limit?
+  options:
+    - Autobahn
+    - Autostrada
+    - Freeway
+    - Turnpike
+  correctIndex: 0
+  explanation: Many Autobahn stretches have only an "advisory" speed, not a legal limit.
+- slug: de-highest
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is Germany’s highest mountain?
+  options:
+    - Brocken
+    - Watzmann
+    - Zugspitze
+    - Feldberg
+  correctIndex: 2
+  explanation: The Zugspitze is in the Alps on the Austrian border.
+  source: https://en.wikipedia.org/wiki/Zugspitze
+- slug: de-states
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: How many federal states does Germany have?
+  options:
+    - "26"
+    - "12"
+    - "16"
+    - "9"
+  correctIndex: 2
+  explanation: Three of them are city states.
+  source: https://en.wikipedia.org/wiki/States_of_Germany

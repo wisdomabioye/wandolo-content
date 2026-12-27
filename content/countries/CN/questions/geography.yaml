@@ -1,0 +1,105 @@
+- slug: cn-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of China?
+  options:
+    - Shanghai
+    - Beijing
+    - Hong Kong
+    - Guangzhou
+  correctIndex: 1
+  explanation: Beijing has been China's capital, on and off, for centuries.
+- slug: cn-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is China located?
+  options:
+    - Asia
+    - Africa
+    - Europe
+    - North America
+  correctIndex: 0
+  explanation: China is the largest country in East Asia by population.
+- slug: cn-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to China?
+  options:
+    - flags/vn.svg
+    - flags/cn.svg
+    - flags/tr.svg
+    - flags/sg.svg
+  correctIndex: 1
+  explanation: China's red flag has one large gold star with four smaller stars (Vietnam's has just one).
+- slug: cn-timezones
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: How many official time zones does China use?
+  options:
+    - One
+    - Three
+    - Five
+    - Eight
+  correctIndex: 0
+  explanation: The whole country runs on Beijing time, despite spanning five geographic zones.
+- slug: cn-population
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which country recently overtook China as the world's most populous?
+  options:
+    - Indonesia
+    - India
+    - United States
+    - Nigeria
+  correctIndex: 1
+  explanation: India passed China for the top spot in 2023.
+- slug: cn-yangtze
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is the longest river in China?
+  options:
+    - Yangtze
+    - Mekong
+    - Yellow River
+    - Pearl River
+  correctIndex: 0
+  explanation: The Yangtze is also the longest river in Asia.
+  source: https://en.wikipedia.org/wiki/Yangtze
+- slug: cn-hong-kong
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was Hong Kong handed back to China?
+  options:
+    - "1999"
+    - "1984"
+    - "1997"
+    - "1949"
+  correctIndex: 2
+  explanation: British rule ended on 1 July 1997.
+  source: https://en.wikipedia.org/wiki/Handover_of_Hong_Kong
+- slug: cn-everest
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Mount Everest lies on China’s border with which country?
+  options:
+    - Pakistan
+    - Nepal
+    - India
+    - Bhutan
+  correctIndex: 1
+  explanation: The summit sits on the China–Nepal border.
+  source: https://en.wikipedia.org/wiki/Mount_Everest

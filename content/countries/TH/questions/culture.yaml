@@ -1,0 +1,70 @@
+- slug: th-smiles-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Thailand is nicknamed the "Land of Smiles."
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The warm welcome of its people earned Thailand the nickname.
+- slug: th-muay-thai
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is Thailand's national martial art, using fists, elbows, knees, and shins?
+  options:
+    - Karate
+    - Muay Thai
+    - Taekwondo
+    - Judo
+  correctIndex: 1
+  explanation: Muay Thai is known as "the art of eight limbs."
+- slug: th-songkran
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Thai New Year, famous for nationwide water fights, is called what?
+  options:
+    - Diwali
+    - Songkran
+    - Holi
+    - Hanami
+  correctIndex: 1
+  explanation: Songkran in April washes away the old year with water.
+- slug: th-buddhism
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which religion is followed by the vast majority of Thais?
+  options:
+    - Hinduism
+    - Buddhism
+    - Islam
+    - Christianity
+  correctIndex: 1
+  explanation: Around 95% of Thais are Buddhist, and temples fill the country.
+- slug: th-wai
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: What is the traditional Thai greeting, made with palms pressed together?
+  options:
+    - Namaste
+    - Wai
+    - Bow
+    - Salute
+  correctIndex: 1
+  explanation: The "wai" shows respect, with higher hands signalling greater deference.
+- slug: th-bangkok-name
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Bangkok's full ceremonial name holds which world record?
+  options:
+    - Oldest city name
+    - Longest place name
+    - Most translated name
+    - Hardest to pronounce
+  correctIndex: 1
+  explanation: At around 170 letters, it's officially the longest place name in the world.

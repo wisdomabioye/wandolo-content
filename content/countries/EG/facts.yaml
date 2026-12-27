@@ -1,0 +1,51 @@
+- id: eg-his-1
+  topic: history
+  status: draft
+  title: The last ancient wonder standing
+  content: The Great Pyramid of Giza, built around 4,500 years ago, is the only one of the Seven Wonders of the Ancient World still standing.
+  imageUrl: countries/eg/fact-pyramids.webp
+- id: eg-tri-1
+  topic: history
+  status: draft
+  title: Cleopatra's surprising timeline
+  content: Cleopatra lived closer in time to the first Moon landing than to the building of the Great Pyramid — the pyramids were already ancient in her day.
+- id: eg-geo-1
+  topic: geography
+  status: draft
+  title: A nation crowded onto a river
+  content: Almost the entire population lives along the Nile and its delta — about 95% of Egyptians on a thin green ribbon through the desert.
+- id: eg-his-2
+  topic: history
+  status: draft
+  title: Cracking a lost language
+  content: The Rosetta Stone, carved with the same text in three scripts, let scholars finally decode Egyptian hieroglyphs in the 1820s.
+- id: eg-his-3
+  topic: history
+  status: draft
+  title: The pyramids weren't built by slaves
+  content: Evidence shows the Great Pyramid was raised by tens of thousands of skilled, paid labourers — not slaves, as long believed.
+- id: eg-eco-1
+  topic: economy
+  status: draft
+  title: A shortcut between two seas
+  content: The Suez Canal links the Mediterranean and Red Seas, letting ships skip the long voyage around Africa — roughly 12% of world trade passes through it.
+- id: eg-cul-1
+  topic: culture
+  status: draft
+  title: When cats were holy
+  content: Ancient Egyptians revered cats, linked them to the goddess Bastet, and mummified them by the thousands.
+- id: eg-geo-2
+  topic: geography
+  status: draft
+  title: Mostly sand
+  content: The Sahara blankets the vast majority of Egypt; the country is one of the driest on Earth, with some places going years without rain.
+- id: eg-cul-2
+  topic: culture
+  status: draft
+  title: A plate that feeds a nation
+  content: Koshari — a hearty mix of rice, lentils, pasta, and crispy onions in a spicy tomato sauce — is Egypt's beloved national street food.
+- id: eg-nat-1
+  topic: nature
+  status: draft
+  title: A river that runs north
+  content: The Nile, one of the world's longest rivers, flows unusually from south to north — emptying into the Mediterranean through a broad fertile delta.

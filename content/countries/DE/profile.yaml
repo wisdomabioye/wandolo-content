@@ -1,0 +1,54 @@
+code: DE
+code3: DEU
+name: Germany
+officialName: Federal Republic of Germany
+tagline: Europe's powerhouse of cars, castles, and Christmas markets — where fairy-tale forests meet world-class engineering and a very good beer.
+continent: Europe
+region: Western Europe
+capital: Berlin
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DE
+population: 83522129
+areaKm2: 357114
+difficultyLevel: 1
+languages:
+  - German
+currencies:
+  - code: EUR
+    name: Euro
+    symbol: €
+timezones:
+  - UTC+01:00
+whyVisit:
+  - Raise a stein at Oktoberfest, then wander Berlin's history from the Wall to the Brandenburg Gate.
+  - Storm a fairy-tale castle at Neuschwanstein and hike the misty trails of the Black Forest.
+  - Lose yourself in glowing Christmas markets — and maybe open up the throttle on the Autobahn.
+etiquetteTip: Punctuality is taken seriously — being on time is a sign of respect. Germans value directness and order, so don't be surprised by frank conversation or a stranger correcting a jaywalker.
+coordinates:
+  lat: 51.2
+  lng: 10.5
+neighbours:
+  - AT
+  - BE
+  - CH
+  - CZ
+  - DK
+  - FR
+  - LU
+  - NL
+  - PL
+culture:
+  cuisine:
+    - Bratwurst and other grilled sausages
+    - Soft, salty pretzels (Brezel)
+    - Schnitzel — breaded, fried cutlets
+    - Black Forest gâteau, layered with cherries and cream
+  traditions:
+    - Oktoberfest and the beer-garden culture
+    - Christmas markets glowing through Advent
+    - Karneval (Fasching), the pre-Lenten carnival
+    - A famous national fondness for punctuality and order
+  music:
+    - Classical (Bach, Beethoven, Brahms)
+    - Berlin techno
+    - Schlager pop
+    - Krautrock and electronic

@@ -1,0 +1,128 @@
+- slug: jp-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Japan?
+  options:
+    - Osaka
+    - Tokyo
+    - Kyoto
+    - Sapporo
+  correctIndex: 1
+  explanation: Tokyo has been Japan's capital since 1868, when the emperor moved there from Kyoto.
+- slug: jp-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Japan located?
+  options:
+    - Africa
+    - Europe
+    - Asia
+    - Oceania
+  correctIndex: 2
+  explanation: Japan is an island nation off the eastern coast of mainland Asia.
+- slug: jp-islands-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  source: https://www.nippon.com/en/japan-data/h01615
+  question: Japan is made up of many islands.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: A 2023 recount put Japan at 14,125 islands.
+- slug: jp-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Japan?
+  options:
+    - flags/kr.svg
+    - flags/jp.svg
+    - flags/bd.svg
+    - flags/id.svg
+  correctIndex: 1
+  explanation: Japan's flag — a red circle on white — represents the sun; the country's name means "origin of the sun."
+- slug: jp-highest-mountain
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What is the highest mountain in Japan?
+  options:
+    - Mount Fuji
+    - Mount Aso
+    - Mount Tate
+    - Mount Haku
+  correctIndex: 0
+  explanation: Mount Fuji rises 3,776 metres and is an active (though long-dormant) volcano.
+- slug: jp-island-count
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  source: https://www.nippon.com/en/japan-data/h01615
+  question: Roughly how many islands make up Japan?
+  options:
+    - About 500
+    - About 2,000
+    - About 14,000
+    - About 50,000
+  correctIndex: 2
+  explanation: A 2023 recount found 14,125 islands, though most people live on the four largest.
+- slug: jp-largest-lake
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is Japan’s largest lake?
+  options:
+    - Lake Kasumigaura
+    - Lake Biwa
+    - Lake Tōya
+    - Lake Ashi
+  correctIndex: 1
+  explanation: Lake Biwa, in Shiga Prefecture, covers about 670 km².
+  source: https://en.wikipedia.org/wiki/Lake_Biwa
+- slug: jp-longest-river
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is Japan’s longest river?
+  options:
+    - Tone
+    - Ishikari
+    - Shinano
+    - Yodo
+  correctIndex: 2
+  explanation: The Shinano runs about 367 km to the Sea of Japan at Niigata.
+  source: https://en.wikipedia.org/wiki/Shinano_River
+- slug: jp-seikan
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: The Seikan Tunnel links Honshu with which island?
+  options:
+    - Kyushu
+    - Shikoku
+    - Okinawa
+    - Hokkaido
+  correctIndex: 3
+  explanation: It runs under the Tsugaru Strait and opened in 1988.
+  source: https://en.wikipedia.org/wiki/Seikan_Tunnel
+- slug: jp-seikan-undersea
+  type: true_false
+  difficulty: 5
+  status: draft
+  question: Part of the Seikan railway tunnel runs beneath the seabed.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: About 23 km of its 54 km lie under the Tsugaru Strait.
+  source: https://en.wikipedia.org/wiki/Seikan_Tunnel

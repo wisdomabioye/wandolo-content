@@ -1,0 +1,27 @@
+- slug: cn-currency
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - money
+  question: What is the currency of China?
+  options:
+    - Yen
+    - Yuan
+    - Won
+    - Rupee
+  correctIndex: 1
+  explanation: The yuan (¥), also called the renminbi, is China's currency.
+- slug: cn-renminbi
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is the basic unit of the renminbi?
+  options:
+    - Ringgit
+    - Won
+    - Yen
+    - Yuan
+  correctIndex: 3
+  explanation: Renminbi is the currency; the yuan is its unit.
+  source: https://en.wikipedia.org/wiki/Renminbi

@@ -1,0 +1,49 @@
+code: TH
+code3: THA
+name: Thailand
+officialName: Kingdom of Thailand
+tagline: The "Land of Smiles" — gilded temples, fiery street food, and palm-fringed islands in the only Southeast Asian nation never colonised.
+continent: Asia
+region: South-Eastern Asia
+capital: Bangkok
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TH
+population: 71619863
+areaKm2: 513120
+difficultyLevel: 2
+languages:
+  - Thai
+currencies:
+  - code: THB
+    name: Thai baht
+    symbol: ฿
+timezones:
+  - UTC+07:00
+whyVisit:
+  - Wander the golden Grand Palace and a thousand glittering temples in Bangkok.
+  - Eat your way through the world's best street food, then island-hop the turquoise Andaman.
+  - Join the Songkran water fight, watch lanterns rise at Loy Krathong, and meet gentle giants up north.
+etiquetteTip: Return a "wai" with palms together, never touch anyone's head or point your feet at people or Buddha images, and always speak respectfully of the monarchy. Remove your shoes before entering temples and homes.
+coordinates:
+  lat: 15.9
+  lng: 101
+neighbours:
+  - KH
+  - LA
+  - MM
+  - MY
+culture:
+  cuisine:
+    - Pad thai, the famous stir-fried noodles
+    - Tom yum goong, a hot-and-sour prawn soup
+    - Green and red curries rich with coconut
+    - Mango with sweet sticky rice
+  traditions:
+    - Songkran, the water-fight new year
+    - Loy Krathong, when candle-lit floats drift on the water
+    - The palms-together "wai" greeting
+    - Buddhist merit-making at the temple
+  music:
+    - Traditional piphat ensembles
+    - Luk thung country songs
+    - Thai pop
+    - Mor lam folk

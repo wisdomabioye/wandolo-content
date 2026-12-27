@@ -1,0 +1,18 @@
+slug: world-tour
+title: "World Tour: Getting Started"
+description: Ten unforgettable countries across all six continents — the perfect first journey to spark your curiosity, from the temples of Asia to the savannahs of Africa and the wonders of the Americas.
+countryCodes:
+  - US
+  - MX
+  - BR
+  - FR
+  - IT
+  - EG
+  - KE
+  - IN
+  - JP
+  - AU
+estimatedMinutes: 50
+difficulty: beginner
+isActive: true
+sortOrder: 1

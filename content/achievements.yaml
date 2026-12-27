@@ -1,0 +1,231 @@
+- slug: first_steps
+  title: First Steps
+  description: Explore your first country
+  category: exploration
+  tier: bronze
+  xpReward: 25
+  criteria:
+    type: countries_explored
+    threshold: 1
+  isSecret: false
+  sortOrder: 1
+- slug: getting_started
+  title: Getting Started
+  description: Explore 5 countries
+  category: exploration
+  tier: bronze
+  xpReward: 25
+  criteria:
+    type: countries_explored
+    threshold: 5
+  isSecret: false
+  sortOrder: 2
+- slug: world_curious
+  title: World Curious
+  description: Explore 10 countries
+  category: exploration
+  tier: silver
+  xpReward: 50
+  criteria:
+    type: countries_explored
+    threshold: 10
+  isSecret: false
+  sortOrder: 3
+- slug: globe_trotter
+  title: Globe Trotter
+  description: Explore 25 countries
+  category: exploration
+  tier: gold
+  xpReward: 100
+  criteria:
+    type: countries_explored
+    threshold: 25
+  isSecret: false
+  sortOrder: 4
+- slug: cartographer
+  title: Cartographer
+  description: Explore 50 countries
+  category: exploration
+  tier: platinum
+  xpReward: 150
+  criteria:
+    type: countries_explored
+    threshold: 50
+  isSecret: false
+  sortOrder: 5
+- slug: challenge_accepted
+  title: Challenge Accepted
+  description: Complete your first challenge
+  category: challenges
+  tier: bronze
+  xpReward: 25
+  criteria:
+    type: challenges_completed
+    threshold: 1
+  isSecret: false
+  sortOrder: 6
+- slug: quiz_whiz
+  title: Quiz Whiz
+  description: Complete 10 challenges
+  category: challenges
+  tier: silver
+  xpReward: 50
+  criteria:
+    type: challenges_completed
+    threshold: 10
+  isSecret: false
+  sortOrder: 7
+- slug: quiz_master
+  title: Quiz Master
+  description: Complete 25 challenges
+  category: challenges
+  tier: gold
+  xpReward: 100
+  criteria:
+    type: challenges_completed
+    threshold: 25
+  isSecret: false
+  sortOrder: 8
+- slug: perfect_score
+  title: Perfect Score
+  description: Get 5/5 on any challenge
+  category: challenges
+  tier: silver
+  xpReward: 25
+  criteria:
+    type: perfect_scores
+    threshold: 1
+  isSecret: false
+  sortOrder: 9
+- slug: sharpshooter
+  title: Sharpshooter
+  description: Get a perfect score on 5 challenges
+  category: challenges
+  tier: gold
+  xpReward: 75
+  criteria:
+    type: perfect_scores
+    threshold: 5
+  isSecret: false
+  sortOrder: 10
+- slug: flawless
+  title: Flawless
+  description: Get a perfect score on 10 challenges
+  category: challenges
+  tier: platinum
+  xpReward: 150
+  criteria:
+    type: perfect_scores
+    threshold: 10
+  isSecret: false
+  sortOrder: 11
+- slug: streak_starter
+  title: Streak Starter
+  description: Maintain a 3-day streak
+  category: streaks
+  tier: bronze
+  xpReward: 25
+  criteria:
+    type: streak_days
+    threshold: 3
+  isSecret: false
+  sortOrder: 12
+- slug: dedicated_explorer
+  title: Dedicated Explorer
+  description: Maintain a 7-day streak
+  category: streaks
+  tier: silver
+  xpReward: 50
+  criteria:
+    type: streak_days
+    threshold: 7
+  isSecret: false
+  sortOrder: 13
+- slug: committed
+  title: Committed
+  description: Maintain a 14-day streak
+  category: streaks
+  tier: gold
+  xpReward: 75
+  criteria:
+    type: streak_days
+    threshold: 14
+  isSecret: false
+  sortOrder: 14
+- slug: unstoppable
+  title: Unstoppable
+  description: Maintain a 30-day streak
+  category: streaks
+  tier: platinum
+  xpReward: 150
+  criteria:
+    type: streak_days
+    threshold: 30
+  isSecret: false
+  sortOrder: 15
+- slug: globetrotter
+  title: Globetrotter
+  description: Explore a country on 3 different continents
+  category: milestones
+  tier: silver
+  xpReward: 50
+  criteria:
+    type: continents_touched
+    threshold: 3
+  isSecret: false
+  sortOrder: 16
+- slug: continental
+  title: Continental
+  description: Explore a country on every continent
+  category: milestones
+  tier: gold
+  xpReward: 100
+  criteria:
+    type: continents_touched
+    threshold: 6
+  isSecret: false
+  sortOrder: 17
+- slug: star_collector
+  title: Star Collector
+  description: Earn 10 challenge stars
+  category: challenges
+  tier: silver
+  xpReward: 50
+  criteria:
+    type: stars_earned
+    threshold: 10
+  isSecret: false
+  sortOrder: 18
+- slug: constellation
+  title: Constellation
+  description: Earn 30 challenge stars
+  category: challenges
+  tier: gold
+  xpReward: 100
+  criteria:
+    type: stars_earned
+    threshold: 30
+  isSecret: false
+  sortOrder: 19
+- slug: country_master
+  title: Country Master
+  description: Get a perfect 3-star score in 5 countries
+  category: milestones
+  tier: gold
+  xpReward: 75
+  criteria:
+    type: countries_mastered
+    threshold: 5
+  isSecret: false
+  sortOrder: 20
+- slug: world_perfectionist
+  title: World Perfectionist
+  description: Get a perfect 3-star score in 15 countries
+  category: milestones
+  tier: platinum
+  xpReward: 150
+  criteria:
+    type: countries_mastered
+    threshold: 15
+  isSecret: false
+  sortOrder: 21

@@ -1,0 +1,14 @@
+- slug: au-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the main language spoken in Australia?
+  options:
+    - French
+    - English
+    - Spanish
+    - Mandarin
+  correctIndex: 1
+  explanation: English is the de facto national language of Australia.

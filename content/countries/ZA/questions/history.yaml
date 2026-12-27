@@ -1,0 +1,100 @@
+- slug: za-mandela
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Who became South Africa's first democratically elected president in 1994?
+  options:
+    - Desmond Tutu
+    - Nelson Mandela
+    - Jacob Zuma
+    - F.W. de Klerk
+  correctIndex: 1
+  explanation: Mandela was elected after 27 years in prison, leading the country out of apartheid.
+- slug: za-apartheid
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: What was the system of racial segregation that ended in South Africa in 1994?
+  options:
+    - Apartheid
+    - Jim Crow
+    - Caste
+    - Partition
+  correctIndex: 0
+  explanation: The word "apartheid" means "apartness" in Afrikaans; the system enforced segregation for decades.
+- slug: za-heart-transplant
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The world's first successful human ___ transplant took place in Cape Town in 1967.
+  options:
+    - kidney
+    - heart
+    - lung
+    - liver
+  correctIndex: 1
+  explanation: Surgeon Christiaan Barnard performed the first heart transplant at Groote Schuur Hospital.
+- slug: za-republic
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which year did South Africa become a republic?
+  options:
+    - "1994"
+    - "1948"
+    - "1961"
+    - "1910"
+  correctIndex: 2
+  explanation: It left the Commonwealth at the same time.
+  source: https://en.wikipedia.org/wiki/Republic_Day_(South_Africa)
+- slug: za-robben
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: On which island was Nelson Mandela imprisoned for many years?
+  options:
+    - Robben Island
+    - Seal Island
+    - Dassen Island
+    - Marion Island
+  correctIndex: 0
+  explanation: Robben Island lies off Cape Town.
+  source: https://en.wikipedia.org/wiki/Robben_Island
+- slug: za-release
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which year was Nelson Mandela released from prison?
+  options:
+    - "1994"
+    - "1985"
+    - "1990"
+    - "1999"
+  correctIndex: 2
+  explanation: He walked free on 11 February 1990.
+  source: https://en.wikipedia.org/wiki/Nelson_Mandela
+- slug: za-tutu
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which archbishop chaired the Truth and Reconciliation Commission?
+  options:
+    - Njongonkulu Ndungane
+    - Allan Boesak
+    - Trevor Huddleston
+    - Desmond Tutu
+  correctIndex: 3
+  explanation: The commission heard testimony about apartheid-era abuses.
+  source: https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)
+- slug: za-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in South Africa’s history in order, earliest first.
+  items:
+    - The Union of South Africa is formed
+    - Apartheid becomes official policy
+    - Mandela is released
+    - The first all-race election
+  explanation: 1910 · 1948 · 1990 · 1994
+  source: https://en.wikipedia.org/wiki/History_of_South_Africa

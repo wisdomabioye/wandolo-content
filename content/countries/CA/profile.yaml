@@ -1,0 +1,52 @@
+code: CA
+code3: CAN
+name: Canada
+officialName: Canada
+tagline: The world's second-largest country and politest neighbour — endless forests, more lakes than the rest of Earth combined, and very good maple syrup.
+continent: North America
+region: North America
+capital: Ottawa
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CA
+population: 41651653
+areaKm2: 9984670
+difficultyLevel: 1
+languages:
+  - English
+  - French
+currencies:
+  - code: CAD
+    name: Canadian dollar
+    symbol: $
+timezones:
+  - UTC-08:00
+  - UTC-07:00
+  - UTC-06:00
+  - UTC-05:00
+  - UTC-04:00
+  - UTC-03:30
+whyVisit:
+  - Stand in the spray of Niagara Falls and paddle the turquoise lakes of Banff.
+  - Chase the northern lights, meet polar bears in Churchill, and tuck into poutine.
+  - Wander historic French Quebec, then ride to the top of Toronto's CN Tower.
+etiquetteTip: The politeness is real — "please," "thank you," and "sorry" smooth every interaction, and tipping (15–20%) is expected. In Quebec, a friendly "bonjour" is always welcome.
+coordinates:
+  lat: 56.1
+  lng: -106.3
+neighbours:
+  - US
+culture:
+  cuisine:
+    - Poutine — fries with cheese curds and gravy
+    - Maple syrup on just about everything
+    - Butter tarts and Nanaimo bars
+    - Back bacon and hearty comfort food
+  traditions:
+    - Ice hockey, the national winter sport
+    - A famous national reputation for politeness
+    - Multiculturalism as official policy
+    - Canada Day each 1st of July
+  music:
+    - A remarkable run of global pop stars
+    - Folk and singer-songwriter traditions
+    - French-language chanson in Quebec
+    - Indigenous drumming and song

@@ -1,0 +1,98 @@
+- slug: de-wall-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The Berlin Wall fell in 1989.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The Wall was opened in November 1989, leading to reunification in 1990.
+- slug: de-gutenberg
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Who invented Europe's movable-type printing press in Germany around 1440?
+  options:
+    - Johannes Gutenberg
+    - Galileo Galilei
+    - Leonardo da Vinci
+    - Thomas Edison
+  correctIndex: 0
+  explanation: Gutenberg's press in Mainz transformed how knowledge spread.
+- slug: de-reunification
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: In what year did East and West Germany reunify?
+  options:
+    - "1945"
+    - "1961"
+    - "1990"
+    - "2000"
+  correctIndex: 2
+  explanation: Reunification followed less than a year after the Wall opened.
+- slug: de-unification
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Germany was first unified as a nation state in which year?
+  options:
+    - "1848"
+    - "1871"
+    - "1919"
+    - "1815"
+  correctIndex: 1
+  explanation: The German Empire was proclaimed at Versailles.
+  source: https://en.wikipedia.org/wiki/Unification_of_Germany
+- slug: de-bismarck
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who was the first chancellor of the German Empire?
+  options:
+    - Otto von Bismarck
+    - Wilhelm I
+    - Paul von Hindenburg
+    - Konrad Adenauer
+  correctIndex: 0
+  explanation: Bismarck led the government until 1890.
+  source: https://en.wikipedia.org/wiki/Otto_von_Bismarck
+- slug: de-wall-built
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: In which year was the Berlin Wall built?
+  options:
+    - "1953"
+    - "1949"
+    - "1961"
+    - "1968"
+  correctIndex: 2
+  explanation: Construction began on 13 August 1961.
+  source: https://en.wikipedia.org/wiki/Berlin_Wall
+- slug: de-reformation
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Whose Ninety-five Theses of 1517 helped start the Reformation?
+  options:
+    - Martin Luther
+    - John Calvin
+    - Erasmus
+    - Thomas Müntzer
+  correctIndex: 0
+  explanation: Luther wrote them in Wittenberg.
+  source: https://en.wikipedia.org/wiki/Ninety-five_Theses
+- slug: de-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in German history in order, earliest first.
+  items:
+    - Luther’s Ninety-five Theses
+    - The German Empire is proclaimed
+    - The Berlin Wall is built
+    - Reunification
+  explanation: 1517 · 1871 · 1961 · 1990
+  source: https://en.wikipedia.org/wiki/History_of_Germany

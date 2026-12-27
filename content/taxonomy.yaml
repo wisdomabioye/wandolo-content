@@ -1,0 +1,27 @@
+topics:
+  - slug: geography
+    title: Geography
+  - slug: history
+    title: History
+  - slug: culture
+    title: Culture
+  - slug: food
+    title: Food
+  - slug: language
+    title: Language
+  - slug: nature
+    title: Nature
+  - slug: economy
+    title: Economy
+tags:
+  - capitals
+  - flags
+  - money
+  - languages
+  - borders
+  - maps
+  - size
+  - landmarks
+  - sport
+  - music
+  - wildlife

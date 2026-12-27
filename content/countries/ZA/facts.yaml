@@ -1,0 +1,53 @@
+- id: za-his-1
+  topic: history
+  status: draft
+  title: A country with three capitals
+  content: South Africa splits its government across three cities — Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial).
+- id: za-cul-1
+  topic: culture
+  status: draft
+  source: https://www.gov.za/news/speeches/president-cyril-ramaphosa-signing-ceremony-south-african-sign-language-bill-19-jul
+  title: Twelve official languages
+  content: South Africa recognises twelve official languages — from Zulu and Xhosa to Afrikaans, English and, since 2023, South African Sign Language — among the most of any nation.
+- id: za-his-2
+  topic: history
+  status: draft
+  title: The first human heart transplant
+  content: In 1967, surgeon Christiaan Barnard performed the world's first successful human heart transplant in Cape Town.
+- id: za-geo-1
+  topic: geography
+  status: draft
+  title: Where two oceans meet
+  content: At Cape Agulhas, the southern tip of Africa, the warm Indian Ocean meets the cold Atlantic.
+- id: za-his-3
+  topic: history
+  status: draft
+  title: A peaceful revolution
+  content: After decades of apartheid, South Africa held its first democratic election in 1994 and made Nelson Mandela its president — a transition achieved without civil war.
+- id: za-nat-1
+  topic: nature
+  status: draft
+  title: The Big Five await
+  content: Kruger National Park, one of Africa's great game reserves, is home to lions, leopards, rhinos, elephants, and buffalo — the famous "Big Five."
+  imageUrl: countries/za/fact-kruger.webp
+- id: za-geo-2
+  topic: geography
+  status: draft
+  title: A mountain flat as a table
+  content: Cape Town's Table Mountain, with its sheer flat summit often draped in cloud, is one of the New Seven Wonders of Nature.
+  imageUrl: countries/za/fact-table-mountain.webp
+- id: za-nat-2
+  topic: nature
+  status: draft
+  title: Penguins on an African beach
+  content: A colony of African penguins waddles along Boulders Beach near Cape Town — an unexpected sight on a warm African coast.
+- id: za-eco-1
+  topic: economy
+  status: draft
+  title: The deepest place humans work
+  content: South Africa's gold mines plunge nearly four kilometres underground — the deepest places on Earth that people go to work.
+- id: za-cul-2
+  topic: culture
+  status: draft
+  title: The sound that took over the world
+  content: Amapiano, a hypnotic blend of house and jazz born in South Africa's townships, has become one of the planet's fastest-spreading music genres.

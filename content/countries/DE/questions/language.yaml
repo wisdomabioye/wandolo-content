@@ -1,0 +1,14 @@
+- slug: de-language
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Germany?
+  options:
+    - German
+    - Dutch
+    - French
+    - Polish
+  correctIndex: 0
+  explanation: German is also spoken in Austria, Switzerland, and beyond.

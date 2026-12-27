@@ -1,0 +1,27 @@
+- slug: za-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of South Africa?
+  options:
+    - Rand
+    - Shilling
+    - Dollar
+    - Kwacha
+  correctIndex: 0
+  explanation: The South African rand (R) takes its name from the Witwatersrand gold reef.
+- slug: za-rand
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is the currency unit of South Africa named after?
+  options:
+    - A type of antelope
+    - A Dutch governor
+    - A Zulu king
+    - The Witwatersrand ridge
+  correctIndex: 3
+  explanation: The rand takes its name from the gold-bearing ridge.
+  source: https://en.wikipedia.org/wiki/South_African_rand

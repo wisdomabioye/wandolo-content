@@ -1,0 +1,102 @@
+- slug: it-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Italy?
+  options:
+    - Milan
+    - Rome
+    - Naples
+    - Venice
+  correctIndex: 1
+  explanation: Rome, the "Eternal City," was the heart of the ancient Roman Empire.
+- slug: it-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Italy located?
+  options:
+    - Europe
+    - Asia
+    - Africa
+    - South America
+  correctIndex: 0
+  explanation: Italy is a boot-shaped peninsula in southern Europe.
+- slug: it-boot-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Italy is shaped like a boot.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The peninsula's distinctive boot shape even appears to "kick" the island of Sicily.
+- slug: it-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Italy?
+  options:
+    - flags/ie.svg
+    - flags/it.svg
+    - flags/mx.svg
+    - flags/hu.svg
+  correctIndex: 1
+  explanation: Italy's flag has three vertical bands — green, white, and red.
+- slug: it-vatican
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: The world's smallest country sits entirely inside Rome — what is it?
+  options:
+    - Monaco
+    - Vatican City
+    - San Marino
+    - Liechtenstein
+  correctIndex: 1
+  explanation: Vatican City is its own sovereign state and the seat of the Pope.
+- slug: it-sea
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which sea surrounds most of Italy?
+  options:
+    - Mediterranean
+    - Baltic
+    - Caribbean
+    - Red
+  correctIndex: 0
+  explanation: Italy juts into the Mediterranean, bounded by its Tyrrhenian, Adriatic, and Ionian arms.
+- slug: it-longest-river
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: What is the longest river in Italy?
+  options:
+    - Arno
+    - Adige
+    - Tiber
+    - Po
+  correctIndex: 3
+  explanation: The Po crosses the north to the Adriatic.
+  source: https://en.wikipedia.org/wiki/Po_(river)
+- slug: it-etna
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Europe’s tallest active volcano, Etna, is on which island?
+  options:
+    - Sardinia
+    - Capri
+    - Sicily
+    - Elba
+  correctIndex: 2
+  explanation: Etna towers over Catania.
+  source: https://en.wikipedia.org/wiki/Mount_Etna

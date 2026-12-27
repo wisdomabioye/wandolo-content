@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# Full-size source images. Only the optimized WebP files are committed.
+originals/
+.DS_Store
+.snapshot/

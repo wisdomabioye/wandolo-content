@@ -1,0 +1,53 @@
+- id: ke-nat-1
+  topic: nature
+  status: draft
+  title: The greatest show on Earth
+  content: Each year more than a million wildebeest and zebra storm across the Maasai Mara in the Great Migration — one of the planet's grandest wildlife spectacles.
+  imageUrl: countries/ke/fact-migration.webp
+- id: ke-his-1
+  topic: history
+  status: draft
+  title: A cradle of humankind
+  content: Some of the oldest human ancestors ever found were unearthed around Lake Turkana — leading many to call Kenya a birthplace of humanity.
+- id: ke-cul-1
+  topic: culture
+  status: draft
+  source: https://www.londonmarathonevents.co.uk/london-marathon/article/sawe-smashes-two-hour-barrier-make-sporting-history-2026-tcs-london
+  title: Where champions are made
+  content: Kenya produces many of the world's greatest distance runners — Eliud Kipchoge ran the distance in under two hours in a staged 2019 event, and Sabastian Sawe did it in an official race in 2026.
+- id: ke-geo-1
+  topic: geography
+  status: draft
+  title: Snow on the equator
+  content: The equator runs through Kenya, yet Mount Kenya — Africa's second-highest peak at 5,199 metres — keeps glaciers near its summit.
+  imageUrl: countries/ke/fact-mount-kenya.webp
+- id: ke-cul-2
+  topic: culture
+  status: draft
+  title: The word "safari" is Swahili
+  content: The word "safari" simply means "journey" in Swahili — the language, alongside English, that ties Kenya together.
+- id: ke-eco-1
+  topic: economy
+  status: draft
+  title: A mobile-money revolution
+  content: M-Pesa, launched in Kenya in 2007, let people send money by simple text message — turning the country into a global pioneer of mobile finance.
+- id: ke-geo-2
+  topic: geography
+  status: draft
+  title: Split by a great valley
+  content: The Great Rift Valley — a vast geological scar slowly tearing Africa apart — slices through Kenya, dotted with soda lakes and volcanoes.
+- id: ke-nat-2
+  topic: nature
+  status: draft
+  title: Lakes that turn pink
+  content: Millions of flamingos gather on Kenya's Rift Valley soda lakes, sometimes staining the shallows a brilliant pink.
+- id: ke-cul-3
+  topic: culture
+  status: draft
+  title: The leaping warriors
+  content: The Maasai are famous for the adumu, a dance in which warriors leap straight up to remarkable heights.
+- id: ke-eco-2
+  topic: economy
+  status: draft
+  title: A nation steeped in tea
+  content: Kenya is one of the world's largest exporters of black tea, grown on the cool, misty highlands around the Rift Valley.

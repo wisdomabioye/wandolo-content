@@ -1,0 +1,22 @@
+- slug: mx-language-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Spanish is the main language of Mexico.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Mexico has more native Spanish speakers than any other country.
+- slug: mx-spanish
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Mexico has more native speakers of which language than any other country?
+  options:
+    - Portuguese
+    - Spanish
+    - English
+    - French
+  correctIndex: 1
+  explanation: Over 120 million native Spanish speakers — more than Spain itself.

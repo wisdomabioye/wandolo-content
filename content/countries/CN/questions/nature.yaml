@@ -1,0 +1,22 @@
+- slug: cn-panda
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  question: Which beloved animal lives in the wild only in China?
+  options:
+    - Tiger
+    - Giant panda
+    - Koala
+    - Lemur
+  correctIndex: 1
+  explanation: Giant pandas live only in China's mountain bamboo forests.
+- slug: cn-panda-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: The giant panda is native to China.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: The panda is China's national treasure and a symbol of conservation.

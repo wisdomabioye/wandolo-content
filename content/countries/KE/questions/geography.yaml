@@ -1,0 +1,117 @@
+- slug: ke-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Kenya?
+  options:
+    - Mombasa
+    - Nairobi
+    - Kisumu
+    - Nakuru
+  correctIndex: 1
+  explanation: Nairobi is Kenya's capital and largest city.
+- slug: ke-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Kenya located?
+  options:
+    - Africa
+    - Asia
+    - Europe
+    - Oceania
+  correctIndex: 0
+  explanation: Kenya sits on the equator in East Africa, on the Indian Ocean.
+- slug: ke-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Kenya?
+  options:
+    - flags/mw.svg
+    - flags/za.svg
+    - flags/ke.svg
+    - flags/ug.svg
+  correctIndex: 2
+  explanation: Kenya's flag has black, red, and green bands with a Maasai shield and crossed spears at its centre.
+- slug: ke-mount-kenya
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Kenya's highest mountain shares its name with the country — what is it?
+  options:
+    - Mount Kilimanjaro
+    - Mount Kenya
+    - Mount Elgon
+    - Mount Meru
+  correctIndex: 1
+  explanation: Mount Kenya, Africa's second-highest peak, keeps glaciers despite sitting on the equator.
+- slug: ke-equator
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which imaginary line runs through Kenya?
+  options:
+    - The Tropic of Cancer
+    - The Equator
+    - The Prime Meridian
+    - The Arctic Circle
+  correctIndex: 1
+  explanation: The equator crosses Kenya — yet Mount Kenya still holds glaciers.
+- slug: ke-rift
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Great ___ Valley, slowly splitting Africa apart, runs through Kenya.
+  options:
+    - Rift
+    - Jordan
+    - Indus
+    - Danube
+  correctIndex: 0
+  explanation: The Great Rift Valley is a vast geological fault dotted with soda lakes and volcanoes.
+- slug: ke-lake-victoria
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Kenya shares which great lake with Uganda and Tanzania?
+  options:
+    - Lake Malawi
+    - Lake Tanganyika
+    - Lake Victoria
+    - Lake Chad
+  correctIndex: 2
+  explanation: Lake Victoria is Africa’s largest lake.
+  source: https://en.wikipedia.org/wiki/Lake_Victoria
+- slug: ke-turkana
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is the world’s largest permanent desert lake, in northern Kenya?
+  options:
+    - Lake Naivasha
+    - Lake Nakuru
+    - Lake Baringo
+    - Lake Turkana
+  correctIndex: 3
+  explanation: Its northern end reaches into Ethiopia.
+  source: https://en.wikipedia.org/wiki/Lake_Turkana
+- slug: ke-mombasa
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which coastal city is Kenya’s main seaport?
+  options:
+    - Mombasa
+    - Nakuru
+    - Kisumu
+    - Eldoret
+  correctIndex: 0
+  explanation: Mombasa has traded across the Indian Ocean for centuries.
+  source: https://en.wikipedia.org/wiki/Mombasa

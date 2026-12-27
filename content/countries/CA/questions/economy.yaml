@@ -1,0 +1,49 @@
+- slug: ca-maple-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Canada is famous for producing maple syrup.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Canada makes around three-quarters of the world's maple syrup.
+- slug: ca-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - money
+  question: What is the currency of Canada?
+  options:
+    - Canadian dollar
+    - Pound
+    - Euro
+    - Peso
+  correctIndex: 0
+  explanation: The Canadian dollar is nicknamed the "loonie" after the bird on its coin.
+- slug: ca-maple-share
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Canada produces about three-quarters of the world's supply of what?
+  options:
+    - Olive oil
+    - Maple syrup
+    - Coffee
+    - Wine
+  correctIndex: 1
+  explanation: It's so valuable that Canada keeps a strategic maple-syrup reserve.
+- slug: ca-loonie
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Canada’s one-dollar coin is nicknamed after which bird?
+  options:
+    - Goose
+    - Loon
+    - Jay
+    - Puffin
+  correctIndex: 1
+  explanation: The “loonie” shows a common loon.
+  source: https://en.wikipedia.org/wiki/Loonie

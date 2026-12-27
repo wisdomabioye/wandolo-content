@@ -1,0 +1,14 @@
+- slug: eg-language
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  tags:
+    - languages
+  question: What is the official language of Egypt?
+  options:
+    - Arabic
+    - French
+    - English
+    - Turkish
+  correctIndex: 0
+  explanation: Egyptian Arabic is one of the most widely understood Arabic dialects, thanks to Egypt's film industry.

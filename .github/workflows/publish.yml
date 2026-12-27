@@ -1,0 +1,54 @@
+name: Publish content
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      # The app silently skips entries it can't read, so ask the app's own code
+      # before publishing. This checks the latest app, not older installs.
+      - uses: actions/checkout@v4
+        with:
+          repository: wisdomabioye/wandolo-app
+          path: app
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: app/package.json
+      - name: Check the app can read it
+        working-directory: app
+        run: |
+          pnpm install --frozen-lockfile --filter @wandolo/shared...
+          pnpm --filter @wandolo/shared check:content "$GITHUB_WORKSPACE/.snapshot/catalog.json"
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

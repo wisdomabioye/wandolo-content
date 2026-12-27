@@ -1,0 +1,52 @@
+- id: cn-geo-1
+  topic: geography
+  status: draft
+  title: One clock for a giant country
+  content: Despite stretching across what would naturally be five time zones, all of China runs on a single official time — Beijing time.
+- id: cn-his-1
+  topic: history
+  status: draft
+  title: A wall you cannot see from space
+  content: The Great Wall snakes for over 21,000 kilometres across China — but, contrary to legend, it can't actually be seen from space with the naked eye.
+  imageUrl: countries/cn/fact-great-wall.webp
+- id: cn-his-2
+  topic: history
+  status: draft
+  title: Four inventions that changed the world
+  content: Ancient China gave the world its "Four Great Inventions" — paper, printing, gunpowder, and the compass — along with silk, tea, and paper money.
+- id: cn-nat-1
+  topic: nature
+  status: draft
+  title: The land of the giant panda
+  content: Giant pandas live in the wild only in China's misty mountain bamboo forests — the country's beloved national treasure.
+  imageUrl: countries/cn/fact-panda.webp
+- id: cn-cul-1
+  topic: culture
+  status: draft
+  title: One of the two most populous nations
+  content: With around 1.4 billion people, China is one of the world's two most populous countries — recently passed for the top spot by India.
+- id: cn-his-3
+  topic: history
+  status: draft
+  title: An army of clay
+  content: Buried with China's first emperor over 2,000 years ago, the Terracotta Army of some 8,000 life-sized clay soldiers was rediscovered by farmers in 1974.
+- id: cn-eco-1
+  topic: economy
+  status: draft
+  title: The world's fastest train network
+  content: China has built the largest high-speed rail network on Earth — over 45,000 kilometres of track, with trains gliding along at 350 km/h.
+- id: cn-cul-2
+  topic: culture
+  status: draft
+  title: The world's largest human migration
+  content: Each Lunar New Year, hundreds of millions of people travel home to family — the largest annual movement of humans on the planet.
+- id: cn-cul-3
+  topic: culture
+  status: draft
+  title: A writing system thousands of years old
+  content: Chinese characters form the oldest writing system still in use — fluent reading takes knowing several thousand of them.
+- id: cn-geo-2
+  topic: geography
+  status: draft
+  title: A palace with a thousand halls
+  content: Beijing's Forbidden City, home to emperors for nearly 500 years, is the largest palace complex in the world, with around 9,000 rooms.

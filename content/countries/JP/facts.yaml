@@ -1,0 +1,53 @@
+- id: jp-his-1
+  topic: history
+  status: draft
+  title: The world's oldest company
+  content: Kongō Gumi, a temple-building firm, was founded in 578 AD and ran for over 1,400 years — surviving until 2006, when it became a subsidiary.
+- id: jp-cul-1
+  topic: culture
+  status: draft
+  title: The first novel ever written
+  content: The Tale of Genji, finished around 1010 AD by court lady Murasaki Shikibu, is widely considered the world's first full-length novel.
+- id: jp-geo-1
+  topic: geography
+  status: draft
+  source: https://www.nippon.com/en/japan-data/h01615
+  title: An archipelago of over 14,000 islands
+  content: A 2023 recount found that Japan is made up of 14,125 islands, though most people live on just four — Honshu, Hokkaido, Kyushu, and Shikoku.
+- id: jp-geo-2
+  topic: geography
+  status: draft
+  title: A sacred, sleeping volcano
+  content: Mount Fuji, at 3,776 metres Japan's highest peak, is an active volcano that last erupted in 1707 — and a symbol painted and climbed for centuries.
+  imageUrl: countries/jp/fact-mount-fuji.webp
+- id: jp-tri-1
+  topic: culture
+  status: draft
+  title: Trains that apologise for seconds
+  content: The Shinkansen "bullet trains" average delays of under a minute a year — and operators have publicly apologised for leaving as little as 20 seconds early.
+- id: jp-eco-1
+  topic: economy
+  status: draft
+  title: A vending machine on every corner
+  content: Japan has roughly four million vending machines — selling everything from hot coffee to umbrellas — about one for every thirty people.
+- id: jp-cul-2
+  topic: culture
+  status: draft
+  title: Three writing systems at once
+  content: Written Japanese weaves together three scripts — kanji characters borrowed from China plus the home-grown hiragana and katakana syllabaries.
+- id: jp-nat-1
+  topic: nature
+  status: draft
+  title: Monkeys that love a hot bath
+  content: In the snowy mountains of Nagano, wild Japanese macaques famously soak in steaming volcanic hot springs to keep warm.
+  imageUrl: countries/jp/fact-snow-monkeys.webp
+- id: jp-cul-3
+  topic: culture
+  status: draft
+  title: A nation that forecasts flowers
+  content: Each spring the country tracks a "cherry-blossom front" as sakura bloom from south to north, and millions gather for hanami flower-viewing picnics.
+- id: jp-tri-2
+  topic: culture
+  status: draft
+  title: Land of the long-lived
+  content: Japan has one of the world's highest life expectancies and tens of thousands of centenarians — Okinawa is one of the planet's famed "blue zones."

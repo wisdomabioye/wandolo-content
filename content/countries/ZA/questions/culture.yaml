@@ -1,0 +1,12 @@
+- slug: za-amapiano
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which globally popular music genre was born in South Africa's townships?
+  options:
+    - Reggaeton
+    - Amapiano
+    - Grime
+    - Salsa
+  correctIndex: 1
+  explanation: Amapiano blends deep house and jazz and has spread worldwide.

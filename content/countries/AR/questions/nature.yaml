@@ -1,0 +1,13 @@
+- slug: ar-valdes
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which Argentine peninsula is a World Heritage Site known for southern right whales?
+  options:
+    - Brunswick Peninsula
+    - Paracas Peninsula
+    - Mitre Peninsula
+    - Valdés Peninsula
+  correctIndex: 3
+  explanation: Península Valdés in Patagonia shelters breeding right whales.
+  source: https://en.wikipedia.org/wiki/Vald%C3%A9s_Peninsula

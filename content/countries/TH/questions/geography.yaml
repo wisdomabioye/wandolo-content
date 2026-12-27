@@ -1,0 +1,81 @@
+- slug: th-capital
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: What is the capital of Thailand?
+  options:
+    - Phuket
+    - Bangkok
+    - Chiang Mai
+    - Pattaya
+  correctIndex: 1
+  explanation: Bangkok is Thailand's capital and largest city, on the Chao Phraya River.
+- slug: th-continent
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  tags:
+    - capitals
+  question: On which continent is Thailand located?
+  options:
+    - Asia
+    - Africa
+    - Europe
+    - Oceania
+  correctIndex: 0
+  explanation: Thailand sits in the heart of Southeast Asia.
+- slug: th-flag
+  type: flag_match
+  difficulty: 1
+  status: draft
+  tags:
+    - flags
+  question: Which of these flags belongs to Thailand?
+  options:
+    - flags/cr.svg
+    - flags/th.svg
+    - flags/nl.svg
+    - flags/kp.svg
+  correctIndex: 1
+  explanation: Thailand's flag has five horizontal bands — red, white, blue (widest, in the middle), white, red.
+- slug: th-river
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which river flows through Bangkok?
+  options:
+    - Chao Phraya
+    - Mekong
+    - Salween
+    - Irrawaddy
+  correctIndex: 0
+  explanation: The Chao Phraya empties into the Gulf of Thailand.
+  source: https://en.wikipedia.org/wiki/Chao_Phraya_River
+- slug: th-highest
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: What is Thailand’s highest mountain?
+  options:
+    - Phu Kradueng
+    - Khao Luang
+    - Doi Inthanon
+    - Doi Suthep
+  correctIndex: 2
+  explanation: It is in Chiang Mai Province.
+  source: https://en.wikipedia.org/wiki/Doi_Inthanon
+- slug: th-neighbour-river
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which great river forms much of Thailand’s border with Laos?
+  options:
+    - Red River
+    - Mekong
+    - Salween
+    - Chao Phraya
+  correctIndex: 1
+  explanation: The Mekong runs along the north-east.
+  source: https://en.wikipedia.org/wiki/Mekong

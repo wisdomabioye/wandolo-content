@@ -1,0 +1,12 @@
+- slug: jp-sakura
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which flower does Japan famously celebrate each spring?
+  options:
+    - Lotus
+    - Cherry blossom
+    - Tulip
+    - Orchid
+  correctIndex: 1
+  explanation: The blooming of the cherry blossom (sakura) is tracked nationally and celebrated with hanami picnics.

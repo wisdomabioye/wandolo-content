@@ -1,0 +1,52 @@
+code: PE
+code3: PER
+name: Peru
+officialName: Republic of Peru
+tagline: Heartland of the Inca and birthplace of the potato — where cloud-wrapped Machu Picchu, giant desert drawings, and the Amazon all meet.
+continent: South America
+region: South America
+capital: Lima
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PE
+population: 34576665
+areaKm2: 1285216
+difficultyLevel: 2
+languages:
+  - Spanish
+  - Quechua
+  - Aymara
+currencies:
+  - code: PEN
+    name: Peruvian sol
+    symbol: S/
+timezones:
+  - UTC-05:00
+whyVisit:
+  - Hike the Inca Trail to mist-wrapped Machu Picchu, the jewel of the Andes.
+  - Fly over the baffling Nazca Lines and float the reed islands of Lake Titicaca.
+  - Feast on world-famous ceviche, trek to Rainbow Mountain, and meet the living Inca culture of Cusco.
+etiquetteTip: A handshake and a warm greeting open most doors, and a few words of Spanish — or even Quechua in the highlands — are appreciated. Always ask before photographing people in traditional dress, who may expect a small tip.
+coordinates:
+  lat: -9.2
+  lng: -75
+neighbours:
+  - BO
+  - BR
+  - CL
+  - CO
+  - EC
+culture:
+  cuisine:
+    - Ceviche — raw fish cured in citrus and chilli
+    - Lomo saltado, a stir-fried beef dish
+    - Anticuchos, grilled skewers
+    - Quinoa, an ancient Andean grain
+  traditions:
+    - Inti Raymi, the Inca festival of the sun
+    - Intricate Andean weaving and textiles
+    - Herding llamas and alpacas in the highlands
+    - Sharing a pisco sour
+  music:
+    - Andean panpipes (zampoña and quena)
+    - Huayno
+    - Criollo waltz
+    - Afro-Peruvian rhythms

@@ -1,0 +1,31 @@
+flagUrl: flags/cn.svg
+heroImageUrl: countries/cn/hero.webp
+landmarks:
+  - name: Great Wall of China
+    description: The vast ancient wall winding for thousands of kilometres across China's northern mountains.
+    imageUrl: countries/cn/landmark-great-wall.webp
+  - name: Forbidden City
+    description: The immense former imperial palace at the heart of Beijing, once off-limits to ordinary people.
+    imageUrl: countries/cn/landmark-forbidden-city.webp
+  - name: Terracotta Army
+    description: Thousands of life-sized clay warriors guarding the tomb of China's first emperor near Xi'an.
+    imageUrl: countries/cn/landmark-terracotta-army.webp
+gallery:
+  - url: countries/cn/gallery-1.webp
+    caption: The Great Wall snaking over green mountain ridges.
+  - url: countries/cn/gallery-2.webp
+    caption: A giant panda munching bamboo in a mountain forest.
+  - url: countries/cn/gallery-3.webp
+    caption: The golden roofs of the Forbidden City in Beijing.
+  - url: countries/cn/gallery-4.webp
+    caption: Ranks of the Terracotta Army standing in their pit near Xi'an.
+  - url: countries/cn/gallery-5.webp
+    caption: Steamer baskets of dumplings and dim sum on a table.
+  - url: countries/cn/gallery-6.webp
+    caption: The karst peaks of Guilin reflected in the Li River.
+  - url: countries/cn/gallery-7.webp
+    caption: The neon skyline of Shanghai's Pudong across the river.
+  - url: countries/cn/gallery-8.webp
+    caption: A red lantern-lined street during Lunar New Year.
+  - url: countries/cn/gallery-9.webp
+    caption: A sleek high-speed train pulling into a vast modern station.

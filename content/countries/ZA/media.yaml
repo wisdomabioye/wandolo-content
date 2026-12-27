@@ -1,0 +1,31 @@
+flagUrl: flags/za.svg
+heroImageUrl: countries/za/hero.webp
+landmarks:
+  - name: Table Mountain
+    description: The flat-topped mountain towering over Cape Town, reached by cableway or a steep hike.
+    imageUrl: countries/za/landmark-table-mountain.webp
+  - name: Kruger National Park
+    description: One of Africa's largest game reserves, famed for Big Five safaris across the lowveld.
+    imageUrl: countries/za/landmark-kruger.webp
+  - name: Cape of Good Hope
+    description: The dramatic rocky headland near the south-western tip of Africa, long feared by sailors.
+    imageUrl: countries/za/landmark-cape-of-good-hope.webp
+gallery:
+  - url: countries/za/gallery-1.webp
+    caption: Table Mountain rising behind the city of Cape Town.
+  - url: countries/za/gallery-2.webp
+    caption: A lion surveying the savannah in Kruger National Park.
+  - url: countries/za/gallery-3.webp
+    caption: African penguins gathered on the sand at Boulders Beach.
+  - url: countries/za/gallery-4.webp
+    caption: Waves crashing against the cliffs of the Cape of Good Hope.
+  - url: countries/za/gallery-5.webp
+    caption: A smoking braai loaded with boerewors and chops.
+  - url: countries/za/gallery-6.webp
+    caption: The jagged peaks of the Drakensberg under a dramatic sky.
+  - url: countries/za/gallery-7.webp
+    caption: Colourful Ndebele houses painted in bold geometric patterns.
+  - url: countries/za/gallery-8.webp
+    caption: Vineyards stretching across the Cape Winelands near Stellenbosch.
+  - url: countries/za/gallery-9.webp
+    caption: The colourful houses of Cape Town's Bo-Kaap quarter.

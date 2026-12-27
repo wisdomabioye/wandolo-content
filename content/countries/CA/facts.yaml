@@ -1,0 +1,51 @@
+- id: ca-geo-1
+  topic: geography
+  status: draft
+  title: The second-biggest country on Earth
+  content: Canada is the world's second-largest country by area — only Russia is bigger — yet it has fewer people than the U.S. state of California.
+- id: ca-nat-1
+  topic: nature
+  status: draft
+  title: A land of countless lakes
+  content: Canada has more lakes than the rest of the world combined — an estimated two million of them, holding much of the planet's fresh water.
+- id: ca-geo-2
+  topic: geography
+  status: draft
+  title: The longest coastline in the world
+  content: With its endless inlets and Arctic islands, Canada has the longest coastline of any country — over 200,000 kilometres.
+- id: ca-cul-1
+  topic: culture
+  status: draft
+  title: Where hello comes with bonjour
+  content: Canada is officially bilingual in English and French — and in the province of Quebec, French is the language of everyday life.
+- id: ca-eco-1
+  topic: economy
+  status: draft
+  title: The maple-syrup superpower
+  content: Canada produces around three-quarters of the world's maple syrup — so prized that the country keeps a strategic reserve of it.
+  imageUrl: countries/ca/fact-maple-syrup.webp
+- id: ca-cul-2
+  topic: culture
+  status: draft
+  title: The birthplace of basketball
+  content: Basketball was invented by Canadian James Naismith in 1891 — and insulin and some of the first telephone calls also trace to Canada.
+- id: ca-nat-2
+  topic: nature
+  status: draft
+  title: The polar bear capital
+  content: The town of Churchill, on Hudson Bay, is famous as the "polar bear capital of the world," where the great bears wander near the streets in autumn.
+- id: ca-cul-3
+  topic: culture
+  status: draft
+  title: A country raised on ice
+  content: Ice hockey is Canada's beloved national winter sport, played on frozen ponds and in arenas from coast to coast.
+- id: ca-geo-3
+  topic: geography
+  status: draft
+  title: Lights in the northern sky
+  content: Across Canada's vast north, the aurora borealis paints the night sky in shimmering green and violet.
+- id: ca-his-1
+  topic: history
+  status: draft
+  title: A waterfall shared with a neighbour
+  content: Niagara Falls, one of the world's most famous waterfalls, straddles the border between Canada and the United States.

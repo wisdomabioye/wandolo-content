@@ -1,0 +1,53 @@
+- id: us-geo-1
+  topic: geography
+  status: draft
+  title: Fifty states, six time zones
+  content: The United States is made up of 50 states spanning six time zones — when it's breakfast in Hawaii, it's already lunchtime in New York.
+- id: us-his-1
+  topic: history
+  status: draft
+  title: A gift that became a symbol
+  content: The Statue of Liberty was a gift from France in 1886 — a welcome to generations of immigrants arriving by sea into New York Harbor.
+  imageUrl: countries/us/fact-statue-of-liberty.webp
+- id: us-nat-1
+  topic: nature
+  status: draft
+  title: The world's first national park
+  content: Yellowstone became the world's first national park in 1872, protecting geysers, canyons, and herds of bison atop a giant volcano.
+- id: us-cul-1
+  topic: culture
+  status: draft
+  title: The home of American music
+  content: Jazz, blues, country, rock 'n' roll, and hip-hop were all born in the United States — a soundtrack that swept across the world.
+- id: us-tri-1
+  topic: language
+  status: draft
+  source: https://www.govinfo.gov/content/pkg/FR-2025-03-06/html/2025-03694.htm
+  title: An official language only since 2025
+  content: For almost 250 years the United States had no official language at the federal level. A 2025 executive order designated English.
+- id: us-geo-2
+  topic: geography
+  status: draft
+  title: A canyon a mile deep
+  content: The Grand Canyon, carved by the Colorado River over millions of years, plunges more than a mile deep and stretches some 446 kilometres.
+  imageUrl: countries/us/fact-grand-canyon.webp
+- id: us-cul-2
+  topic: culture
+  status: draft
+  title: The dream factory
+  content: Hollywood, in Los Angeles, became the centre of the global film industry — its sign and studios shorthand for the movies themselves.
+- id: us-eco-1
+  topic: economy
+  status: draft
+  title: The world's largest economy
+  content: The United States has the world's largest economy and has long been a leader in technology — from the first powered flight to the early internet.
+- id: us-geo-3
+  topic: geography
+  status: draft
+  title: Hottest, lowest, and largest
+  content: The US holds dramatic extremes — Death Valley is among the hottest places on Earth, while Alaska is so big it dwarfs most countries.
+- id: us-his-2
+  topic: history
+  status: draft
+  title: Born on the Fourth of July
+  content: The United States declared independence from Britain on 4 July 1776 — still celebrated each year with fireworks and barbecues.

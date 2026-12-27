@@ -1,0 +1,25 @@
+- slug: fr-currency
+  type: multiple_choice
+  difficulty: 1
+  status: draft
+  source: https://www.ecb.europa.eu/euro/html/index.en.html
+  tags:
+    - money
+  question: What currency does France use?
+  options:
+    - Franc
+    - Euro
+    - Pound
+    - Lira
+  correctIndex: 1
+  explanation: France swapped the franc for the euro (€) in 2002.
+- slug: fr-tourism-tf
+  type: true_false
+  difficulty: 2
+  status: draft
+  question: France is the most-visited country in the world by international tourists.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: France receives around 100 million visitors a year — more than its own population.

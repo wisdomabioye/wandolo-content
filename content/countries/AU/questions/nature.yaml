@@ -1,0 +1,59 @@
+- slug: au-kangaroo-tf
+  type: true_false
+  difficulty: 1
+  status: draft
+  question: Kangaroos are native to Australia.
+  options:
+    - "True"
+    - "False"
+  correctIndex: 0
+  explanation: Kangaroos are found in the wild only in Australia — and they outnumber its people.
+- slug: au-uluru
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which giant red sandstone rock is sacred in Australia's Outback?
+  options:
+    - Table Mountain
+    - Uluru
+    - Half Dome
+    - Sugarloaf
+  correctIndex: 1
+  explanation: Uluru rises 348 m from the desert and is sacred to the Anangu people.
+- slug: au-platypus
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which egg-laying mammal is native to Australia?
+  options:
+    - Armadillo
+    - Platypus
+    - Pangolin
+    - Sloth
+  correctIndex: 1
+  explanation: The platypus is one of the few mammals that lays eggs — and it's venomous, too.
+- slug: au-dingo-fence
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Australia's Dingo Fence — one of the world's longest structures — was built to keep out what?
+  options:
+    - Rabbits
+    - Wild dogs
+    - Camels
+    - Kangaroos
+  correctIndex: 1
+  explanation: The roughly 5,600 km fence keeps dingoes away from the south-eastern sheep country.
+- slug: au-monotreme
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Besides the platypus, which Australian animal is an egg-laying mammal?
+  options:
+    - Tasmanian devil
+    - Koala
+    - Wombat
+    - Echidna
+  correctIndex: 3
+  explanation: Echidnas and the platypus are monotremes.
+  source: https://en.wikipedia.org/wiki/Echidna

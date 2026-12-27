@@ -1,0 +1,51 @@
+code: MX
+code3: MEX
+name: Mexico
+officialName: United Mexican States
+tagline: Land of ancient pyramids and bright fiestas — the home of chocolate, chillies, and the Day of the Dead, where the Maya and Aztec still echo.
+continent: North America
+region: North America
+capital: Mexico City
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=MX
+population: 131946900
+areaKm2: 1964375
+difficultyLevel: 2
+languages:
+  - Spanish
+currencies:
+  - code: MXN
+    name: Mexican peso
+    symbol: $
+timezones:
+  - UTC-05:00
+  - UTC-06:00
+  - UTC-07:00
+  - UTC-08:00
+whyVisit:
+  - Climb among Maya and Aztec pyramids at Chichen Itza, Teotihuacan, and Tulum.
+  - Feast on tacos and mole, then celebrate life and memory at the Day of the Dead.
+  - Swim sacred cenotes, watch a river of monarch butterflies, and dance to live mariachi.
+etiquetteTip: Family and warmth come first — expect friendly small talk before business, and a handshake or hug in greeting. Use "usted" to be polite with elders, and don't rush a relaxed, sociable meal.
+coordinates:
+  lat: 23.6
+  lng: -102.6
+neighbours:
+  - BZ
+  - GT
+  - US
+culture:
+  cuisine:
+    - Tacos in endless varieties
+    - Mole, a complex chilli-and-chocolate sauce
+    - Tamales steamed in corn husks
+    - Guacamole and fresh salsas
+  traditions:
+    - Día de los Muertos, the Day of the Dead
+    - Mariachi serenades
+    - Lucha libre masked wrestling
+    - Piñatas at every celebration
+  music:
+    - Mariachi
+    - Ranchera
+    - Banda
+    - Latin pop

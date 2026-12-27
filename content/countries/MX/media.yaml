@@ -1,0 +1,31 @@
+flagUrl: flags/mx.svg
+heroImageUrl: countries/mx/hero.webp
+landmarks:
+  - name: Chichen Itza
+    description: The great Maya city in the Yucatán, crowned by the pyramid of Kukulcán.
+    imageUrl: countries/mx/landmark-chichen-itza.webp
+  - name: Teotihuacan
+    description: The vast ancient city near Mexico City, with its towering Pyramids of the Sun and Moon.
+    imageUrl: countries/mx/landmark-teotihuacan.webp
+  - name: Tulum
+    description: A Maya walled city perched on a cliff above the turquoise Caribbean.
+    imageUrl: countries/mx/landmark-tulum.webp
+gallery:
+  - url: countries/mx/gallery-1.webp
+    caption: The pyramid of Kukulcán rising at Chichen Itza.
+  - url: countries/mx/gallery-2.webp
+    caption: Marigolds and candles on a Day of the Dead altar.
+  - url: countries/mx/gallery-3.webp
+    caption: The Pyramid of the Sun looming over Teotihuacan.
+  - url: countries/mx/gallery-4.webp
+    caption: A plate of colourful street tacos with lime and salsa.
+  - url: countries/mx/gallery-5.webp
+    caption: Maya ruins at Tulum above a turquoise Caribbean bay.
+  - url: countries/mx/gallery-6.webp
+    caption: A mariachi band performing in silver-studded suits.
+  - url: countries/mx/gallery-7.webp
+    caption: Swimmers in a crystal-clear Yucatán cenote.
+  - url: countries/mx/gallery-8.webp
+    caption: Monarch butterflies blanketing a forest in central Mexico.
+  - url: countries/mx/gallery-9.webp
+    caption: The colourful trajinera boats of Xochimilco's canals.

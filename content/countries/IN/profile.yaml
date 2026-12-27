@@ -1,0 +1,52 @@
+code: IN
+code3: IND
+name: India
+officialName: Republic of India
+tagline: The world's most populous country and largest democracy — a riot of colour, faith, and flavour that gave the world zero, chess, and yoga.
+continent: Asia
+region: Southern Asia
+capital: New Delhi
+# World Bank, 2025: https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN
+population: 1463865525
+areaKm2: 3287590
+difficultyLevel: 2
+languages:
+  - Hindi
+  - English
+currencies:
+  - code: INR
+    name: Indian rupee
+    symbol: ₹
+timezones:
+  - UTC+05:30
+whyVisit:
+  - Watch the sun rise over the Taj Mahal and lose yourself in the colours of Holi.
+  - Eat your way across regions of curry, biryani, and street food unlike anywhere else.
+  - Drift the Kerala backwaters, ride the Himalayan railways, and witness dawn on the Ganges.
+etiquetteTip: Greet people with a "namaste" and palms together, remove your shoes before entering homes and temples, and use your right hand for eating and giving. Dress modestly at religious sites.
+coordinates:
+  lat: 20.6
+  lng: 79
+neighbours:
+  - BD
+  - BT
+  - CN
+  - MM
+  - NP
+  - PK
+culture:
+  cuisine:
+    - Curries rich with regional spice blends
+    - Biryani — fragrant layered rice and meat or vegetables
+    - Dosa and idli from the south
+    - Samosas, naan, and sweet, milky chai
+  traditions:
+    - Diwali, the festival of lights
+    - Holi, the joyous festival of colours
+    - The palms-together "namaste" greeting
+    - Yoga and Ayurvedic wellness
+  music:
+    - Classical Hindustani and Carnatic (sitar, tabla)
+    - Bollywood film songs
+    - Bhangra
+    - Devotional and folk traditions

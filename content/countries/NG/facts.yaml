@@ -1,0 +1,53 @@
+- id: ng-his-1
+  topic: history
+  status: draft
+  title: A journalist named the country
+  content: The name "Nigeria" was coined in 1897 by British writer Flora Shaw — after the River Niger — years before the territory was ever unified.
+- id: ng-his-2
+  topic: history
+  status: draft
+  title: Bronzes that stunned the world
+  content: Long before European contact, the Kingdom of Benin cast astonishingly intricate brass plaques and heads — the "Benin Bronzes," looted in 1897 and now being returned to Nigeria from museums around the globe.
+  imageUrl: countries/ng/fact-benin-bronzes.webp
+- id: ng-his-3
+  topic: history
+  status: draft
+  title: Iron-age sculptors
+  content: The ancient Nok people shaped striking terracotta figures more than two thousand years ago and were among the earliest iron-workers in West Africa.
+- id: ng-cul-1
+  topic: culture
+  status: draft
+  title: More films than Hollywood
+  content: Nollywood, Nigeria's film industry, releases well over a thousand films a year — by sheer output, one of the largest on Earth.
+- id: ng-cul-2
+  topic: culture
+  status: draft
+  title: A country of 500+ languages
+  content: More than 500 languages are spoken across Nigeria. English ties the nation together, while Hausa, Yoruba, and Igbo each have tens of millions of speakers.
+- id: ng-cul-3
+  topic: culture
+  status: draft
+  title: The sound the world dances to
+  content: Fela Kuti invented Afrobeat here in the late 1960s; today Afrobeats stars like Burna Boy, Wizkid, and Tems carry the Nigerian sound onto Grammy stages.
+- id: ng-geo-1
+  topic: geography
+  status: draft
+  title: Mountains, not just heat
+  content: Nigeria's highest peak, Chappal Waddi — its name means "Mountain of Death" — rises some 2,400 metres in the cool, misty highlands of the east.
+  imageUrl: countries/ng/fact-chappal-waddi.webp
+- id: ng-nat-1
+  topic: nature
+  status: draft
+  title: Home to the rarest gorilla on Earth
+  content: The Cross River gorilla survives only in the forests along Nigeria's south-eastern border with Cameroon — just a few hundred remain.
+  imageUrl: countries/ng/fact-cross-river-gorilla.webp
+- id: ng-eco-1
+  topic: economy
+  status: draft
+  title: Africa's restless giant
+  content: Powered by Niger Delta oil but increasingly by film, music, and a booming tech scene, Nigeria has one of the continent's largest economies and a very young population.
+- id: ng-tri-1
+  topic: food
+  status: draft
+  title: The jollof wars
+  content: Nigeria and Ghana wage a famously fierce — and entirely friendly — battle over whose jollof rice reigns supreme.

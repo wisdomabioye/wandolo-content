@@ -1,0 +1,37 @@
+- slug: pe-llamas
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which wool-giving animals are native to Peru's Andes?
+  options:
+    - Llamas and alpacas
+    - Camels
+    - Yaks
+    - Reindeer
+  correctIndex: 0
+  explanation: Llamas and alpacas were domesticated in the Andes thousands of years ago.
+- slug: pe-amazon
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Much of eastern Peru is covered by which rainforest?
+  options:
+    - Congo
+    - Amazon
+    - Daintree
+    - Valdivian
+  correctIndex: 1
+  explanation: The Amazon's most distant source rises in the Peruvian Andes.
+- slug: pe-coat-of-arms
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which animal appears on Peru’s coat of arms?
+  options:
+    - Condor
+    - Jaguar
+    - Vicuña
+    - Llama
+  correctIndex: 2
+  explanation: The vicuña, a cinchona tree and a cornucopia stand for the country’s riches.
+  source: https://en.wikipedia.org/wiki/Coat_of_arms_of_Peru

@@ -1,0 +1,12 @@
+- slug: pe-quechua
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which language of the Inca is still an official language of Peru?
+  options:
+    - Nahuatl
+    - Quechua
+    - Guaraní
+    - Mapudungun
+  correctIndex: 1
+  explanation: Quechua is still spoken by millions across the Andes.

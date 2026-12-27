@@ -1,0 +1,52 @@
+- id: fr-eco-1
+  topic: economy
+  status: draft
+  title: The most visited country on Earth
+  content: France welcomes more international tourists than any other country — around 100 million a year, more than its own population.
+- id: fr-geo-1
+  topic: geography
+  status: draft
+  title: A nation in twelve time zones
+  content: Thanks to overseas territories from French Polynesia to the Indian Ocean, France spans twelve time zones — more than any other country.
+- id: fr-his-1
+  topic: history
+  status: draft
+  title: The tower that was meant to be temporary
+  content: The Eiffel Tower was built for the 1889 World's Fair and was supposed to be torn down after twenty years — saved only because it made a handy radio antenna.
+  imageUrl: countries/fr/fact-eiffel.webp
+- id: fr-cul-1
+  topic: culture
+  status: draft
+  title: A cheese for every day
+  content: France produces over a thousand kinds of cheese — Charles de Gaulle once joked it was hard to govern a country with 246 kinds of cheese.
+- id: fr-cul-2
+  topic: culture
+  status: draft
+  title: The world's most-visited museum
+  content: The Louvre draws more visitors than any museum on Earth — millions come just to glimpse the Mona Lisa behind her bulletproof glass.
+  imageUrl: countries/fr/fact-louvre.webp
+- id: fr-his-2
+  topic: history
+  status: draft
+  title: Where the metre was born
+  content: The metric system was created in France during the Revolution — the metre and kilogram were defined here in the 1790s.
+- id: fr-cul-3
+  topic: culture
+  status: draft
+  title: Bread worthy of world heritage
+  content: The baguette is so central to French life that the craft of baking it was added to UNESCO's list of intangible cultural heritage in 2022.
+- id: fr-tri-1
+  topic: language
+  status: draft
+  title: A language that spans the globe
+  content: French is an official language in around thirty countries across five continents — a legacy that makes it one of the world's great lingua francas.
+- id: fr-geo-2
+  topic: geography
+  status: draft
+  title: An island crowned by an abbey
+  content: Mont-Saint-Michel, a medieval abbey on a rocky tidal island, becomes briefly surrounded by the sea when some of Europe's biggest tides rush in.
+- id: fr-tri-2
+  topic: culture
+  status: draft
+  title: The world's biggest bike race
+  content: Each July the Tour de France sends cyclists more than 3,000 kilometres around the country — one of sport's oldest and most gruelling events.

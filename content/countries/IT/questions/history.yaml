@@ -1,0 +1,113 @@
+- slug: it-colosseum
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which ancient amphitheatre stands at the heart of Rome?
+  options:
+    - The Acropolis
+    - The Colosseum
+    - Stonehenge
+    - The Forbidden City
+  correctIndex: 1
+  explanation: The Colosseum once held some 50,000 spectators for gladiator games.
+- slug: it-renaissance
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: The Renaissance began in which Italian city?
+  options:
+    - Rome
+    - Venice
+    - Florence
+    - Milan
+  correctIndex: 2
+  explanation: Florence nurtured Leonardo, Michelangelo, and Botticelli.
+- slug: it-vesuvius
+  type: multiple_choice
+  difficulty: 3
+  status: draft
+  question: Which volcano buried the Roman city of Pompeii in 79 AD?
+  options:
+    - Etna
+    - Vesuvius
+    - Stromboli
+    - Krakatoa
+  correctIndex: 1
+  explanation: Vesuvius's eruption preserved Pompeii under ash for nearly 2,000 years.
+- slug: it-unification
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: In which year was the Kingdom of Italy proclaimed?
+  options:
+    - "1815"
+    - "1946"
+    - "1861"
+    - "1870"
+  correctIndex: 2
+  explanation: Rome joined later, in 1870.
+  source: https://en.wikipedia.org/wiki/Kingdom_of_Italy
+- slug: it-republic
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Italians voted to replace the monarchy with a republic in which year?
+  options:
+    - "1919"
+    - "1957"
+    - "1943"
+    - "1946"
+  correctIndex: 3
+  explanation: A referendum on 2 June 1946 ended the monarchy.
+  source: https://en.wikipedia.org/wiki/1946_Italian_institutional_referendum
+- slug: it-garibaldi
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Who led the “Expedition of the Thousand” during Italian unification?
+  options:
+    - Giuseppe Garibaldi
+    - Camillo Cavour
+    - Giuseppe Mazzini
+    - Victor Emmanuel II
+  correctIndex: 0
+  explanation: His volunteers landed in Sicily in 1860.
+  source: https://en.wikipedia.org/wiki/Expedition_of_the_Thousand
+- slug: it-julius
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Julius Caesar was assassinated in which year?
+  options:
+    - 79 AD
+    - 14 AD
+    - 27 BC
+    - 44 BC
+  correctIndex: 3
+  explanation: He was killed on the Ides of March.
+  source: https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar
+- slug: it-timeline
+  type: put_in_order
+  difficulty: 5
+  status: draft
+  question: Put these moments in Italy’s history in order, earliest first.
+  items:
+    - Julius Caesar is assassinated
+    - Vesuvius buries Pompeii
+    - The Kingdom of Italy is proclaimed
+    - Italy becomes a republic
+  explanation: 44 BC · 79 AD · 1861 · 1946
+  source: https://en.wikipedia.org/wiki/History_of_Italy
+- slug: it-telescope
+  type: multiple_choice
+  difficulty: 5
+  status: draft
+  question: Which Italian used a telescope to discover four moons of Jupiter in 1610?
+  options:
+    - Giovanni Cassini
+    - Giordano Bruno
+    - Galileo Galilei
+    - Alessandro Volta
+  correctIndex: 2
+  explanation: They are still called the Galilean moons.
+  source: https://en.wikipedia.org/wiki/Galilean_moons

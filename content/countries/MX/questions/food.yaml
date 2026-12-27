@@ -1,0 +1,25 @@
+- slug: mx-chocolate
+  type: multiple_choice
+  difficulty: 2
+  status: draft
+  question: Which of these foods originated in ancient Mexico?
+  options:
+    - Chocolate
+    - Rice
+    - Olive oil
+    - Tea
+  correctIndex: 0
+  explanation: Chocolate, chillies, corn, and tomatoes all came from Mesoamerica.
+- slug: mx-avocado
+  type: multiple_choice
+  difficulty: 4
+  status: draft
+  question: Which country is the world’s largest producer of avocados?
+  options:
+    - Mexico
+    - Peru
+    - The United States
+    - Spain
+  correctIndex: 0
+  explanation: Michoacán is the heart of avocado growing.
+  source: https://en.wikipedia.org/wiki/Avocado_production_in_Mexico
