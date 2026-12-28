@@ -1479,6 +1479,41 @@
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Table_Mountain,_Seilbahn,_Gedenkplatte_--_2024_--_2870.jpg"
   },
+  "flags/ad.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ae.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/af.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ag.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/al.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/am.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ao.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/ar.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
@@ -1494,6 +1529,21 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/az.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ba.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bb.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/bd.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
@@ -1504,7 +1554,67 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/bf.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bh.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bi.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bj.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bo.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/br.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bs.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bt.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bw.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/by.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/bz.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1514,7 +1624,37 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/cd.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cf.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ch.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ci.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/cl.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cm.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1524,7 +1664,32 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/co.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/cr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cu.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cv.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cy.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/cz.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1534,7 +1699,37 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/dj.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/dk.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/dm.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/do.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/dz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ec.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ee.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1544,7 +1739,32 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/er.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/es.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/et.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/fi.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/fj.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/fm.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1554,7 +1774,22 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/ga.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/gb.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/gd.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ge.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1564,7 +1799,52 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/gm.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/gn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/gq.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/gr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/gt.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/gw.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/gy.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/hn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/hr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ht.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1584,12 +1864,27 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/il.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/in.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
   "flags/iq.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ir.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/is.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1604,12 +1899,42 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/jo.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/jp.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
   "flags/ke.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/kg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/kh.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ki.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/km.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/kn.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1624,7 +1949,137 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/kw.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/kz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/la.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/lb.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/lc.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/li.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/lk.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/lr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ls.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/lt.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/lu.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/lv.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ly.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ma.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mc.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/md.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/me.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mh.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mk.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ml.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mm.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mt.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mu.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mv.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1640,6 +2095,16 @@
     "sourceUrl": "https://flagpedia.net/about"
   },
   "flags/my.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/mz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/na.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1664,7 +2129,32 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/no.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/np.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/nr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/nz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/om.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/pa.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1674,7 +2164,57 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/pg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ph.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/pk.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/pl.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ps.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/pt.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/pw.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/py.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/qa.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ro.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/rs.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1684,7 +2224,87 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/rw.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sa.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sb.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sc.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sd.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/se.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/sg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/si.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sk.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sl.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sm.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/so.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ss.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/st.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/sv.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1694,12 +2314,72 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/sz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/td.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tg.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/th.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/tj.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tl.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tm.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/to.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/tr.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tt.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tv.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/tz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ua.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1719,7 +2399,37 @@
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
   },
+  "flags/uz.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/va.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/vc.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ve.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
   "flags/vn.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/vu.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/ws.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"
@@ -1730,6 +2440,16 @@
     "sourceUrl": "https://flagpedia.net/about"
   },
   "flags/za.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/zm.svg": {
+    "author": "Flagpedia / flagcdn.com",
+    "license": "Public domain",
+    "sourceUrl": "https://flagpedia.net/about"
+  },
+  "flags/zw.svg": {
     "author": "Flagpedia / flagcdn.com",
     "license": "Public domain",
     "sourceUrl": "https://flagpedia.net/about"

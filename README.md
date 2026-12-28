@@ -17,6 +17,7 @@ first. Releasing the app is separate: a content push never builds it.
 
     content/
       config.yaml          publishDrafts: false before release
+      atlas.yaml           all 195 countries: code, name, continent
       taxonomy.yaml        topics and tags
       countries/XX/        profile.yaml, media.yaml, facts.yaml, questions/<topic>.yaml
       generators.yaml      questions built from country data
@@ -43,7 +44,8 @@ a level appears once a country has five questions for it.
 
 ## Add a country
 
-Add `content/countries/XX/` with the four files. Capital, map, size, border and
+Every country is already in `content/atlas.yaml`, with its flag; this adds its
+story. Add `content/countries/XX/` with the four files. Capital, map, size, border and
 ordering questions are generated. Images: put JPG or PNG files in
 `originals/countries/xx/` (not committed), add their author and licence to
 `originals/countries/xx/_credits.json`, then `npm run images`.

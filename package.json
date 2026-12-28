@@ -5,6 +5,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "images": "node scripts/optimize-images.mjs",
+    "flags": "node scripts/fetch-flags.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test scripts/*.test.mjs"
   },

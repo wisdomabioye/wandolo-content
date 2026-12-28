@@ -135,6 +135,15 @@ export async function build(root, out = path.join(root, 'dist', 'v1')) {
       }
     }
   }
+  const atlas = await load('atlas.yaml', S.Atlas);
+  unique(atlas.map((a) => a.code), 'code in atlas.yaml');
+  for (const p of profiles) {
+    const entry = atlas.find((a) => a.code === p.code);
+    if (entry?.name !== p.name || entry.continent !== p.continent) {
+      throw new Error(`atlas.yaml and countries/${p.code} disagree on the name or continent`);
+    }
+  }
+
   const countryId = (code) => stableId(`country:${code}`);
   const knownId = (code, file) => {
     if (!byCode.has(code)) throw new Error(`${file}: unknown country code ${code}`);
@@ -248,6 +257,11 @@ export async function build(root, out = path.join(root, 'dist', 'v1')) {
     }
   }
 
+  const places = [];
+  for (const entry of atlas) {
+    places.push({ ...entry, flagUrl: await image(`flags/${entry.code.toLowerCase()}.svg`) });
+  }
+
   const credits = [...used.keys()].sort().map((key) => ({
     image: used.get(key),
     author: creditMap[key].author,
@@ -270,7 +284,7 @@ export async function build(root, out = path.join(root, 'dist', 'v1')) {
     return `${name}?v=${sha(body).slice(0, 10)}`;
   }
 
-  const index = { taxonomy, achievements, paths, collections, themes, credits };
+  const index = { atlas: places, taxonomy, achievements, paths, collections, themes, credits };
   const files = { index: await publish('index.json', index), countries: {} };
   for (const doc of countryDocs) {
     const { code } = doc.country;

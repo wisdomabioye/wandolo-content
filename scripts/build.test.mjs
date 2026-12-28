@@ -47,6 +47,12 @@ test('every published question has a topic and a valid answer', async () => {
   }
 });
 
+test('the atlas lists every country once, with its flag', async () => {
+  const { snapshot } = await build(work);
+  assert.equal(snapshot.atlas.length, 195);
+  assert.ok(snapshot.atlas.every((a) => a.flagUrl.startsWith('images/flags/')));
+});
+
 test('flags are published from this repo', async () => {
   const { snapshot } = await build(work);
   const flags = [
