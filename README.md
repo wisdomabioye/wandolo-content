@@ -17,7 +17,7 @@ first. Releasing the app is separate: a content push never builds it.
 
     content/
       config.yaml          publishDrafts: false before release
-      atlas.yaml           all 195 countries: code, name, continent
+      atlas.yaml           all 195 countries: code, name, continent, area
       taxonomy.yaml        topics and tags
       countries/XX/        profile.yaml, media.yaml, facts.yaml, questions/<topic>.yaml
       generators.yaml      questions built from country data
@@ -72,6 +72,7 @@ Use the first of these that covers the claim. Cite only a page you have read.
 | World Heritage sites | UNESCO, whc.unesco.org |
 | Nobel Prizes | nobelprize.org |
 | Population, economy | World Bank |
+| Country area | Wikidata, property P2046 (public domain) |
 | Laws, currency, official names | The government or central bank |
 
 Wikipedia is for finding things. Many older entries still cite it, and many cite

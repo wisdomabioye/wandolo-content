@@ -61,7 +61,13 @@ export const Profile = z
   .strict();
 
 /** A country's place on the globe; it needn't have a story yet. */
-export const Atlas = z.array(z.object({ code, name: text, continent }).strict()).min(1);
+export const Atlas = z
+  .array(
+    z
+      .object({ code, name: text, continent, areaKm2: z.number().positive().optional() })
+      .strict(),
+  )
+  .min(1);
 
 export const Media = z
   .object({

@@ -51,6 +51,7 @@ test('the atlas lists every country once, with its flag', async () => {
   const { snapshot } = await build(work);
   assert.equal(snapshot.atlas.length, 195);
   assert.ok(snapshot.atlas.every((a) => a.flagUrl.startsWith('images/flags/')));
+  assert.ok(snapshot.atlas.every((a) => a.areaKm2 > 0));
 });
 
 test('flags are published from this repo', async () => {

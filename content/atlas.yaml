@@ -1,197 +1,198 @@
 # Every country the globe and the flag rounds know: the 193 UN members and the two
 # observers, Vatican City and Palestine. Flags are images/flags/<code>.svg.
-- { code: "AD", name: Andorra, continent: Europe }
-- { code: "AE", name: United Arab Emirates, continent: Asia }
-- { code: "AF", name: Afghanistan, continent: Asia }
-- { code: "AG", name: Antigua and Barbuda, continent: North America }
-- { code: "AL", name: Albania, continent: Europe }
-- { code: "AM", name: Armenia, continent: Asia }
-- { code: "AO", name: Angola, continent: Africa }
+# areaKm2 is from Wikidata. Countries with a story give theirs in their profile.
+- { code: "AD", name: Andorra, continent: Europe, areaKm2: 468 }
+- { code: "AE", name: United Arab Emirates, continent: Asia, areaKm2: 83600 }
+- { code: "AF", name: Afghanistan, continent: Asia, areaKm2: 652230 }
+- { code: "AG", name: Antigua and Barbuda, continent: North America, areaKm2: 440 }
+- { code: "AL", name: Albania, continent: Europe, areaKm2: 28748 }
+- { code: "AM", name: Armenia, continent: Asia, areaKm2: 29743 }
+- { code: "AO", name: Angola, continent: Africa, areaKm2: 1246700 }
 - { code: "AR", name: Argentina, continent: South America }
-- { code: "AT", name: Austria, continent: Europe }
+- { code: "AT", name: Austria, continent: Europe, areaKm2: 83879 }
 - { code: "AU", name: Australia, continent: Oceania }
-- { code: "AZ", name: Azerbaijan, continent: Asia }
-- { code: "BA", name: Bosnia and Herzegovina, continent: Europe }
-- { code: "BB", name: Barbados, continent: North America }
-- { code: "BD", name: Bangladesh, continent: Asia }
-- { code: "BE", name: Belgium, continent: Europe }
-- { code: "BF", name: Burkina Faso, continent: Africa }
-- { code: "BG", name: Bulgaria, continent: Europe }
-- { code: "BH", name: Bahrain, continent: Asia }
-- { code: "BI", name: Burundi, continent: Africa }
-- { code: "BJ", name: Benin, continent: Africa }
-- { code: "BN", name: Brunei, continent: Asia }
-- { code: "BO", name: Bolivia, continent: South America }
+- { code: "AZ", name: Azerbaijan, continent: Asia, areaKm2: 86600 }
+- { code: "BA", name: Bosnia and Herzegovina, continent: Europe, areaKm2: 51209 }
+- { code: "BB", name: Barbados, continent: North America, areaKm2: 439 }
+- { code: "BD", name: Bangladesh, continent: Asia, areaKm2: 147570 }
+- { code: "BE", name: Belgium, continent: Europe, areaKm2: 30688 }
+- { code: "BF", name: Burkina Faso, continent: Africa, areaKm2: 274200 }
+- { code: "BG", name: Bulgaria, continent: Europe, areaKm2: 110994 }
+- { code: "BH", name: Bahrain, continent: Asia, areaKm2: 786 }
+- { code: "BI", name: Burundi, continent: Africa, areaKm2: 27834 }
+- { code: "BJ", name: Benin, continent: Africa, areaKm2: 114763 }
+- { code: "BN", name: Brunei, continent: Asia, areaKm2: 5765 }
+- { code: "BO", name: Bolivia, continent: South America, areaKm2: 1098581 }
 - { code: "BR", name: Brazil, continent: South America }
-- { code: "BS", name: Bahamas, continent: North America }
-- { code: "BT", name: Bhutan, continent: Asia }
-- { code: "BW", name: Botswana, continent: Africa }
-- { code: "BY", name: Belarus, continent: Europe }
-- { code: "BZ", name: Belize, continent: North America }
+- { code: "BS", name: Bahamas, continent: North America, areaKm2: 13878 }
+- { code: "BT", name: Bhutan, continent: Asia, areaKm2: 38394 }
+- { code: "BW", name: Botswana, continent: Africa, areaKm2: 581737 }
+- { code: "BY", name: Belarus, continent: Europe, areaKm2: 207597 }
+- { code: "BZ", name: Belize, continent: North America, areaKm2: 22966 }
 - { code: "CA", name: Canada, continent: North America }
-- { code: "CD", name: Democratic Republic of the Congo, continent: Africa }
-- { code: "CF", name: Central African Republic, continent: Africa }
-- { code: "CG", name: Republic of the Congo, continent: Africa }
-- { code: "CH", name: Switzerland, continent: Europe }
-- { code: "CI", name: "Côte d'Ivoire", continent: Africa }
-- { code: "CL", name: Chile, continent: South America }
-- { code: "CM", name: Cameroon, continent: Africa }
+- { code: "CD", name: Democratic Republic of the Congo, continent: Africa, areaKm2: 2345410 }
+- { code: "CF", name: Central African Republic, continent: Africa, areaKm2: 622984 }
+- { code: "CG", name: Republic of the Congo, continent: Africa, areaKm2: 342000 }
+- { code: "CH", name: Switzerland, continent: Europe, areaKm2: 41291 }
+- { code: "CI", name: "Côte d'Ivoire", continent: Africa, areaKm2: 322463 }
+- { code: "CL", name: Chile, continent: South America, areaKm2: 756102 }
+- { code: "CM", name: Cameroon, continent: Africa, areaKm2: 475442 }
 - { code: "CN", name: China, continent: Asia }
-- { code: "CO", name: Colombia, continent: South America }
-- { code: "CR", name: Costa Rica, continent: North America }
-- { code: "CU", name: Cuba, continent: North America }
-- { code: "CV", name: Cabo Verde, continent: Africa }
-- { code: "CY", name: Cyprus, continent: Asia }
-- { code: "CZ", name: Czechia, continent: Europe }
+- { code: "CO", name: Colombia, continent: South America, areaKm2: 1141748 }
+- { code: "CR", name: Costa Rica, continent: North America, areaKm2: 51180 }
+- { code: "CU", name: Cuba, continent: North America, areaKm2: 109884 }
+- { code: "CV", name: Cabo Verde, continent: Africa, areaKm2: 4033 }
+- { code: "CY", name: Cyprus, continent: Asia, areaKm2: 9242 }
+- { code: "CZ", name: Czechia, continent: Europe, areaKm2: 78871 }
 - { code: "DE", name: Germany, continent: Europe }
-- { code: "DJ", name: Djibouti, continent: Africa }
-- { code: "DK", name: Denmark, continent: Europe }
-- { code: "DM", name: Dominica, continent: North America }
-- { code: "DO", name: Dominican Republic, continent: North America }
-- { code: "DZ", name: Algeria, continent: Africa }
-- { code: "EC", name: Ecuador, continent: South America }
-- { code: "EE", name: Estonia, continent: Europe }
+- { code: "DJ", name: Djibouti, continent: Africa, areaKm2: 23200 }
+- { code: "DK", name: Denmark, continent: Europe, areaKm2: 42925 }
+- { code: "DM", name: Dominica, continent: North America, areaKm2: 751 }
+- { code: "DO", name: Dominican Republic, continent: North America, areaKm2: 48671 }
+- { code: "DZ", name: Algeria, continent: Africa, areaKm2: 2381741 }
+- { code: "EC", name: Ecuador, continent: South America, areaKm2: 257204 }
+- { code: "EE", name: Estonia, continent: Europe, areaKm2: 45335 }
 - { code: "EG", name: Egypt, continent: Africa }
-- { code: "ER", name: Eritrea, continent: Africa }
-- { code: "ES", name: Spain, continent: Europe }
-- { code: "ET", name: Ethiopia, continent: Africa }
-- { code: "FI", name: Finland, continent: Europe }
-- { code: "FJ", name: Fiji, continent: Oceania }
-- { code: "FM", name: Micronesia, continent: Oceania }
+- { code: "ER", name: Eritrea, continent: Africa, areaKm2: 117600 }
+- { code: "ES", name: Spain, continent: Europe, areaKm2: 505990 }
+- { code: "ET", name: Ethiopia, continent: Africa, areaKm2: 1129819 }
+- { code: "FI", name: Finland, continent: Europe, areaKm2: 338478 }
+- { code: "FJ", name: Fiji, continent: Oceania, areaKm2: 18274 }
+- { code: "FM", name: Micronesia, continent: Oceania, areaKm2: 702 }
 - { code: "FR", name: France, continent: Europe }
-- { code: "GA", name: Gabon, continent: Africa }
+- { code: "GA", name: Gabon, continent: Africa, areaKm2: 267667 }
 - { code: "GB", name: United Kingdom, continent: Europe }
-- { code: "GD", name: Grenada, continent: North America }
-- { code: "GE", name: Georgia, continent: Asia }
-- { code: "GH", name: Ghana, continent: Africa }
-- { code: "GM", name: Gambia, continent: Africa }
-- { code: "GN", name: Guinea, continent: Africa }
-- { code: "GQ", name: Equatorial Guinea, continent: Africa }
-- { code: "GR", name: Greece, continent: Europe }
-- { code: "GT", name: Guatemala, continent: North America }
-- { code: "GW", name: Guinea-Bissau, continent: Africa }
-- { code: "GY", name: Guyana, continent: South America }
-- { code: "HN", name: Honduras, continent: North America }
-- { code: "HR", name: Croatia, continent: Europe }
-- { code: "HT", name: Haiti, continent: North America }
-- { code: "HU", name: Hungary, continent: Europe }
-- { code: "ID", name: Indonesia, continent: Asia }
-- { code: "IE", name: Ireland, continent: Europe }
-- { code: "IL", name: Israel, continent: Asia }
+- { code: "GD", name: Grenada, continent: North America, areaKm2: 348 }
+- { code: "GE", name: Georgia, continent: Asia, areaKm2: 69700 }
+- { code: "GH", name: Ghana, continent: Africa, areaKm2: 238535 }
+- { code: "GM", name: Gambia, continent: Africa, areaKm2: 11300 }
+- { code: "GN", name: Guinea, continent: Africa, areaKm2: 245857 }
+- { code: "GQ", name: Equatorial Guinea, continent: Africa, areaKm2: 28051 }
+- { code: "GR", name: Greece, continent: Europe, areaKm2: 131957 }
+- { code: "GT", name: Guatemala, continent: North America, areaKm2: 108889 }
+- { code: "GW", name: Guinea-Bissau, continent: Africa, areaKm2: 36125 }
+- { code: "GY", name: Guyana, continent: South America, areaKm2: 214970 }
+- { code: "HN", name: Honduras, continent: North America, areaKm2: 112492 }
+- { code: "HR", name: Croatia, continent: Europe, areaKm2: 56594 }
+- { code: "HT", name: Haiti, continent: North America, areaKm2: 27750 }
+- { code: "HU", name: Hungary, continent: Europe, areaKm2: 93011 }
+- { code: "ID", name: Indonesia, continent: Asia, areaKm2: 1916907 }
+- { code: "IE", name: Ireland, continent: Europe, areaKm2: 69797 }
+- { code: "IL", name: Israel, continent: Asia, areaKm2: 20770 }
 - { code: "IN", name: India, continent: Asia }
-- { code: "IQ", name: Iraq, continent: Asia }
-- { code: "IR", name: Iran, continent: Asia }
-- { code: "IS", name: Iceland, continent: Europe }
+- { code: "IQ", name: Iraq, continent: Asia, areaKm2: 437072 }
+- { code: "IR", name: Iran, continent: Asia, areaKm2: 1648195 }
+- { code: "IS", name: Iceland, continent: Europe, areaKm2: 103004 }
 - { code: "IT", name: Italy, continent: Europe }
-- { code: "JM", name: Jamaica, continent: North America }
-- { code: "JO", name: Jordan, continent: Asia }
+- { code: "JM", name: Jamaica, continent: North America, areaKm2: 10992 }
+- { code: "JO", name: Jordan, continent: Asia, areaKm2: 89341 }
 - { code: "JP", name: Japan, continent: Asia }
 - { code: "KE", name: Kenya, continent: Africa }
-- { code: "KG", name: Kyrgyzstan, continent: Asia }
-- { code: "KH", name: Cambodia, continent: Asia }
-- { code: "KI", name: Kiribati, continent: Oceania }
-- { code: "KM", name: Comoros, continent: Africa }
-- { code: "KN", name: Saint Kitts and Nevis, continent: North America }
-- { code: "KP", name: North Korea, continent: Asia }
-- { code: "KR", name: South Korea, continent: Asia }
-- { code: "KW", name: Kuwait, continent: Asia }
-- { code: "KZ", name: Kazakhstan, continent: Asia }
-- { code: "LA", name: Laos, continent: Asia }
-- { code: "LB", name: Lebanon, continent: Asia }
-- { code: "LC", name: Saint Lucia, continent: North America }
-- { code: "LI", name: Liechtenstein, continent: Europe }
-- { code: "LK", name: Sri Lanka, continent: Asia }
-- { code: "LR", name: Liberia, continent: Africa }
-- { code: "LS", name: Lesotho, continent: Africa }
-- { code: "LT", name: Lithuania, continent: Europe }
-- { code: "LU", name: Luxembourg, continent: Europe }
-- { code: "LV", name: Latvia, continent: Europe }
-- { code: "LY", name: Libya, continent: Africa }
-- { code: "MA", name: Morocco, continent: Africa }
-- { code: "MC", name: Monaco, continent: Europe }
-- { code: "MD", name: Moldova, continent: Europe }
-- { code: "ME", name: Montenegro, continent: Europe }
-- { code: "MG", name: Madagascar, continent: Africa }
-- { code: "MH", name: Marshall Islands, continent: Oceania }
-- { code: "MK", name: North Macedonia, continent: Europe }
-- { code: "ML", name: Mali, continent: Africa }
-- { code: "MM", name: Myanmar, continent: Asia }
-- { code: "MN", name: Mongolia, continent: Asia }
-- { code: "MR", name: Mauritania, continent: Africa }
-- { code: "MT", name: Malta, continent: Europe }
-- { code: "MU", name: Mauritius, continent: Africa }
-- { code: "MV", name: Maldives, continent: Asia }
-- { code: "MW", name: Malawi, continent: Africa }
+- { code: "KG", name: Kyrgyzstan, continent: Asia, areaKm2: 199951 }
+- { code: "KH", name: Cambodia, continent: Asia, areaKm2: 181035 }
+- { code: "KI", name: Kiribati, continent: Oceania, areaKm2: 811 }
+- { code: "KM", name: Comoros, continent: Africa, areaKm2: 2034 }
+- { code: "KN", name: Saint Kitts and Nevis, continent: North America, areaKm2: 272 }
+- { code: "KP", name: North Korea, continent: Asia, areaKm2: 120540 }
+- { code: "KR", name: South Korea, continent: Asia, areaKm2: 100295 }
+- { code: "KW", name: Kuwait, continent: Asia, areaKm2: 17818 }
+- { code: "KZ", name: Kazakhstan, continent: Asia, areaKm2: 2724910 }
+- { code: "LA", name: Laos, continent: Asia, areaKm2: 236800 }
+- { code: "LB", name: Lebanon, continent: Asia, areaKm2: 10452 }
+- { code: "LC", name: Saint Lucia, continent: North America, areaKm2: 617 }
+- { code: "LI", name: Liechtenstein, continent: Europe, areaKm2: 160 }
+- { code: "LK", name: Sri Lanka, continent: Asia, areaKm2: 65610 }
+- { code: "LR", name: Liberia, continent: Africa, areaKm2: 111369 }
+- { code: "LS", name: Lesotho, continent: Africa, areaKm2: 30355 }
+- { code: "LT", name: Lithuania, continent: Europe, areaKm2: 65300 }
+- { code: "LU", name: Luxembourg, continent: Europe, areaKm2: 2593 }
+- { code: "LV", name: Latvia, continent: Europe, areaKm2: 64594 }
+- { code: "LY", name: Libya, continent: Africa, areaKm2: 1759540 }
+- { code: "MA", name: Morocco, continent: Africa, areaKm2: 446550 }
+- { code: "MC", name: Monaco, continent: Europe, areaKm2: 2.08 }
+- { code: "MD", name: Moldova, continent: Europe, areaKm2: 33844 }
+- { code: "ME", name: Montenegro, continent: Europe, areaKm2: 13883 }
+- { code: "MG", name: Madagascar, continent: Africa, areaKm2: 587295 }
+- { code: "MH", name: Marshall Islands, continent: Oceania, areaKm2: 181 }
+- { code: "MK", name: North Macedonia, continent: Europe, areaKm2: 25713 }
+- { code: "ML", name: Mali, continent: Africa, areaKm2: 1241231 }
+- { code: "MM", name: Myanmar, continent: Asia, areaKm2: 676577 }
+- { code: "MN", name: Mongolia, continent: Asia, areaKm2: 1564116 }
+- { code: "MR", name: Mauritania, continent: Africa, areaKm2: 1030700 }
+- { code: "MT", name: Malta, continent: Europe, areaKm2: 316 }
+- { code: "MU", name: Mauritius, continent: Africa, areaKm2: 2040 }
+- { code: "MV", name: Maldives, continent: Asia, areaKm2: 298 }
+- { code: "MW", name: Malawi, continent: Africa, areaKm2: 118484 }
 - { code: "MX", name: Mexico, continent: North America }
-- { code: "MY", name: Malaysia, continent: Asia }
-- { code: "MZ", name: Mozambique, continent: Africa }
-- { code: "NA", name: Namibia, continent: Africa }
-- { code: "NE", name: Niger, continent: Africa }
+- { code: "MY", name: Malaysia, continent: Asia, areaKm2: 330803 }
+- { code: "MZ", name: Mozambique, continent: Africa, areaKm2: 801590 }
+- { code: "NA", name: Namibia, continent: Africa, areaKm2: 825615 }
+- { code: "NE", name: Niger, continent: Africa, areaKm2: 1267000 }
 - { code: "NG", name: Nigeria, continent: Africa }
-- { code: "NI", name: Nicaragua, continent: North America }
-- { code: "NL", name: Netherlands, continent: Europe }
-- { code: "NO", name: Norway, continent: Europe }
-- { code: "NP", name: Nepal, continent: Asia }
-- { code: "NR", name: Nauru, continent: Oceania }
+- { code: "NI", name: Nicaragua, continent: North America, areaKm2: 120340 }
+- { code: "NL", name: Netherlands, continent: Europe, areaKm2: 42201 }
+- { code: "NO", name: Norway, continent: Europe, areaKm2: 385207 }
+- { code: "NP", name: Nepal, continent: Asia, areaKm2: 147181 }
+- { code: "NR", name: Nauru, continent: Oceania, areaKm2: 21.2 }
 - { code: "NZ", name: New Zealand, continent: Oceania }
-- { code: "OM", name: Oman, continent: Asia }
-- { code: "PA", name: Panama, continent: North America }
+- { code: "OM", name: Oman, continent: Asia, areaKm2: 309500 }
+- { code: "PA", name: Panama, continent: North America, areaKm2: 74177 }
 - { code: "PE", name: Peru, continent: South America }
-- { code: "PG", name: Papua New Guinea, continent: Oceania }
-- { code: "PH", name: Philippines, continent: Asia }
-- { code: "PK", name: Pakistan, continent: Asia }
-- { code: "PL", name: Poland, continent: Europe }
-- { code: "PS", name: Palestine, continent: Asia }
-- { code: "PT", name: Portugal, continent: Europe }
-- { code: "PW", name: Palau, continent: Oceania }
-- { code: "PY", name: Paraguay, continent: South America }
-- { code: "QA", name: Qatar, continent: Asia }
-- { code: "RO", name: Romania, continent: Europe }
-- { code: "RS", name: Serbia, continent: Europe }
-- { code: "RU", name: Russia, continent: Europe }
-- { code: "RW", name: Rwanda, continent: Africa }
-- { code: "SA", name: Saudi Arabia, continent: Asia }
-- { code: "SB", name: Solomon Islands, continent: Oceania }
-- { code: "SC", name: Seychelles, continent: Africa }
-- { code: "SD", name: Sudan, continent: Africa }
-- { code: "SE", name: Sweden, continent: Europe }
-- { code: "SG", name: Singapore, continent: Asia }
-- { code: "SI", name: Slovenia, continent: Europe }
-- { code: "SK", name: Slovakia, continent: Europe }
-- { code: "SL", name: Sierra Leone, continent: Africa }
-- { code: "SM", name: San Marino, continent: Europe }
-- { code: "SN", name: Senegal, continent: Africa }
-- { code: "SO", name: Somalia, continent: Africa }
-- { code: "SR", name: Suriname, continent: South America }
-- { code: "SS", name: South Sudan, continent: Africa }
-- { code: "ST", name: São Tomé and Príncipe, continent: Africa }
-- { code: "SV", name: El Salvador, continent: North America }
-- { code: "SY", name: Syria, continent: Asia }
-- { code: "SZ", name: Eswatini, continent: Africa }
-- { code: "TD", name: Chad, continent: Africa }
-- { code: "TG", name: Togo, continent: Africa }
+- { code: "PG", name: Papua New Guinea, continent: Oceania, areaKm2: 462840 }
+- { code: "PH", name: Philippines, continent: Asia, areaKm2: 343448 }
+- { code: "PK", name: Pakistan, continent: Asia, areaKm2: 881913 }
+- { code: "PL", name: Poland, continent: Europe, areaKm2: 312683 }
+- { code: "PS", name: Palestine, continent: Asia, areaKm2: 6020 }
+- { code: "PT", name: Portugal, continent: Europe, areaKm2: 92225 }
+- { code: "PW", name: Palau, continent: Oceania, areaKm2: 466 }
+- { code: "PY", name: Paraguay, continent: South America, areaKm2: 406756 }
+- { code: "QA", name: Qatar, continent: Asia, areaKm2: 11437 }
+- { code: "RO", name: Romania, continent: Europe, areaKm2: 238397 }
+- { code: "RS", name: Serbia, continent: Europe, areaKm2: 88499 }
+- { code: "RU", name: Russia, continent: Europe, areaKm2: 17098246 }
+- { code: "RW", name: Rwanda, continent: Africa, areaKm2: 26338 }
+- { code: "SA", name: Saudi Arabia, continent: Asia, areaKm2: 2250000 }
+- { code: "SB", name: Solomon Islands, continent: Oceania, areaKm2: 28400 }
+- { code: "SC", name: Seychelles, continent: Africa, areaKm2: 459 }
+- { code: "SD", name: Sudan, continent: Africa, areaKm2: 1878000 }
+- { code: "SE", name: Sweden, continent: Europe, areaKm2: 447425 }
+- { code: "SG", name: Singapore, continent: Asia, areaKm2: 719 }
+- { code: "SI", name: Slovenia, continent: Europe, areaKm2: 20271 }
+- { code: "SK", name: Slovakia, continent: Europe, areaKm2: 49034 }
+- { code: "SL", name: Sierra Leone, continent: Africa, areaKm2: 71740 }
+- { code: "SM", name: San Marino, continent: Europe, areaKm2: 61.2 }
+- { code: "SN", name: Senegal, continent: Africa, areaKm2: 196722 }
+- { code: "SO", name: Somalia, continent: Africa, areaKm2: 637657 }
+- { code: "SR", name: Suriname, continent: South America, areaKm2: 163270 }
+- { code: "SS", name: South Sudan, continent: Africa, areaKm2: 644329 }
+- { code: "ST", name: São Tomé and Príncipe, continent: Africa, areaKm2: 1001 }
+- { code: "SV", name: El Salvador, continent: North America, areaKm2: 21041 }
+- { code: "SY", name: Syria, continent: Asia, areaKm2: 185180 }
+- { code: "SZ", name: Eswatini, continent: Africa, areaKm2: 17364 }
+- { code: "TD", name: Chad, continent: Africa, areaKm2: 1284000 }
+- { code: "TG", name: Togo, continent: Africa, areaKm2: 56785 }
 - { code: "TH", name: Thailand, continent: Asia }
-- { code: "TJ", name: Tajikistan, continent: Asia }
-- { code: "TL", name: Timor-Leste, continent: Asia }
-- { code: "TM", name: Turkmenistan, continent: Asia }
-- { code: "TN", name: Tunisia, continent: Africa }
-- { code: "TO", name: Tonga, continent: Oceania }
-- { code: "TR", name: Turkey, continent: Asia }
-- { code: "TT", name: Trinidad and Tobago, continent: North America }
-- { code: "TV", name: Tuvalu, continent: Oceania }
-- { code: "TZ", name: Tanzania, continent: Africa }
-- { code: "UA", name: Ukraine, continent: Europe }
-- { code: "UG", name: Uganda, continent: Africa }
+- { code: "TJ", name: Tajikistan, continent: Asia, areaKm2: 143100 }
+- { code: "TL", name: Timor-Leste, continent: Asia, areaKm2: 14919 }
+- { code: "TM", name: Turkmenistan, continent: Asia, areaKm2: 491210 }
+- { code: "TN", name: Tunisia, continent: Africa, areaKm2: 163610 }
+- { code: "TO", name: Tonga, continent: Oceania, areaKm2: 749 }
+- { code: "TR", name: Turkey, continent: Asia, areaKm2: 783562 }
+- { code: "TT", name: Trinidad and Tobago, continent: North America, areaKm2: 5128 }
+- { code: "TV", name: Tuvalu, continent: Oceania, areaKm2: 25.63 }
+- { code: "TZ", name: Tanzania, continent: Africa, areaKm2: 947303 }
+- { code: "UA", name: Ukraine, continent: Europe, areaKm2: 603550 }
+- { code: "UG", name: Uganda, continent: Africa, areaKm2: 241038 }
 - { code: "US", name: United States, continent: North America }
-- { code: "UY", name: Uruguay, continent: South America }
-- { code: "UZ", name: Uzbekistan, continent: Asia }
-- { code: "VA", name: Vatican City, continent: Europe }
-- { code: "VC", name: Saint Vincent and the Grenadines, continent: North America }
-- { code: "VE", name: Venezuela, continent: South America }
-- { code: "VN", name: Vietnam, continent: Asia }
-- { code: "VU", name: Vanuatu, continent: Oceania }
-- { code: "WS", name: Samoa, continent: Oceania }
-- { code: "YE", name: Yemen, continent: Asia }
+- { code: "UY", name: Uruguay, continent: South America, areaKm2: 176215 }
+- { code: "UZ", name: Uzbekistan, continent: Asia, areaKm2: 448978 }
+- { code: "VA", name: Vatican City, continent: Europe, areaKm2: 0.44 }
+- { code: "VC", name: Saint Vincent and the Grenadines, continent: North America, areaKm2: 389 }
+- { code: "VE", name: Venezuela, continent: South America, areaKm2: 912050 }
+- { code: "VN", name: Vietnam, continent: Asia, areaKm2: 331690 }
+- { code: "VU", name: Vanuatu, continent: Oceania, areaKm2: 12190 }
+- { code: "WS", name: Samoa, continent: Oceania, areaKm2: 2842 }
+- { code: "YE", name: Yemen, continent: Asia, areaKm2: 455503 }
 - { code: "ZA", name: South Africa, continent: Africa }
-- { code: "ZM", name: Zambia, continent: Africa }
-- { code: "ZW", name: Zimbabwe, continent: Africa }
+- { code: "ZM", name: Zambia, continent: Africa, areaKm2: 752618 }
+- { code: "ZW", name: Zimbabwe, continent: Africa, areaKm2: 390757 }

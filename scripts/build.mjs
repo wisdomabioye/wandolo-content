@@ -259,7 +259,17 @@ export async function build(root, out = path.join(root, 'dist', 'v1')) {
 
   const places = [];
   for (const entry of atlas) {
-    places.push({ ...entry, flagUrl: await image(`flags/${entry.code.toLowerCase()}.svg`) });
+    const own = profiles.find((p) => p.code === entry.code)?.areaKm2;
+    if ((own === undefined) === (entry.areaKm2 === undefined)) {
+      throw new Error(
+        `${entry.code} needs one areaKm2: in its profile if it has a story, else in atlas.yaml`,
+      );
+    }
+    places.push({
+      ...entry,
+      areaKm2: own ?? entry.areaKm2,
+      flagUrl: await image(`flags/${entry.code.toLowerCase()}.svg`),
+    });
   }
 
   const credits = [...used.keys()].sort().map((key) => ({
